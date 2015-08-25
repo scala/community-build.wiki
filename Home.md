@@ -34,12 +34,14 @@ In the future, we might broaden the scope, but for now, we cannot accept other k
 
 #### Aww, really?
 
-Sorry, yeah. You probably have two motives:
+Sorry, yeah.
+
+You probably have two motives:
 
 1. To help us test new versions of Scala
 2. To find out early if a change to Scala breaks your project
 
-(re #1: thank you! Your interest and concern is very much appreciated.)
+Re goal #1: thank you! Your interest and concern is very much appreciated.
 
 But for both goals, you don't really need dbuild.
 
