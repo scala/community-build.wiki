@@ -32,10 +32,15 @@ At present, everything in the community build is an established open-source libr
 
 In the future, we might broaden the scope, but for now, we cannot accept other kinds of projects.
 
-#### But I want to help test Scala!
+#### Aww, really?
 
-Thank you, your interest and concern is very much appreciated!
+Sorry, yeah. You probably have two motives:
 
-But, you probably don't really need dbuild for this.
+1. To help us test new versions of Scala
+2. To find out early if a change to Scala breaks your project
+
+(re #1: thank you! Your interest and concern is very much appreciated.)
+
+But for both goals, you don't really need dbuild.
 
 It would be marvelous, and we would be grateful, if you used your own preferred CI setup (for example, Travis-CI) to routinely build your own project against the latest nightly builds of Scala 2.11 and/or 2.12. Please let us know (for example, by opening a bug report, or by talking to us on Gitter, the mailing lists, etc) about any suspected regressions that you find.
