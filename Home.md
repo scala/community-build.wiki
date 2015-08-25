@@ -38,4 +38,4 @@ Thank you, your interest and concern is very much appreciated!
 
 But, you probably don't really need dbuild for this.
 
-It would be marvelous, and we would be grateful, if you used Travis-CI or your own preferred CI setup to routinely build your own project against the latest nightly builds of Scala 2.11 and/or 2.12. Please let us know (for example, by opening a bug report, or by talking to us on Gitter, the mailing lists, etc) about any suspected regressions that you find.
+It would be marvelous, and we would be grateful, if you used your own preferred CI setup (for example, Travis-CI) to routinely build your own project against the latest nightly builds of Scala 2.11 and/or 2.12. Please let us know (for example, by opening a bug report, or by talking to us on Gitter, the mailing lists, etc) about any suspected regressions that you find.
