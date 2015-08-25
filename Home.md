@@ -31,3 +31,11 @@ we _don't_ accept:
 At present, everything in the community build is an established open-source library on which a substantial number of other projects depend.
 
 In the future, we might broaden the scope, but for now, we cannot accept other kinds of projects.
+
+#### But I want to help test Scala!
+
+Thank you, your interest and concern is very much appreciated!
+
+But, you probably don't really need dbuild for this.
+
+It would be marvelous, and we would be grateful, if you used your own local CI setup to build your project against the latest Scala 2.11 and 2.12 nightly builds. Please let us know (for example, by opening a bug report, or by talking to us on Gitter, the mailing lists, etc) about any suspected regressions that you find.
