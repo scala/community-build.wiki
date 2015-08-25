@@ -14,13 +14,16 @@ But should you submit a pull request to be added to the official build?
 * Your project must not be Scala.js-only; it must support Scala on the JVM. (It's fine if both are supported, but at present we are only targeting JVM Scala.)
 * All of your transitive Scala dependencies must be in the community build as well.
  * Furthermore, your project must be source-compatible with the versions of those dependencies that are in the community build. (Everything in the community build is built from source, so it doesn't matter what exact version your `libraryDependencies` lists; dbuild will override it.)
+* Your project must have a stable development branch or tag we can reference.
+ * If you have a branch where you never, ever commit changes that break CI, great, we'll track that. Else, we'll just point to a particular tag or SHA. (Which can then be updated from time to time.)
+* Your project's tests must not be prone to spurious failures, except rarely.
+ * Note that it's really best if we can run your tests. But if we have to disable them and can only check to make sure your code compiles, well, it's better than nothing.
 
 some non-requirements:
 
 * It's fine if you support multiple Scala versions via sbt's cross-building feature, or by branching. dbuild can cope either way.
 * It's fine if you only want certain subprojects in your build included.
 * It's fine to use any sbt plugin in your build. (We don't build these from source.)
-* It's best if we can run your tests too, but if we have to disable them and canonly check to make sure your code compiles, well, it's better than nothing.
 
 we _don't_ accept:
 
@@ -28,7 +31,7 @@ we _don't_ accept:
  
 ### Other requirements
 
-At present, everything in the community build is an established open-source library on which a substantial number of other projects depend.
+At present, everything in the community build is an established open-source library on which a substantial number of other projects depend (directly or transitively).
 
 In the future, we might broaden the scope, but for now, we cannot accept other kinds of projects.
 
