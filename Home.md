@@ -11,7 +11,7 @@ But should you submit a pull request to be added to the official build?
 * Your project must be an open-source project hosted in a public Git repository.
  * At the moment, everything in the community build is hosted on GitHub. We assume other hosting services would work, though.
  * If you use a different version control system such as Subversion or Mercurial, consider establishing a Git mirror.
-* Your project must not be Scala.js-only; it must support Scala on the JVM. (It's fine if both are supported, but at present we will only test the JVM parts.)
+* Your project must not be Scala.js-only; it must support Scala on the JVM. (It's fine if both are supported, but at present we are only targeting JVM Scala.)
 * All of your transitive Scala dependencies must be in the community build as well.
  * Furthermore, your project must be source-compatible with the versions of those dependencies that are in the community build. (Everything in the community build is built from source, so it doesn't matter what exact version your `libraryDependencies` lists; dbuild will override it.)
 
