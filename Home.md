@@ -1,6 +1,6 @@
 # Is my project eligible?
 
-You're of course welcome to add any project to the community build and run the build yourself locally.
+You're of course welcome to add any project to the community build and run the build yourself locally. (But this is often not so easy, sadly; see https://github.com/scala/community-builds/issues/163)
 
 But should you submit a pull request to be added to the official build?
 
