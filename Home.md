@@ -84,6 +84,8 @@ Each build has parameters, with an appropriate set of defaults. When manually tr
 * `repo_ref`: your change in your fork is presumably in a feature branch, so put the branch name here
 * `scala_ref`: this is a hugely important one for getting rapid feedback on changes you are testing. dbuild caches results from previous runs of the community build, including the results of building Scala itself. Scala takes a long time to build, so if at all possible, you want to use the same Scala again. if you use the default scala-ref (such as e.g. `scala.git#2.11.x`), then if somebody merged a Scala PR onto that branch since your last run, your entire cache of built projects is invalidated (since everything depends on Scala) and your run will take many hours. so unless you actually need to test the latest Scala, look through the log of the last run and search for `scala.git#`, to find the SHA of the Scala commit that was built, then paste it into this setting, so e.g. change `scala.git#2.11.x` to `scala.git#a24ca7fa617cabada82c43d2d6ac354db698d181` or what have you.
 
+Manually aborting a community build through the Jenkins UI doesn't lose any completed and cached builds; so if you have additional changes you want to test, it's OK to abort an existing run and start a new one with your additional changes.
+
 ## The three builds
 
 As mentioned already, there are three builds: 2.11.x on JDK6 (`2.11.x` branch in this repo), 2.11.x on JDK8 (`2.11.x-jdk8` branch in this repo), 2.12.x on JDK8 (`2.12.x` branch in this repo).
@@ -100,13 +102,16 @@ Scala 2.11.x is now largely in maintenance mode, so there is less and less need 
 
 Over time, perhaps our strategy w/r/t the multiple builds will shift. It's worth a re-think from time to time.
 
+Both 2.11 builds run on jenkins-worker-behemoth-1 only; the 2.12 build runs on jenkins-worker-behemoth-2 only. They are assigned to particular behemoths to get the greatest advantage of dbuild's build caching.
+
 ## Quality standard
 
 You'll want to look over the issues in https://github.com/scala/community-builds/issues to get an idea of what shortcomings currently exist. The community build is capable of absorbing a practically unlimited amount of time and effort if you let it, so it's often necessary to make cost/benefit tradeoffs between getting things right and getting them "good enough".
 
 In an ideal world:
 
-* every popular open source Scala library would be included
+* every significant Typesafe/EPFL library would be included
+* every popular third-party open-source Scala library would be included
     * and perhaps also some important Scala codebases that aren't themselves libraries
 * every included project would be tracked from a recent yet stable branch
 * every time we forked a project to make it work, we would notify the maintainers and make sure they incorporate the needed changes, so we can eliminate the fork and go back to tracking a branch
@@ -119,3 +124,47 @@ Regardless, as long as we include lots of projects, with lots of code, in reason
 ## Local runs
 
 There is some brief advice on this in the README in this repo and some further notes at https://github.com/scala/community-builds/issues/162. The performance issues outlined in https://github.com/scala/community-builds/issues/152 mean that running dbuild locally may be unsatisfying, especially if you don't set up a local Artifactory repo first, but perhaps still unsatisfying even if you do. Go the Jenkins route first and get familiar with that as it's usually more practical.
+
+## Troubleshooting
+
+What typically goes wrong with the community build?
+
+### Build times out
+
+Over time, the builds get slower: as we add more projects, as the projects themselves grow, as we add more resolvers to the config file, etc.
+
+In PRs such as https://github.com/scala/scala-jenkins-infra/pull/129 we try to set the timeouts high enough so that the builds will normally pass, but low enough so that if builds start taking abnormally long, we are made aware of it, and are forced to make a conscious decision about whether to just increase the timeouts again, or try to figure out whether there's some performance problem we ought to tackle directly. (On the subject of performance, see especially https://github.com/scala/community-builds/issues/152.)
+
+If a build does time out, usually you can just run it again with the `scala_ref` pegged to the same SHA as the failed run, and the new run will finish much faster thanks to dbuild's caching.
+
+### Upstream changes cause regression
+
+As you'll see in common.conf, we actively track current development branches of many projects, so if a build fails, the cause isn't always your last change to the build config. It might just be because some project's code changed since the last time you built and tested it.
+
+In response, you can either:
+
+* continue tracking but add something to `common.conf` to address the problem (e.g. by disabling a subproject, changing the build settings, etc.)
+* freeze at an older rev (perhaps also forking to make a needed change)
+
+### Project's tests are flaky
+
+We encourage upstream maintainers not to leave intermittently failing tests in their suites, but it happens sometimes. Try to report the problem upstream.
+
+If you must disable tests, try to do it just for an offending subproject, if there is one, rather than the whole build.
+
+### Project includes an unnecessary or unstable subproject
+
+Some people's builds are a grab bag of stable vs unstable, official vs experimental stuff. If a failure can be isolated to a particular subproject, and if other people don't depend on it, you can just skip it (see examples in `common.conf`).
+
+### Version conflicts
+
+It's often possible to resolve a version incompatibility by forking a project and patching its source a little bit. If that happens, try to contribute the change upstream, so your fork won't be needed anymore.
+
+If an intractable version conflict occurs, the build may need to split into multiple spaces. See next section.
+
+### Spaces
+
+We try to use dbuild's "spaces" feature as little as possible, since it makes the build configuration a lot harder to understand and troubleshoot, and it increases build times.
+
+Currently (November 2015) both 2.11.x builds build everything in one space.  2.12.x uses two spaces in order to accommodate different versions of Specs2, but that may no longer be necessary (see https://github.com/scala/community-builds/issues/157).
+
