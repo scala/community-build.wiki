@@ -86,7 +86,7 @@ Each build has parameters, with an appropriate set of defaults. When manually tr
 
 ## Quality standard
 
-You'll want to look over the issues in https://github.com/scala/community-builds/issues to get an idea of what shortcomings currently exist. The community build is capable of absorbing a practically unlimited amount of time and effort if you let it, so it's often necessary to make cost/benefit tradeoffs between getting things right and getting them "good enough". As long as we include lots of projects with lots of code, we're doing pretty well.
+You'll want to look over the issues in https://github.com/scala/community-builds/issues to get an idea of what shortcomings currently exist. The community build is capable of absorbing a practically unlimited amount of time and effort if you let it, so it's often necessary to make cost/benefit tradeoffs between getting things right and getting them "good enough".
 
 In an ideal world:
 
@@ -97,6 +97,8 @@ In an ideal world:
 * every included project's test suite would be run
 
 and so on. In practice, counterexamples are abundant.
+
+Regardless, as long as we include lots of projects, with lots of code, in reasonably recent versions, we're doing pretty well. We're not trying to provide the entire Scala community with CI.
 
 ## Local runs
 
