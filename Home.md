@@ -84,6 +84,22 @@ Each build has parameters, with an appropriate set of defaults. When manually tr
 * `repo_ref`: your change in your fork is presumably in a feature branch, so put the branch name here
 * `scala_ref`: this is a hugely important one for getting rapid feedback on changes you are testing. dbuild caches results from previous runs of the community build, including the results of building Scala itself. Scala takes a long time to build, so if at all possible, you want to use the same Scala again. if you use the default scala-ref (such as e.g. `scala.git#2.11.x`), then if somebody merged a Scala PR onto that branch since your last run, your entire cache of built projects is invalidated (since everything depends on Scala) and your run will take many hours. so unless you actually need to test the latest Scala, look through the log of the last run and search for `scala.git#`, to find the SHA of the Scala commit that was built, then paste it into this setting, so e.g. change `scala.git#2.11.x` to `scala.git#a24ca7fa617cabada82c43d2d6ac354db698d181` or what have you.
 
+## The three builds
+
+As mentioned already, there are three builds: 2.11.x on JDK6 (`2.11.x` branch in this repo), 2.11.x on JDK8 (`2.11.x-jdk8` branch in this repo), 2.12.x on JDK8 (`2.12.x` branch in this repo).
+
+The more similar the three builds can be kept, the better, because that means less overall maintenance effort.
+
+At present (November 2015), the 2.11.x and 2.11.x-jdk8 builds are nearly identical. The differences are just in projects have dropped support for JDK 6 and/or 7 from their current development branches (Play, Slick, etc).
+
+The 2.12.x build is rather different; it was assembled hastily in order for 2.12.0-M2 to get some testing. See https://github.com/scala/community-builds/issues/158 for further discussion.
+
+We manually merge commits from `2.11.x` to `2.11.x-jdk8` and from there to `2.12.x`. There isn't any schedule or automation for this, it's just something we do when we remember to. 
+
+Scala 2.11.x is now largely in maintenance mode, so there is less and less need to work on the 2.11.x builds and we should shift efforts to 2.12.x over time. However, it's often easier to test and troubleshoot build upgrades in a 2.11.x context, so for any given improvement, you might choose to decide to try it in 2.11.x first, and move it to 2.12.x later if you are successful. (And if you do that, the 2.11.x builds might as well get the change too.)
+
+Over time, perhaps our strategy w/r/t the multiple builds will shift. It's worth a re-think from time to time.
+
 ## Quality standard
 
 You'll want to look over the issues in https://github.com/scala/community-builds/issues to get an idea of what shortcomings currently exist. The community build is capable of absorbing a practically unlimited amount of time and effort if you let it, so it's often necessary to make cost/benefit tradeoffs between getting things right and getting them "good enough".
@@ -103,4 +119,3 @@ Regardless, as long as we include lots of projects, with lots of code, in reason
 ## Local runs
 
 There is some brief advice on this in the README in this repo and some further notes at https://github.com/scala/community-builds/issues/162. The performance issues outlined in https://github.com/scala/community-builds/issues/152 mean that running dbuild locally may be unsatisfying, especially if you don't set up a local Artifactory repo first, but perhaps still unsatisfying even if you do. Go the Jenkins route first and get familiar with that as it's usually more practical.
-
