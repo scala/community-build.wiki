@@ -214,6 +214,10 @@ We used to built sbt plugins too, not just libraries, and a lot of projects got 
 
 It's not your job to troubleshoot every failure yourself. Open a ticket, paste in relevant section of the error log (with a link to the full log on Jenkins), @-mention the maintainer, and ask for their help. It's their code, so they'll probably spot the problem faster, and usually maintainers are happy to be included in the community build and happy to help.
 
+### Talk to the dbuild and RP teams
+
+Toni, Eugene, etc. They know more about dbuild, sbt, resolvers, Artifactory, etc than you ever will.
+
 ### Be patient
 
 The community build is important, but it is almost never urgent. It's fine if it takes a while for something to gets fixed: because you're waiting for a project maintainer, because you're waiting for slow builds to finish, because a change needs multiple rounds of testing to get right, etc. It's common for this to drag on for days and weeks. It's fine, all three builds don't need to be completely green 100% of the time. The community build is a moving target.
