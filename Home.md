@@ -202,7 +202,7 @@ Currently (November 2015) both 2.11.x builds build everything in one space.  2.1
 
 ### Binary dependencies
 
-If some project is needed as a dependency but building it from source is too difficult or annoying, consider adding it as a binary dependency.  dbuild supports this.  As of November 2015 we aren't using this feature for anything, but maybe we should be.
+If some project is needed as a dependency but building it from source is too difficult or annoying, consider adding it as a binary dependency.  dbuild supports this with `system: "ivy"`; there are a few examples in common.conf.
 
 ## General advice
 
