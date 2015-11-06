@@ -17,6 +17,8 @@ CI infrastructure, as documented in the
 Build results are viewable on [scala-ci.typesafe.com](https://scala-ci.typesafe.com).
 (For example, see the [2.11.x results](https://scala-ci.typesafe.com/job/scala-2.11.x-integrate-community-build/).)
 
+Sometimes we manually trigger a run in order to test a pull request in the scala/scala repo. Note that in the Jenkins parameters, you can specify e.g. `scala/scala.git#pull/4837/head` as the commit to be tested.
+
 See also the "Local runs" section of [[Maintenance]]
 
 ## Is my project eligible?
