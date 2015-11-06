@@ -2,7 +2,7 @@
 
 Primarily the Scala team at Typesafe, with help from the dbuild maintainers and others at Typesafe and EPFL. We welcome community participation as well.
 
-See the repo [commit log](https://github.com/scala/community-builds/commits/2.11.x) to see who specifically has been active recently.
+See the repo [commit log](https://github.com/scala/community-builds/commits/2.11.x) to see who specifically has been most active recently.
 
 ## Where does this run?
 
