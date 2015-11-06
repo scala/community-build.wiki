@@ -16,7 +16,7 @@ But should you submit a pull request to be added to the official build?
  * Furthermore, your project must be source-compatible with the versions of those dependencies that are in the community build. (Everything in the community build is built from source, so it doesn't matter what exact version your `libraryDependencies` lists; dbuild will override it.)
 * Your project must have a stable development branch or tag we can reference.
  * If you have a branch where you never, ever commit changes that break CI, great, we'll track that. Else, we'll just point to a particular tag or SHA. (Which can then be updated from time to time.)
-* Your project's tests must not be prone to spurious failures, except rarely.
+* Your tests should not be prone to spurious failures.
  * Note that it's really best if we can run your tests. But if we have to disable them and can only check to make sure your code compiles, well, it's better than nothing.
 
 some non-requirements:
