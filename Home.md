@@ -25,3 +25,14 @@ see also [[Maintenance]] for a great deal of relevant practical advice
 ## How do I help maintain the community build?
 
 see [[Maintenance]]
+
+## Where I can talk to someone about this?
+
+Good starting places include:
+
+  * https://gitter.im/scala/contributors
+  * https://groups.google.com/forum/#!forum/scala-internals
+
+Of course, we can also talk on issues and pull requests in this repo.
+
+If a Gitter discussion on scala/contributors about the community build gets too detailed and might be distracting to the rest of the room, we can take it to https://gitter.im/scala/community-builds.
