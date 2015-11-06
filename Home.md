@@ -1,3 +1,7 @@
+## What is this? Why?
+
+see the [README](https://github.com/scala/community-builds/blob/2.11.x/README.md)
+
 ## Who maintains this?
 
 Primarily the Scala team at Typesafe, with help from the dbuild maintainers and others at Typesafe and EPFL. We welcome community participation as well.
