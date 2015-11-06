@@ -69,9 +69,24 @@ and so on. In practice, counterexamples are abundant.
 
 Regardless, as long as we include lots of projects, with lots of code, in reasonably recent versions, we're doing pretty well. We're not trying to provide the entire Scala community with CI.
 
-## Local runs?
+## Local runs
 
-There is some brief advice on this in the README in this repo and some further notes at https://github.com/scala/community-builds/issues/162. The performance issues outlined in https://github.com/scala/community-builds/issues/152 mean that running dbuild locally may be unsatisfying, especially if you don't set up a local Artifactory repo first, but perhaps still unsatisfying even if you do. Go the Jenkins route first and get familiar with that as it's usually more practical.
+### Should I run it locally?
+
+The performance issues outlined in https://github.com/scala/community-builds/issues/152 mean that running dbuild locally may be unsatisfying, especially if you don't set up a local Artifactory repo first, but perhaps still unsatisfying even if you do. Go the Jenkins route first and get familiar with that as it's usually more practical.
+
+### How do I run it locally?
+
+You might want to set JAVA_HOME first.  The 2.11.x community build assumes
+Java 6; 2.12.x, Java 8.
+
+Then run:
+
+    ./scripts/jobs/integrate/community-build -n
+
+While you wait, make yourself a sandwich.  (Even better, make yourself a sandwich-making machine.)
+
+See further notes at https://github.com/scala/community-builds/issues/162.
 
 ## Scala and sbt versions
 
