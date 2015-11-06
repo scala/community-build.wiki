@@ -8,19 +8,11 @@ CI infrastructure, as documented in the
 Build results are viewable on [scala-ci.typesafe.com](https://scala-ci.typesafe.com).
 (For example, see the [2.11.x results](https://scala-ci.typesafe.com/job/scala-2.11.x-integrate-community-build/).)
 
-## Running it locally
+## Is my project eligible?
 
-You might want to set JAVA_HOME first.  The 2.11.x community build assumes
-Java 6; 2.12.x, Java 8.
+see [[Eligibility]]
 
-Then run:
-
-    ./scripts/jobs/integrate/community-build -n
-
-While you wait, make yourself a sandwich.  (If you have time,
-make yourself a sandwich-making machine.)
-
-## Adding your project
+## How do I add it?
 
 On the appropriate branch or branches (2.11.x, 2.12.x, etc),
 edit `common.conf`.
@@ -28,9 +20,7 @@ edit `common.conf`.
 The [dbuild documentation](http://typesafehub.github.com/dbuild) might help.
 Especially the "Building a single target project" [part](http://typesafehub.github.io/dbuild/0.9.1/dbuild.html#building-a-single-target-project).
 
-## Is my project eligible?
-
-see [[Eligibility]]
+see also [[Maintenance]] for a great deal of relevant practical advice
 
 ## How do I help maintain the community build?
 
