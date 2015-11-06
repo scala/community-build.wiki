@@ -1,4 +1,10 @@
-## Where does it run?
+## Who maintains this?
+
+Primarily the Scala team at Typesafe, with help from the dbuild maintainers and others at Typesafe and EPFL. We welcome community participation as well.
+
+See the repo [commit log](https://github.com/scala/community-builds/commits/2.11.x) to see who specifically has been active recently.
+
+## Where does this run?
 
 The community build is typically run as part of Scala's
 CI infrastructure, as documented in the
