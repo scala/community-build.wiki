@@ -1,5 +1,4 @@
-
-## Continuous integration
+## Where does it run?
 
 The community build is typically run as part of Scala's
 CI infrastructure, as documented in the
@@ -7,6 +6,8 @@ CI infrastructure, as documented in the
 
 Build results are viewable on [scala-ci.typesafe.com](https://scala-ci.typesafe.com).
 (For example, see the [2.11.x results](https://scala-ci.typesafe.com/job/scala-2.11.x-integrate-community-build/).)
+
+See also the "Local runs" section of [[Maintenance]]
 
 ## Is my project eligible?
 
