@@ -38,11 +38,11 @@ see [[Maintenance]]
 
 ## Where I can talk to someone about this?
 
-Good starting places include:
+Good starting places for new folks to ask general questions about this include:
 
   * https://gitter.im/scala/contributors
   * https://groups.google.com/forum/#!forum/scala-internals
 
-Of course, we can also talk on issues and pull requests in this repo.
+Detailed technical discussion can happen on https://gitter.im/scala/community-builds.
 
-If a Gitter discussion on scala/contributors about the community build gets too detailed and might be distracting to the rest of the room, we can take it to https://gitter.im/scala/community-builds.
+And of course, we can also talk on issues and pull requests in this repo.
