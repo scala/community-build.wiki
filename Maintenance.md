@@ -149,6 +149,10 @@ If a dependency of a project's build definition (typically an sbt plugin, or a l
 
 You might also need to add a resolver if a project has a binary Java dependency that isn't on Maven Central.
 
+### "both visible" error
+
+if you see an error message like "org.scalacheck#scalacheck from scalacheck and scalacheck, both visible in space “default”” a typical cause is that you have an upgraded to a version of a library that has added Scala.js support, and dbuild is seeing both JVM and JS artifacts. usual fix: override extra.projects
+
 ### Version conflicts
 
 It's often possible to resolve a version incompatibility by forking a project and patching its source a little bit. If that happens, try to contribute the change upstream, so your fork won't be needed anymore.
