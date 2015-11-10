@@ -27,7 +27,7 @@ see [[Eligibility]]
 
 ## How do I add my project?
 
-On the appropriate branch or branches (2.11.x, 2.12.x, etc), edit `common.conf`.
+On the appropriate branch or branches (2.11.x, 2.12.x, etc), edit `common.conf` and submit a PR with the change. (The PR doesn't necessarily need to be fully baked; it can be a starting point for conversation.)
 
 The [dbuild documentation](http://typesafehub.github.com/dbuild) might help.
 Especially the "Building a single target project" [part](http://typesafehub.github.io/dbuild/0.9.1/dbuild.html#building-a-single-target-project).
