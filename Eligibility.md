@@ -7,7 +7,6 @@ But should you submit a pull request to be added to the official build?
 ### Technical requirements
 
 * Your project must target Scala 2.11 and/or 2.12.
-    * Note that this excludes sbt plugins, since we're using sbt 0.13 which lives in Scala 2.10 world.
 * Your project must have an sbt build. (It doesn't need to be the main build that you use yourself, but it must exist and work.)
 * Your project must be an open-source project hosted in a public Git repository.
  * At the moment, everything in the community build is hosted on GitHub. We assume other hosting services would work, though.
