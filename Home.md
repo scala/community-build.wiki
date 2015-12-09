@@ -33,6 +33,8 @@ There are currently three:
 
 Merging policy: we merge changes forward from `2.11.x` to `2.11.x-jdk8`, and from there to `2.12.x`. Merges happen at irregular intervals, as needed.
 
+Further details on the three builds is [here](https://github.com/scala/community-builds/wiki/Maintenance#the-three-builds).
+
 ## Is my project eligible?
 
 see [[Eligibility]]
