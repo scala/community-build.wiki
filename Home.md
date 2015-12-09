@@ -28,11 +28,8 @@ There are currently three:
 | Scala version | JDK version | branch name   | Jenkins job |
 |---------------|-------------|---------------|-------------|
 | 2.11.x        | 6           | `2.11.x`      | [link](https://scala-ci.typesafe.com/job/scala-2.11.x-integrate-community-build/) |
-|---------------|-------------|---------------|-------------|
 | 2.11.x        | 8           | `2.11.x-jdk8` | [link](https://scala-ci.typesafe.com/job/scala-2.11.x-jdk8-integrate-community-build/) |
-|---------------|-------------|---------------|-------------|
 | 2.12.x        | 8           | `2.12.x`      | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-integrate-community-build/) |
-|---------------|-------------|---------------|-------------|
 
 Merging policy: we merge changes forward from `2.11.x` to `2.11.x-jdk8`, and from there to `2.12.x`. Merges happen at irregular intervals, as needed.
 
