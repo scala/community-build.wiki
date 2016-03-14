@@ -37,6 +37,12 @@ Further details on the three builds is [here](https://github.com/scala/community
 
 see [[Eligibility]]
 
+## Is Scala.js supported?
+
+Sorry, not yet. We do build Scala.js itself and run its tests, but we cannot (yet?) build Scala.js-based projects.
+
+Of course, many projects support both JVM Scala and Scala.js. That's not a problem for the community build; we just disable the Scala.js portion.
+
 ## How do I add my project?
 
 On the appropriate branch or branches (2.11.x, 2.12.x, etc), edit `common.conf` and submit a PR with the change. (The PR doesn't necessarily need to be fully baked; it can be a starting point for conversation.)
