@@ -4,7 +4,7 @@ see the [README](https://github.com/scala/community-builds/blob/2.11.x/README.md
 
 ## Who maintains this?
 
-Primarily the Scala team at Typesafe, with help from the dbuild maintainers and others at Typesafe and EPFL. We welcome community participation as well.
+Primarily the Scala team at Lightbend, with help from the dbuild maintainers and others at Lightbend and EPFL. We welcome community participation as well.
 
 See the repo [commit log](https://github.com/scala/community-builds/commits/2.11.x) to see who specifically has been most active recently.
 
