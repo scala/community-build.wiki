@@ -73,7 +73,9 @@ Regardless, as long as we include lots of projects, with lots of code, in reason
 
 ### Should I run it locally?
 
-The performance issues outlined in https://github.com/scala/community-builds/issues/152 mean that running dbuild locally may be unsatisfying, especially if you don't set up a local Artifactory repo first, but perhaps still unsatisfying even if you do. Go the Jenkins route first and get familiar with that as it's usually more practical.
+If you're a library author, yes.
+
+If you're maintaining the community build as a whole, go the Jenkins route first and get familiar with that as it's usually more practical. You can decide later whether to supplement Jenkins with local runs.
 
 ### How do I run it locally?
 
