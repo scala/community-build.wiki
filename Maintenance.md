@@ -20,7 +20,7 @@ You'll need at least a basic grounding in what dbuild is about; so at least skim
 
 ## Jenkins
 
-Don't forget to login into Jenkins, or you won't see all of the options that are available. Jenkins is pathologically eager to log you out again, so prepare to find yourself clicking that "login" link many, many times. (Help wanted: find out why that is and fix it?)
+Don't forget to login into Jenkins, or you won't see all of the options that are available. Jenkins is pathologically eager to log you out again, so prepare to find yourself clicking that "login" link a lot. (Help wanted: find out why that is and fix it?)
 
 There are three community builds: the 2.11.x (JDK6) and 2.11.x-jdk8 (JDK8) builds in the 2.11.x tab in Jenkins, and the 2.12.x build in the 2.12.x tab.
 
@@ -38,17 +38,11 @@ Manually aborting a community build through the Jenkins UI doesn't lose any comp
 
 As mentioned already, there are three builds: 2.11.x on JDK6 (`2.11.x` branch in this repo), 2.11.x on JDK8 (`2.11.x-jdk8` branch in this repo), 2.12.x on JDK8 (`2.12.x` branch in this repo).
 
-The more similar the three builds can be kept, the better, because that means less overall maintenance effort.
+The contents of the three builds have now diverged substantially. Only the 2.12.x build is still actively developed; the 2.11.x builds now receive only minimal maintenance.
 
-At present (November 2015), the 2.11.x and 2.11.x-jdk8 builds are nearly identical. The differences are just in projects have dropped support for JDK 6 and/or 7 from their current development branches (Play, Slick, etc).
+We manually merge changes from `2.11.x` to `2.11.x-jdk8` and from there to `2.12.x`. There isn't any schedule or automation for this, it's just something we do when we remember to. 
 
-The 2.12.x build is rather different; it was assembled hastily in order for 2.12.0-M2 to get some testing. See https://github.com/scala/community-builds/issues/158 for further discussion.
-
-We manually merge commits from `2.11.x` to `2.11.x-jdk8` and from there to `2.12.x`. There isn't any schedule or automation for this, it's just something we do when we remember to. 
-
-Scala 2.11.x is now largely in maintenance mode, so there is less and less need to work on the 2.11.x builds and we should shift efforts to 2.12.x over time. However, it's often easier to test and troubleshoot build upgrades in a 2.11.x context, so for any given improvement, you might choose to decide to try it in 2.11.x first, and move it to 2.12.x later if you are successful. (And if you do that, the 2.11.x builds might as well get the change too.)
-
-Over time, perhaps our strategy w/r/t the multiple builds will shift. It's worth a re-think from time to time.
+After Scala 2.12.0 is released, we'll create a 2.13.x branch in the scala/scala repo and a corresponding community build.
 
 Both 2.11 builds run on jenkins-worker-behemoth-1 only; the 2.12 build runs on jenkins-worker-behemoth-2 only. They are assigned to particular behemoths to get the greatest advantage of dbuild's build caching.
 
@@ -58,7 +52,7 @@ You'll want to look over the issues in https://github.com/scala/community-builds
 
 In an ideal world:
 
-* every significant Typesafe/EPFL library would be included
+* every significant Lightbend/EPFL library would be included
 * every popular third-party open-source Scala library would be included
     * and perhaps also some important Scala codebases that aren't themselves libraries
 * every included project would be tracked from a recent yet stable branch
@@ -80,7 +74,7 @@ If you're maintaining the community build as a whole, go the Jenkins route first
 ### How do I run it locally?
 
 You might want to set JAVA_HOME first.  The 2.11.x community build assumes
-Java 6; 2.12.x, Java 8.
+Java 6; 2.11.x-jdk8 and 2.12.x, Java 8.
 
 Then run:
 
@@ -153,7 +147,7 @@ You might also need to add a resolver if a project has a binary Java dependency 
 
 ### "both visible" error
 
-if you see an error message like "org.scalacheck#scalacheck from scalacheck and scalacheck, both visible in space “default”” a typical cause is that you have an upgraded to a version of a library that has added Scala.js support, and dbuild is seeing both JVM and JS artifacts. usual fix: override extra.projects
+if you see an error message like "org.scalacheck#scalacheck from scalacheck and scalacheck, both visible in space “default”” a typical cause is that you have an upgraded to a version of a library that has added Scala.js support, and dbuild is seeing both JVM and JS artifacts. usual fix: override `extra.projects` and/or `extra.exclude`
 
 ### Version conflicts
 
@@ -167,7 +161,9 @@ If an intractable version conflict occurs, the build may need to split into mult
 
 We try to use dbuild's "spaces" feature as little as possible, since it makes the build configuration a lot harder to understand and troubleshoot, and it increases build times.
 
-Currently (November 2015) both 2.11.x builds build everything in one space.  2.12.x uses two spaces in order to accommodate different versions of Specs2, but that may no longer be necessary (see https://github.com/scala/community-builds/issues/157).
+Sometimes, though, it may be necessary to support two different versions of the same project, if the versions are source-incompatible and both used by important projects. In that case, putting the different versions in separate spaces is the only way forward.
+
+Currently (October 2016) both 2.11.x builds build everything in one space.  2.12.x uses multiple spaces in order to accommodate different versions of Specs2, but that may no longer be necessary (see https://github.com/scala/community-builds/issues/157), and may have been fixed by the time you read this.
 
 ### Binary dependencies
 
@@ -197,7 +193,7 @@ When you fix an issue, leave clues for future-you by including the error message
 
 ### Pretend you're the main character of "Memento"
 
-Every Jenkins run begins with extracting the dependencies of all of the projects, even if none of them need to be rebuilt. This takes 10 minutes, which is too long and sit and watch, so inevitably you'll start working on something else. And actually getting feedback on the change you made might take 30 minutes, or an hour, or 8+ hours if everything has to be rebuilt! By the time you get back to it, it's easy to forget what you were even doing.
+Every Jenkins run begins with extracting the dependencies of all of the projects, even if none of them need to be rebuilt. This takes a few minutes, which is too long and sit and watch, so inevitably you'll start working on something else. And actually getting feedback on the change you made might take 30 minutes, or an hour, or 8+ hours if everything has to be rebuilt! By the time you get back to it, it's easy to forget what you were even doing.
 
 It's tempting to maintain mental flow by keeping a tight watch on your builds, but doing so is a huge waste of time. It's better to always write down everything you're thinking and doing as you go, so it's never too costly to set the community build aside while you wait for results. Get something else done, and once your results are in, if you have good notes on where you were, it won't be that hard to reconstruct your mental state and figure out what your next move is.
 
@@ -212,3 +208,5 @@ Experts only! This is definitely bad advice at least some of the time.
 ### Perhaps a project is more trouble than it's worth
 
 Just because a project was in at one time doesn't mean we need to keep it forever. Keep cost/benefit in mind.
+
+The same goes for questions of whether to run tests, what subprojects to include, and so forth.
