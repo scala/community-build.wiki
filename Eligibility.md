@@ -1,12 +1,12 @@
 # Is my project eligible?
 
-You're of course welcome to add any project to the community build and run the build yourself locally. (But this is often not so easy, sadly; see https://github.com/scala/community-builds/issues/163)
+You're of course welcome to add any project to the community build and run the build yourself locally. Doing so is easy (though the first run will take hours).
 
 But should you submit a pull request to be added to the official build?
 
 ### Technical requirements
 
-* Your project must target Scala 2.11 and/or 2.12.
+* Your project must target Scala 2.12. (We are no longer accepting new projects for the 2.11 community build.)
 * Your project must have an sbt build. (It doesn't need to be the main build that you use yourself, but it must exist and work.)
 * Your project must be an open-source project hosted in a public Git repository.
  * At the moment, everything in the community build is hosted on GitHub. We assume other hosting services would work, though.
