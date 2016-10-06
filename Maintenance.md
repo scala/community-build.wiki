@@ -78,9 +78,13 @@ Java 6; 2.11.x-jdk8 and 2.12.x, Java 8.
 
 Then run:
 
-    ./scripts/jobs/integrate/community-build -n
+    ./run.sh
 
 While you wait, make yourself a sandwich.  (Even better, make yourself a sandwich-making machine.)
+
+You can build just a subset if you want:
+
+    ./run.sh scalatest,scalacheck,specs2,utest
 
 See further notes at https://github.com/scala/community-builds/issues/162.
 
@@ -163,7 +167,7 @@ We try to use dbuild's "spaces" feature as little as possible, since it makes th
 
 Sometimes, though, it may be necessary to support two different versions of the same project, if the versions are source-incompatible and both used by important projects. In that case, putting the different versions in separate spaces is the only way forward.
 
-Currently (October 2016) both 2.11.x builds build everything in one space.  2.12.x uses multiple spaces in order to accommodate different versions of Specs2, but that may no longer be necessary (see https://github.com/scala/community-builds/issues/157), and may have been fixed by the time you read this.
+Currently (October 2016) all three builds use just one space.  For a while, the 2.12.x build used multiple spaces in order to accommodate different versions of Specs2, but we were able to get rid of that.
 
 ### Binary dependencies
 
