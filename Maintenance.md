@@ -4,47 +4,50 @@ This is partly for community build maintainers on the Scala team, and partly for
 
 ## Background
 
-You'll want to be familiar with the basics of our CI infrastructure, as documented at https://github.com/scala/scala-jenkins-infra/blob/master/doc/overview.md. Most community build maintenance tasks only involve making commits in the scala/community-builds repo, but some types of improvements may require scala/scala-jenkins-infra changes.
+You'll want to be familiar with the basics of our CI infrastructure, as documented at https://github.com/scala/scala-jenkins-infra/blob/master/doc/overview.md. Most community build maintenance tasks only involve making commits in the `scala/community-builds` repo, but some types of improvements may require `scala/scala-jenkins-infra` changes.
 
 ## Credentials
 
 You'll need an account on our Jenkins instance (https://scala-ci.typesafe.com) with enough power to start jobs, cancel jobs, and edit configs. (Permanent config changes are made through scala-jenkins-infra, but it's sometimes helpful to make temporary changes on the fly.)
 
-Getting set up to make scala-jenkins-infra is harder; you might wait and see if you; need it. See the doc in that repo.
+Getting set up to make scala-jenkins-infra is harder; you might wait and see if you need it. See the doc in that repo.
 
 ## dbuild
 
-dbuild is the meta-build-tool that is the foundation of the community build. (It's also used to build Typesafe's [Reactive Platform](https://www.typesafe.com/products/typesafe-reactive-platform).)
+dbuild is the meta-build-tool that is the foundation of the community build. (It was also used to build version 1 of Lightbend's [Reactive Platform](https://www.lightbend.com/platform).)
 
 You'll need at least a basic grounding in what dbuild is about; so at least skim through the dbuild manual at https://typesafehub.github.io/dbuild/ . If it isn't clear 1) why something like dbuild is needed for this, and 2) basically how dbuild does its job, talk to someone on the Scala or RP teams about it.
 
 ## Jenkins
 
-Don't forget to login into Jenkins, or you won't see all of the options that are available. Jenkins is pathologically eager to log you out again, so prepare to find yourself clicking that "login" link a lot. (Help wanted: find out why that is and fix it?)
+Don't forget to login into Jenkins, or you won't see all of the options that are available. Jenkins is exceptionally eager to log you out again, so prepare to find yourself clicking that "login" link a lot. (Help wanted: find out why that is and fix it?)
 
-There are three community builds: the 2.11.x (JDK6) and 2.11.x-jdk8 (JDK8) builds in the 2.11.x tab in Jenkins, and the 2.12.x build in the 2.12.x tab.
+There are four community builds: the 2.11.x (JDK6) and 2.11.x-jdk8 (JDK8) builds in the 2.11.x tab in Jenkins, and the 2.12.0 and 2.12.x builds in their respective tabs.
 
-All three community builds run weekly. That's not very often, so when you're actively maintaining the builds, you'll be triggering a lot of runs manually. The "rebuild last" button is handy for this.
+Except for 2.11.x-jdk8, the builds run nightly as part of the `release-main` flows on each branch. When you're actively maintaining the builds, you'll be triggering a lot of runs manually. The "rebuild last" button is handy for this.
 
 Each build has parameters, with an appropriate set of defaults. When manually triggering a build, you'll often want to change some of the following:
 
 * `repo_user`: if you're testing a change in your fork of the community-builds repo, change this from `scala` to your own GitHub user name
 * `repo_ref`: your change in your fork is presumably in a feature branch, so put the branch name here
-* `scala_ref`: this is a hugely important one for getting rapid feedback on changes you are testing. dbuild caches results from previous runs of the community build, including the results of building Scala itself. Scala takes a long time to build, so if at all possible, you want to use the same Scala again. if you use the default scala-ref (such as e.g. `scala.git#2.11.x`), then if somebody merged a Scala PR onto that branch since your last run, your entire cache of built projects is invalidated (since everything depends on Scala) and your run will take many hours. so unless you actually need to test the latest Scala, look through the log of the last run and search for `scala.git#`, to find the SHA of the Scala commit that was built, then paste it into this setting, so e.g. change `scala.git#2.11.x` to `scala.git#a24ca7fa617cabada82c43d2d6ac354db698d181` or what have you.
+* `version`: this is a Scala version number such as `2.12.x-933bab2-nightly`
+    * dbuild caches results from previous runs of the community build, so when testing changes, your first choice will to be use a version number for which a recent fully-green build exists.
 
 Manually aborting a community build through the Jenkins UI doesn't lose any completed and cached builds; so if you have additional changes you want to test, it's OK to abort an existing run and start a new one with your additional changes.
 
-## The three builds
+## Branches
 
-As mentioned already, there are three builds: 2.11.x on JDK6 (`2.11.x` branch in this repo), 2.11.x on JDK8 (`2.11.x-jdk8` branch in this repo), 2.12.x on JDK8 (`2.12.x` branch in this repo).
+As mentioned already, there are four builds: 2.11.x on JDK6 (`2.11.x` branch in this repo), 2.11.x on JDK8 (`2.11.x-jdk8` branch in this repo), and 2.12.0 and 2.12.x on JDK8 (`2.12.0` and `2.12.x` branches in this repo).
 
-The contents of the three builds have now diverged substantially. Only the 2.12.x build is still actively developed; the 2.11.x builds now receive only minimal maintenance.
+The contents of the various branches have now diverged substantially. Only the 2.12.x build is still actively developed; the older builds now receive only minimal maintenance.
 
-We manually merge changes from `2.11.x` to `2.11.x-jdk8` and from there to `2.12.x`. There isn't any schedule or automation for this, it's just something we do when we remember to. 
+On the `2.12.0` branch, all included projects are frozen at fixed SHAs. This speeds rebuilding and narrows down the possible causes of failures.
+
+We manually merge changes from `2.11.x` to `2.11.x-jdk8` and from there to `2.12.x`. There isn't any schedule or automation for this, it's just something we do when we remember to.
 
 After Scala 2.12.0 is released, we'll create a 2.13.x branch in the scala/scala repo and a corresponding community build.
 
-Both 2.11 builds run on jenkins-worker-behemoth-1 only; the 2.12 build runs on jenkins-worker-behemoth-2 only. They are assigned to particular behemoths to get the greatest advantage of dbuild's build caching.
+Both 2.11 builds run on jenkins-worker-behemoth-1 only; the 2.12 builds run on jenkins-worker-behemoth-2 only. They are assigned to particular nodes to get the greatest advantage of dbuild's build caching.
 
 ## Quality standard
 
@@ -73,20 +76,19 @@ If you're maintaining the community build as a whole, go the Jenkins route first
 
 ### How do I run it locally?
 
-You might want to set JAVA_HOME first.  The 2.11.x community build assumes
-Java 6; 2.11.x-jdk8 and 2.12.x, Java 8.
+You might want to set `JAVA_HOME` first.  The 2.11.x community build assumes Java 6; the others, Java 8.
 
-Then run:
+After picking a Scala version you want to test against, do e.g.:
 
-    ./run.sh
+    version=2.12.x-933bab2-nightly ./run.sh
 
 While you wait, make yourself a sandwich.  (Even better, make yourself a sandwich-making machine.)
 
 You can build just a subset if you want:
 
-    ./run.sh scalatest,scalacheck,specs2,utest
+    version=2.12.x-933bab2-nightly ./run.sh scalatest,scalacheck,specs2,utest
 
-See further notes at https://github.com/scala/community-builds/issues/162.
+This will build only the listed projects and their dependencies.  (In the Jenkins GUI, use the `projects` setting for this.)
 
 ## Scala and sbt versions
 
@@ -100,9 +102,9 @@ What typically goes wrong with the community build?
 
 Over time, the builds get slower: as we add more projects, as the projects themselves grow, as we add more resolvers to the config file, etc.
 
-In PRs such as https://github.com/scala/scala-jenkins-infra/pull/129 we try to set the timeouts high enough so that the builds will normally pass, but low enough so that if builds start taking abnormally long, we are made aware of it, and are forced to make a conscious decision about whether to just increase the timeouts again, or try to figure out whether there's some performance problem we ought to tackle directly. (On the subject of performance, see especially https://github.com/scala/community-builds/issues/152.)
+In PRs such as https://github.com/scala/scala-jenkins-infra/pull/129 we try to set the timeouts high enough so that the builds will normally pass, but low enough so that if builds start taking abnormally long, we are made aware of it, and are forced to make a conscious decision about whether to just increase the timeouts again, or try to figure out whether there's some performance problem we ought to tackle directly.
 
-If a build does time out, usually you can just run it again with the `scala_ref` pegged to the same SHA as the failed run, and the new run will finish much faster thanks to dbuild's caching.
+If a build does time out, usually you can just run it again with the same parameters, and the new run will finish much faster thanks to dbuild's caching.
 
 ### Servers run out of disk space
 
@@ -112,11 +114,11 @@ It is normal for disk usage to creep up slowly over time, and eventually a behem
 
 ### Upstream changes cause regression
 
-As you'll see in common.conf, we actively track current development branches of many projects, so if a build fails, the cause isn't always your last change to the build config. It might just be because some project's code changed since the last time you built and tested it.
+As you'll see in `project-refs.conf`, we actively track current development branches of many projects, so if a build fails, the cause isn't always your last change to the build config. It might just be because some project's code changed since the last time you built and tested it.
 
 In response, you can either:
 
-* continue tracking but add something to `common.conf` to address the problem (e.g. by disabling a subproject, changing the build settings, etc.)
+* continue tracking but add something to `community.dbuild` to address the problem (e.g. by disabling a subproject, changing the build settings, etc.)
 * freeze at an older rev (perhaps also forking to make a needed change)
     * when depending on an old rev it's better to depend on a version tag than a raw SHA
     * if you fork, include in your comment what the fork point was and why; be nice to future you and future maintainers
@@ -137,15 +139,15 @@ If a particular project regresses often, it may be worth contacting the project 
 
 ### Project's build is too picky
 
-e.g., they might be using `-Xfatal-warnings`. It's rarely worth the effort to maintain that high a standard in the context of the community build.
+e.g., they might be using `-Xfatal-warnings`. It's rarely worth the effort to maintain that high a standard in the context of the community build. There are examples in `community.dbuild` of how to disable this.
 
-or the build might be picky about Scala version numbers and get confused by the weird version numbers dbuild uses, which look like `2.11.8-dbuildx0440b2caf5dc5207f7d67789880cb0d0d9ac47c2`
+or the build might be picky about Scala version numbers and get confused by the unusual/unexpected `scalaVersion` and `scalaBinaryVersion` values that are used in the community build.
 
 or the build might be sensitive to sbt version. normally we use the latest sbt version to build everything, but that might fail for certain projects. `common.conf` has examples of how to force a lower sbt version for a certain project
 
 ### Missing resolver
 
-If a dependency of a project's build definition (typically an sbt plugin, or a library that plugin depends on) can't be found, you'll need to add a resolver to the list near the top of `common.conf`.
+If a dependency of a project's build definition (typically an sbt plugin, or a library that plugin depends on) can't be found, you'll need to add a resolver to the Artifactory config on scala-ci.
 
 You might also need to add a resolver if a project has a binary Java dependency that isn't on Maven Central.
 
@@ -167,17 +169,17 @@ We try to use dbuild's "spaces" feature as little as possible, since it makes th
 
 Sometimes, though, it may be necessary to support two different versions of the same project, if the versions are source-incompatible and both used by important projects. In that case, putting the different versions in separate spaces is the only way forward.
 
-Currently (October 2016) all three builds use just one space.  For a while, the 2.12.x build used multiple spaces in order to accommodate different versions of Specs2, but we were able to get rid of that.
+Currently (October 2016) all four builds use just one space.  For a while, the 2.12.x build used multiple spaces in order to accommodate different versions of Specs2, but we were able to get rid of that.
 
 ### Binary dependencies
 
-If some project is needed as a dependency but building it from source is too difficult or annoying, consider adding it as a binary dependency.  dbuild supports this with `system: "ivy"`; there are a few examples in common.conf.
+If some project is needed as a dependency but building it from source is too difficult or annoying, consider adding it as a binary dependency.  dbuild supports this with `system: "ivy"`; there are a few examples in the history.
 
 ## General advice
 
 ### Don't trust old forks
 
-We used to built sbt plugins too, not just libraries, and a lot of projects got forked in that era for reasons that no longer apply now that plugins and other build-definition dependencies are all binary.
+At present (October 2016) all forks in the 2.12.x build have recently been checked for being reasonably current, but we'll probably backslide on that as time passes.
 
 ### Get help from project maintainers
 
@@ -185,11 +187,15 @@ It's not your job to troubleshoot every failure yourself. Open a ticket, paste i
 
 ### Talk to the dbuild and RP teams
 
-Toni, Eugene, etc. They know more about dbuild, sbt, resolvers, Artifactory, etc than you ever will.
+Toni, Eugene, etc. They know more about dbuild, sbt, resolvers, Artifactory, etc than you ever will.  Everyone on the Scala team has a history with these things, too.
 
 ### Be patient
 
-The community build is important, but it is almost never urgent. It's fine if it takes a while for something to gets fixed: because you're waiting for a project maintainer, because you're waiting for slow builds to finish, because a change needs multiple rounds of testing to get right, etc. It's common for this to drag on for days and weeks. It's fine, all three builds don't need to be completely green 100% of the time. The community build is a moving target.
+The community build is important, but it is usually not urgent.
+
+Now that the community build is part of our nightly release flows, it's fairly urgent to find *some* solution if something is failing, perhaps by freezing, forking, or commenting out the offending project.
+
+After that, it's fine if it takes a while to go back and find a longer-term solution: because you're waiting for a project maintainer, because you're waiting for slow builds to finish, because a change needs multiple rounds of testing to get right, etc. It's common for this to drag on for days and weeks. It's fine. The community build is a moving target.
 
 ### Leave bread crumbs
 
