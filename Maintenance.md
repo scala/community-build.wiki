@@ -129,6 +129,8 @@ We encourage upstream maintainers not to leave intermittently failing tests in t
 
 If you must disable tests, try to do it just for an offending subproject, if there is one, rather than the whole build.
 
+`extra.run-tests: false` disables not only running tests, but also compiling them. If there are test failures, instead first try `extra.test-tasks: ["compile"]`, so we at least compile the tests.
+
 ### Project includes an unnecessary or unstable subproject
 
 Some people's builds are a grab bag of stable vs unstable, official vs experimental stuff. If a failure can be isolated to a particular subproject, and if other people don't depend on it, you can just skip it (see examples in `common.conf`).
