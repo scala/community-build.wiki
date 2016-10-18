@@ -13,7 +13,7 @@ See the repo [commit log](https://github.com/scala/community-builds/commits/2.12
 
 ## Where does this run?
 
-The community build is typically run as part of Scala's
+A community build is typically run as part of Scala's
 CI infrastructure, as documented in the
 [scala-jenkins-infra README](https://github.com/scala/scala-jenkins-infra/blob/master/README.md).
 
