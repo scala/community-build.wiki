@@ -30,7 +30,7 @@ Each build has parameters, with an appropriate set of defaults. When manually tr
 
 * `repo_user`: if you're testing a change in your fork of the community-builds repo, change this from `scala` to your own GitHub user name
 * `repo_ref`: your change in your fork is presumably in a feature branch, so put the branch name here
-* `version`: this is a Scala version number such as `2.12.x-933bab2-nightly`
+* `version`: this is a Scala version number such as `2.12.x-933bab2-nightly` (nightly Scala) or `2.12.x-933bab2-SNAPSHOT` (Scala from PR validation)
     * dbuild caches results from previous runs of the community build, so when testing changes, your first choice will to be use a version number for which a recent fully-green build exists.
 
 Manually aborting a community build through the Jenkins UI doesn't lose any completed and cached builds; so if you have additional changes you want to test, it's OK to abort an existing run and start a new one with your additional changes.
