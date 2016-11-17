@@ -22,7 +22,7 @@ The community builds are (as of October 2016) now included in our nightly-build 
 Build results are viewable on [scala-ci.typesafe.com](https://scala-ci.typesafe.com).
 (For example, see the [2.12.x results](https://scala-ci.typesafe.com/job/scala-2.12.x-integrate-community-build/).)
 
-Sometimes we manually trigger runs in order to test a pull request in the scala/scala repo. (As of October 2016, this isn't working; it's https://github.com/scala/community-builds/issues/284 .)
+Sometimes we manually trigger runs in order to test a pull request in the scala/scala repo.
 
 See also the "Local runs" section of [[Maintenance]]
 
