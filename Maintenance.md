@@ -66,36 +66,6 @@ and so on. In practice, counterexamples are abundant.
 
 Regardless, as long as we include lots of projects, with lots of code, in reasonably recent versions, we're doing pretty well. We're not trying to provide the entire Scala community with CI.
 
-## Local runs
-
-### Should I run it locally?
-
-If you're a library author, yes.
-
-If you're maintaining the community build as a whole, go the Jenkins route first and get familiar with that as it's usually more practical. You can decide later whether to supplement Jenkins with local runs.
-
-### How do I run it locally?
-
-You might want to set `JAVA_HOME` first.  The 2.11.x community build assumes Java 6; the others, Java 8.
-
-Then do:
-
-    ./run.sh
-
-That's it. It will take hours, so while you wait, make yourself a sandwich. (Even better, make yourself a sandwich-making machine.)
-
-You're also free to specify the nightly Scala you want:
-
-    version=2.12.x-933bab2-nightly ./run.sh
-
-but you don't have to; the last successful nightly will be used.
-
-You can build just a subset if you want:
-
-    ./run.sh scalatest,scalacheck,specs2,utest
-
-This will build only the listed projects and their dependencies.  (In the Jenkins GUI, use the `projects` setting for this.)
-
 ## Scala and sbt versions
 
 Every so often, check to see if we're using the latest Scala and the latest sbt to do extractions and builds, and bump the versions if not.  Use `git grep` to find all the places that need to be updated.
