@@ -78,15 +78,21 @@ If you're maintaining the community build as a whole, go the Jenkins route first
 
 You might want to set `JAVA_HOME` first.  The 2.11.x community build assumes Java 6; the others, Java 8.
 
-After picking a Scala version you want to test against, do e.g.:
+Then do:
+
+    ./run.sh
+
+That's it. It will take hours, so while you wait, make yourself a sandwich. (Even better, make yourself a sandwich-making machine.)
+
+You're also free to specify the nightly Scala you want:
 
     version=2.12.x-933bab2-nightly ./run.sh
 
-While you wait, make yourself a sandwich.  (Even better, make yourself a sandwich-making machine.)
+but you don't have to; the last successful nightly will be used.
 
 You can build just a subset if you want:
 
-    version=2.12.x-933bab2-nightly ./run.sh scalatest,scalacheck,specs2,utest
+    ./run.sh scalatest,scalacheck,specs2,utest
 
 This will build only the listed projects and their dependencies.  (In the Jenkins GUI, use the `projects` setting for this.)
 
