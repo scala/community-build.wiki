@@ -24,7 +24,11 @@ Build results are viewable on [scala-ci.typesafe.com](https://scala-ci.typesafe.
 
 Sometimes we manually trigger runs in order to test a pull request in the scala/scala repo.
 
-See also the "Local runs" section of [[Maintenance]]
+## Can I run it locally?
+
+Sure, just clone the repo and `./run.sh`.
+
+For more details, see [[Local runs]].
 
 ## What variations of the build exist?
 
