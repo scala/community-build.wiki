@@ -22,7 +22,7 @@ You'll need at least a basic grounding in what dbuild is about; so at least skim
 
 Don't forget to login into Jenkins, or you won't see all of the options that are available. Jenkins is exceptionally eager to log you out again, so prepare to find yourself clicking that "login" link a lot. (Help wanted: find out why that is and fix it?)
 
-There are four community builds: the 2.11.x (JDK6) and 2.11.x-jdk8 (JDK8) builds in the 2.11.x tab in Jenkins, and the 2.12.0 and 2.12.x builds in their respective tabs.
+There are four community builds: the 2.11.x (JDK6) and 2.11.x-jdk8 (JDK8) builds in the 2.11.x tab in Jenkins, and the 2.12.x and 2.13.x builds in their respective tabs.
 
 Except for 2.11.x-jdk8, the builds run nightly as part of the `release-main` flows on each branch. When you're actively maintaining the builds, you'll be triggering a lot of runs manually. The "rebuild last" button is handy for this.
 
@@ -30,24 +30,22 @@ Each build has parameters, with an appropriate set of defaults. When manually tr
 
 * `repo_user`: if you're testing a change in your fork of the community-builds repo, change this from `scala` to your own GitHub user name
 * `repo_ref`: your change in your fork is presumably in a feature branch, so put the branch name here
-* `version`: this is a Scala version number such as `2.12.x-933bab2-nightly` (nightly Scala) or `2.12.x-933bab2-SNAPSHOT` (Scala from PR validation)
+* `version`: this is a Scala version number such as `2.12.1-933bab2-nightly` (nightly Scala) or `2.12.1-933bab2-SNAPSHOT` (Scala from PR validation)
     * dbuild caches results from previous runs of the community build, so when testing changes, your first choice will to be use a version number for which a recent fully-green build exists.
 
 Manually aborting a community build through the Jenkins UI doesn't lose any completed and cached builds; so if you have additional changes you want to test, it's OK to abort an existing run and start a new one with your additional changes.
 
 ## Branches
 
-As mentioned already, there are four builds: 2.11.x on JDK6 (`2.11.x` branch in this repo), 2.11.x on JDK8 (`2.11.x-jdk8` branch in this repo), and 2.12.0 and 2.12.x on JDK8 (`2.12.0` and `2.12.x` branches in this repo).
+As mentioned already, there are four builds: 2.11.x on JDK6 (`2.11.x` branch in this repo), 2.11.x on JDK8 (`2.11.x-jdk8` branch in this repo), and 2.12.x and 2.13.x on JDK8 (`2.12.x` and `2.13.x` branches in this repo).
 
 The contents of the various branches have now diverged substantially. Only the 2.12.x build is still actively developed; the older builds now receive only minimal maintenance.
 
-On the `2.12.0` branch, all included projects are frozen at fixed SHAs. This speeds rebuilding and narrows down the possible causes of failures.
+At Scala release time, we also make a branch with the same name as the Scala version number, so e.g. `2.12.0`, `2.12.1`, and so on. On these branches, all included projects are frozen at fixed SHAs. This speeds rebuilding and narrows down the possible causes of failures as we prepare a Scala release.
 
-We manually merge changes from `2.11.x` to `2.11.x-jdk8` and from there to `2.12.x`. There isn't any schedule or automation for this, it's just something we do when we remember to.
+We manually merge changes from `2.11.x` to `2.11.x-jdk8` and from there to `2.12.x`, and from there to `2.13.x`. There isn't any schedule or automation for this, it's just something we do when we remember to.
 
-After Scala 2.12.0 is released, we'll create a 2.13.x branch in the scala/scala repo and a corresponding community build.
-
-Both 2.11 builds run on jenkins-worker-behemoth-1 only; the 2.12 builds run on jenkins-worker-behemoth-2 only. They are assigned to particular nodes to get the greatest advantage of dbuild's build caching.
+The 2.11 and 2.13 builds run on jenkins-worker-behemoth-1 only.  The 2.12 build runs on jenkins-worker-behemoth-2 only. They are assigned to particular workers to get the greatest advantage of dbuild's build caching.
 
 ## Quality standard
 
@@ -147,7 +145,7 @@ We try to use dbuild's "spaces" feature as little as possible, since it makes th
 
 Sometimes, though, it may be necessary to support two different versions of the same project, if the versions are source-incompatible and both used by important projects. In that case, putting the different versions in separate spaces is the only way forward.
 
-Currently (October 2016) all four builds use just one space.  For a while, the 2.12.x build used multiple spaces in order to accommodate different versions of Specs2, but we were able to get rid of that.
+Currently (November 2016) all the builds use just one space.  (For a while, the 2.12.x build used multiple spaces in order to accommodate different versions of Specs2, but we were able to get rid of that.)
 
 ### Binary dependencies
 
@@ -157,7 +155,7 @@ If some project is needed as a dependency but building it from source is too dif
 
 ### Don't trust old forks
 
-At present (October 2016) all forks in the 2.12.x build have recently been checked for being reasonably current, but we'll probably backslide on that as time passes.
+At present (November 2016) all forks in the 2.12.x build have recently been checked for being reasonably current, but we'll probably backslide on that as time passes.
 
 ### Get help from project maintainers
 

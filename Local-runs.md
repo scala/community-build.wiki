@@ -16,11 +16,11 @@ Then do:
 
 That's it. It will take hours, so while you wait, make yourself a sandwich. (Even better, make yourself a sandwich-making machine.)
 
-You're also free to specify the nightly Scala you want:
+You're also free to specify the nightly Scala you want, e.g.:
 
-    version=2.12.x-933bab2-nightly ./run.sh
+    version=2.12.1-933bab2-nightly ./run.sh
 
-but you don't have to; the last successful nightly will be used.
+but you don't have to.  If you don't, the last successful nightly will be used.
 
 You can build just a subset if you want:
 

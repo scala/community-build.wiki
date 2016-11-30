@@ -18,9 +18,9 @@ But should you submit a pull request to be added to the official build?
     * If you have a branch where you never, ever commit changes that break CI, great, we'll track that. Else, we'll just point to a particular tag or SHA. (Which can then be updated from time to time.)
 * Your tests should not be prone to spurious failures.
     * Note that it's really best if we can run your tests. But if we have to disable them and can only check to make sure your code compiles, well, it's better than nothing.
-* Your project must be able to correctly handle Scala version numbers such as `2.12.x-933bab2-nightly`.
+* Your project must be able to correctly handle Scala version numbers such as `2.12.1-933bab2-nightly`.
     * Instead of taking apart `scalaVersion.value` yourself, use sbt's `CrossVersion.partialVersion`.
-    * Don't assume that `scalaBinaryVersion` is always a short string such as `2.12`. It might be e.g. `2.12.0-RC1` or `2.12.x-933bab2-nightly`. Again, use `CrossVersion.partialVersion`.
+    * Don't assume that `scalaBinaryVersion` is always a short string such as `2.12`. It might be e.g. `2.12.0-RC1` or `2.12.1-933bab2-nightly`. Again, use `CrossVersion.partialVersion`.
 
 some non-requirements:
 
@@ -50,6 +50,6 @@ You probably have two motives:
 
 Re goal #1: thank you! Your interest and concern is very much appreciated.
 
-But for both goals, you don't really need dbuild. We publish nightly builds of Scala 2.12, so you can just do your testing with those.
+But for both goals, you don't really need dbuild. We publish nightly builds of Scala 2.11 and 2.12 and 2.13, so you can just do your testing with those.
 
-It would be marvelous, and we would be grateful, if you used your own preferred CI setup (for example, Travis-CI) to routinely build your own project against the latest nightly builds of Scala 2.12. Please let us know (for example, by opening a bug report, or by talking to us on Gitter, the mailing lists, etc) about any suspected regressions that you find.
+It would be marvelous, and we would be grateful, if you used your own preferred CI setup (for example, Travis-CI) to routinely build your own project against the latest nightly builds. Please let us know (for example, by opening a bug report, or by talking to us on Gitter, the mailing lists, etc) about any suspected regressions that you find.
