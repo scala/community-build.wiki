@@ -153,6 +153,21 @@ If some project is needed as a dependency but building it from source is too dif
 
 ## General advice
 
+### Put forks in the scalacommunitybuild organization
+
+https://github.com/scalacommunitybuild was created so we don't end up
+using forks scattered around various personal accounts.  (You'll see
+such personal forks in the 2.11 builds, where we haven't bothered to
+clean up.)  We don't want to use forks that might be lost, and we
+don't want to depend on commits that might disappear, either.
+
+(In the future we might use the organization for freezing, too, not just
+forking.  Anytime we freeze either an individual project, or freeze
+all of the projects at release time, there is a danger of the commit
+we froze at disppearing from GitHub later.  If we only froze to
+commits stored in the scalacommunitybuild organization, that danger
+would go away.)
+
 ### Don't trust old forks
 
 At present (November 2016) all forks in the 2.12.x build have recently been checked for being reasonably current, but we'll probably backslide on that as time passes.
