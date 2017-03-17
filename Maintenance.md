@@ -53,7 +53,7 @@ You'll want to look over the issues in https://github.com/scala/community-builds
 
 In an ideal world:
 
-* every significant Lightbend/EPFL library would be included
+* every significant Lightbend and Scala Center library would be included
 * every popular third-party open-source Scala library would be included
     * and perhaps also some important Scala codebases that aren't themselves libraries
 * every included project would be tracked from a recent yet stable branch

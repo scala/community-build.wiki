@@ -11,7 +11,7 @@ But should you submit a pull request to be added to the official build?
 * Your project must be an open-source project hosted in a public Git repository.
     * At the moment, everything in the community build is hosted on GitHub. We assume other hosting services would work, though.
     * If you use a different version control system such as Subversion or Mercurial, consider establishing a Git mirror.
-* Your project must not be Scala.js-only; it must support Scala on the JVM. (It's fine if both are supported, but we must disable the Scala.js portion of your build, since at present we are only targeting JVM Scala.)
+* Your project must target JVM Scala. (It's fine if other back ends such as Scala.js are supported, but we will disable those portions of your build.)
 * All of your transitive Scala-based dependencies must be in the community build as well.
     * Furthermore, your project must be source-compatible with the versions of those dependencies that are in the community build. (Everything in the community build is built from source, so it doesn't matter what exact version your `libraryDependencies` lists; dbuild will override it.)
     * Note that Java-based dependencies are never a problem; dbuild will just pull those binary JARs from Maven Central. It's only Scala-based dependencies that need to be explicitly included in the community build so they can be rebuilt from source.
@@ -21,7 +21,7 @@ But should you submit a pull request to be added to the official build?
     * Note that it's really best if we can run your tests. But if we have to disable them and can only check to make sure your code compiles, well, it's better than nothing.
 * Your project must be able to correctly handle Scala version numbers such as `2.12.1-933bab2-nightly`.
     * Instead of taking apart `scalaVersion.value` yourself, use sbt's `CrossVersion.partialVersion`.
-    * Don't assume that `scalaBinaryVersion` is always a short string such as `2.12`. It might be e.g. `2.12.0-RC1` or `2.12.1-933bab2-nightly`. Again, use `CrossVersion.partialVersion`.
+    * Don't assume that `scalaBinaryVersion` is always a short string such as `2.12`. It might be e.g. `2.12.0-RC1` or `2.12.1-bin-933bab2`. Again, use `CrossVersion.partialVersion`.
 
 some non-requirements:
 

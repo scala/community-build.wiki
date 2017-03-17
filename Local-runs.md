@@ -8,7 +8,7 @@ If you're maintaining the community build as a whole, go the Jenkins route first
 
 ### How do I run it locally?
 
-You might want to set `JAVA_HOME` first.  The 2.11.x community build assumes Java 6; the others, Java 8.
+You might want to set `JAVA_HOME` first.  You must use Java 8.  (Perhaps Java 9 works, we haven't tried it yet.)
 
 Then do:
 
@@ -18,7 +18,7 @@ That's it. It will take hours, so while you wait, make yourself a sandwich. (Eve
 
 You're also free to specify the nightly Scala you want, e.g.:
 
-    version=2.12.1-933bab2-nightly ./run.sh
+    version=2.12.1-bin-933bab2 ./run.sh
 
 but you don't have to.  If you don't, the last successful nightly will be used.
 

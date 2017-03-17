@@ -7,7 +7,8 @@ see the [README](https://github.com/scala/community-builds/blob/2.12.x/README.md
 Primarily the Scala team at Lightbend, with help from:
 
 * the maintainers of the included libraries (you?)
-* the dbuild maintainers and others at Lightbend and EPFL
+* the dbuild maintainers
+* others at Lightbend and the Scala Center
 
 See the repo [commit log](https://github.com/scala/community-builds/commits/2.12.x) to see who specifically has been most active recently.
 
@@ -17,7 +18,7 @@ A community build is typically run as part of Scala's
 CI infrastructure, as documented in the
 [scala-jenkins-infra README](https://github.com/scala/scala-jenkins-infra/blob/master/README.md).
 
-The community builds are (as of October 2016) now included in our nightly-build jobs on Jenkins.
+The community builds are included in Scala's nightly-build jobs on Jenkins.
 
 Build results are viewable on [scala-ci.typesafe.com](https://scala-ci.typesafe.com).
 (For example, see the [2.12.x results](https://scala-ci.typesafe.com/job/scala-2.12.x-integrate-community-build/).)
@@ -57,7 +58,7 @@ Of course, many projects support both JVM Scala and Scala.js. That's not a probl
 
 ## How do I add my project?
 
-On the `2.12.x` branch, edit `community.build` and `project-refs.conf` and submit a PR with the change. (The PR doesn't necessarily need to be fully baked; it can be a starting point for conversation and collaboration.)
+On the `2.12.x` branch, in the `configs` directory, edit `community.build` and `project-refs.conf` and submit a PR with the change. (The PR doesn't necessarily need to be fully baked; it can be a starting point for conversation and collaboration.)
 
 The [dbuild documentation](http://typesafehub.github.com/dbuild) might help.
 
