@@ -50,11 +50,11 @@ Further details on these variations is [here](https://github.com/scala/community
 
 See [[Eligibility]].
 
-## Is Scala.js supported?
+## Is Scala.js or Scala Native supported?
 
-Sorry, not yet. We do build Scala.js itself and run its tests, but we cannot (yet?) build Scala.js-based projects.
+Sorry, not yet. We do build Scala.js itself and run its tests, but we cannot (yet?) build Scala.js or Scala Native projects.
 
-Of course, many projects support both JVM Scala and Scala.js. That's not a problem for the community build; we just disable the Scala.js portion.
+Of course, many projects support multiple back ends. That's not a problem for the community build; we just disable the non-JVM portions.
 
 ## How do I add my project?
 
