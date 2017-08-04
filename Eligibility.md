@@ -36,7 +36,7 @@ we _don't_ accept:
 
 ### Other requirements
 
-At present, everything in the community build is an established open-source library on which a substantial number of other projects depend (directly or transitively).
+At present, everything in the community build is an established open-source library on which a substantial number of other projects (open or closed source) depend (directly or transitively).
 
 In the future, we might broaden the scope, but for now, we cannot accept other kinds of projects.
 
