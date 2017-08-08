@@ -12,6 +12,10 @@ Primarily the Scala team at Lightbend, with help from:
 
 See the repo [commit log](https://github.com/scala/community-builds/commits/2.12.x) to see who specifically has been most active recently.
 
+## What projects are included?
+
+as of August 2017, there are **109** projects in [the config file](https://github.com/scala/community-builds/blob/2.12.x/configs/project-refs.conf)
+
 ## Where does this run?
 
 A community build is typically run as part of Scala's
