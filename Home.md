@@ -27,7 +27,19 @@ The community builds are included in Scala's nightly-build jobs on Jenkins.
 Build results are viewable on [scala-ci.typesafe.com](https://scala-ci.typesafe.com).
 (For example, see the [2.12.x results](https://scala-ci.typesafe.com/job/scala-2.12.x-integrate-community-build/).)
 
-Sometimes we manually trigger runs in order to test a pull request in the scala/scala repo.
+## Can I run it against a pull request in scala/scala?
+
+Yes.  Just comment on the PR and ask, and someone on the Scala team
+will manually trigger a run for you.  (And if you often need to
+trigger such runs, you can ask us to grant you the needed Jenkins
+access to trigger runs yourself.)
+
+(How does it work?
+[As documented in the scala/scala README](https://github.com/scala/scala/blob/2.13.x/README.md#scala-ci),
+every PR results in a new Scala version being published to a special
+resolver.  The community build Jenkins is already set up to use that
+resolver, so we only need to specify the `version` field in the
+Jenkins job parameters.)
 
 ## Can I run it locally?
 

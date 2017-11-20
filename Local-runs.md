@@ -27,3 +27,17 @@ You can build just a subset if you want:
     ./run.sh scalatest,scalacheck,specs2,utest
 
 This will build only the listed projects and their dependencies.  (In the Jenkins GUI, use the `projects` setting for this.)
+
+### Can I use a locally built Scala?
+
+Yes, `version=` works with any Scala version dbuild can resolve.
+
+After `publishLocal` in scala/scala you'll see e.g.
+
+    published ivy to /Users/tisue/.ivy2/local/org.scala-lang/scala-compiler/2.12.5-bin-SNAPSHOT/ivys/ivy.xml
+
+So then you can:
+
+    version=2.12.5-bin-SNAPSHOT ./run.sh
+
+This works because `configs/resolvers.conf` includes `local`.
