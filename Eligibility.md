@@ -33,7 +33,8 @@ some non-requirements:
 
 we _don't_ accept:
 
-* sbt plugins, since sbt still uses Scala 2.10
+* sbt 0.13 plugins, since sbt 0.13 still uses Scala 2.10
+* sbt 1 plugins. perhaps we could, but for now it's out of scope.
     * if only part of your project is an sbt plugin, make sure it's in a subproject so we can explicitly exclude it
 
 ### Other requirements
