@@ -4,6 +4,10 @@
 
 the numbers below are lines-of-code counts, counted by `cloc`, omitting blank lines and comments
 
+## By GitHub stars
+
+see https://github.com/sbt/sbt/wiki/library-sbt-1.x-migration
+
 ## By size
 
 ```
