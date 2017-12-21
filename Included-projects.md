@@ -4,6 +4,8 @@
 
 the numbers below are lines-of-code counts, counted by `cloc`, omitting blank lines and comments
 
+## By size
+
 ```
   1001083 scalatest-tests
    241654 scala-collections-laws
@@ -150,4 +152,154 @@ the numbers below are lines-of-code counts, counted by `cloc`, omitting blank li
       146 jawn-fs2
       111 semanticdb-sbt
       107 sbt-testng
+```
+
+## Alphabetical
+
+```
+      641 acyclic
+    18242 akka-actor
+     1033 akka-contrib-extra
+    54239 akka-http
+     1385 akka-http-session
+      444 akka-http-cors
+   185608 akka-more
+    10580 akka-persistence-cassandra
+     2783 algebra
+    13663 ammonite
+     5259 argonaut
+      870 atto
+      708 autowire
+      478 base64
+     2875 better-files
+     7639 blaze
+    43437 breeze
+     2375 cachecontrol
+     1296 case-app
+     1024 catalysts
+    22113 cats
+     1650 cats-effect
+     8425 circe
+      492 circe-config
+     5561 conductr-lib
+     9548 coursier
+      258 discipline
+     1770 dispatch
+     4376 doodle
+    10992 elastic4s
+      886 fansi
+     6905 fastparse
+     8649 fs2
+     1072 genjavadoc
+      538 geny
+     2508 gigahorse
+     9718 github4s
+    26555 http4s
+      400 http4s-websocket
+     4560 jackson-module-scala
+     1798 jawn-0-10
+     2143 jawn-0-11
+      146 jawn-fs2
+     4817 json4s
+      465 kind-projector
+     4519 kxbmap-configs
+     7814 lagom
+     4222 lift-json
+     1112 lightbend-emoji
+      614 log4s
+      211 machinist
+      571 macro-compat
+     2910 macro-paradise
+     4030 meta-paradise
+     1136 metaconfig-old
+      970 metaconfig-new
+     1833 mima
+      759 minitest
+    61218 monix
+     3963 monocle
+      417 multibot
+     1042 nscala-time
+     3329 nyaya
+     1246 paiges
+     3363 paradox
+     1428 parboiled
+     5770 parboiled2
+      731 pcplod
+    31328 play-core
+      925 play-doc
+     8348 play-json
+      786 play-webgoat
+     3953 play-ws
+     2075 pprint
+     4238 pureconfig
+     1988 sbinary
+    30768 sbt
+     2236 sbt-io
+    13813 sbt-librarymanagement
+      107 sbt-testng
+     3606 sbt-util
+     5187 scala-async
+   241654 scala-collections-laws
+     2516 scala-continuations
+    76366 scala-debugger
+     8045 scala-gopher
+     6258 scala-java8-compat
+   145530 scala-js
+     1862 scala-json-ast
+     1014 scala-logging
+     2050 scala-parser-combinators
+     1950 scala-partest
+     1398 scala-records
+    41786 scala-refactoring
+      607 scala-ssh
+    11153 scala-stm
+     5780 scala-swing
+      719 scala-xml-quote
+     5387 scalacheck
+     1799 scalacheck-shapeless
+    16521 scalachess
+     7923 scaladex
+     6713 scalafix
+     8176 scalafmt
+     1327 scalaj-http
+      255 scalalib
+    27435 scalameta-2
+    20639 scalameta-1
+     5445 scalameter
+     2393 scalamock
+    12733 scalapb
+      281 scalapb-lenses
+     9560 scalaprops
+    13259 scalariform
+     7985 scalastyle
+     3459 scalatags
+    58942 scalatest
+  1001083 scalatest-tests
+     1935 scalatex
+    40673 scalaz
+    25546 scalikejdbc
+     4888 scallop
+     3236 scodec
+     3544 scodec-bits
+     1848 scopt
+     3269 scoverage
+      111 semanticdb-sbt
+    29578 shapeless
+      909 simulacrum
+     8593 sjson-new
+     1262 sksamuel-exts
+    25538 slick
+      497 sourcecode
+    36187 specs2
+    39301 spire
+     2699 spray-json
+     3600 ssl-config
+      530 tut
+     2171 twirl
+    39888 twitter-util
+      884 twotails
+    14714 unfiltered
+     2798 upickle
+     3516 utest
+    27987 zinc
 ```
