@@ -39,9 +39,9 @@ we _don't_ accept:
 
 ### Other requirements
 
-At present, everything in the community build is an established open-source library on which a substantial number of other projects (open or closed source) depend (directly or transitively).
+Nearly everything in the community build is an established open-source library on which a substantial number of other projects (open or closed source) depend (directly or transitively).
 
-In the future, we might broaden the scope, but for now, we cannot accept other kinds of projects.
+In the future, we might broaden the scope, but for now, we cannot usually accept other kinds of projects.
 
 #### Aww, really?
 
