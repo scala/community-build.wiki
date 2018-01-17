@@ -14,7 +14,7 @@ See the repo [commit log](https://github.com/scala/community-builds/commits/2.12
 
 ## What projects are included?
 
-as of August 2017, there are **109** projects in [the config file](https://github.com/scala/community-builds/blob/2.12.x/configs/project-refs.conf)
+as of December 2017, there are **145** projects in [the config file](https://github.com/scala/community-builds/blob/2.12.x/configs/project-refs.conf)
 
 ## Where does this run?
 
