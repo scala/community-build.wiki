@@ -41,7 +41,7 @@ we _don't_ accept:
 
 Nearly everything in the community build is an established open-source library on which a substantial number of other projects (open or closed source) depend (directly or transitively).
 
-In the future, we might broaden the scope, but for now, we cannot usually accept other kinds of projects.
+We do include a sprinkling of other sorts of things, in the interest of having a diverse collection. If you're wondering if something in particular would fit, it doesn't hurt to ask ([on Gitter](https://gitter.im/scala/community-builds), or open an issue).
 
 #### Aww, really?
 
