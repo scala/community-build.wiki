@@ -43,9 +43,7 @@ Nearly everything in the community build is an established open-source library o
 
 We do include a sprinkling of other sorts of things, in the interest of having a diverse collection. If you're wondering if something in particular would fit, it doesn't hurt to ask ([on Gitter](https://gitter.im/scala/community-builds), or open an issue).
 
-#### Aww, really?
-
-Sorry, yeah.
+#### You don't want my project? Really?
 
 You probably have two motives:
 
