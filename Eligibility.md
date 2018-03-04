@@ -39,9 +39,11 @@ we _don't_ accept:
 
 ### Other requirements
 
-Nearly everything in the community build is an established open-source library on which a substantial number of other projects (open or closed source) depend (directly or transitively).
+Most everything in the community build is an established open-source library on which a substantial number of other projects (open or closed source) depend (directly or transitively).
 
-We do include a sprinkling of other sorts of things, in the interest of having a diverse collection. If you're wondering if something in particular would fit, it doesn't hurt to ask ([on Gitter](https://gitter.im/scala/community-builds), or open an issue).
+We do include a sampling of other sorts of things, in the interest of having a diverse collection. Projects that have a history of catching Scala regressions are good to get in. So are projects that exercise Scala features that are otherwise underexercised in the build.
+
+If you're wondering if something in particular would fit, it doesn't hurt to ask ([on Gitter](https://gitter.im/scala/community-builds), or open an issue).
 
 #### You don't want my project? Really?
 
