@@ -76,7 +76,7 @@ Of course, many projects support multiple back ends. That's not a problem for th
 
 On the `2.12.x` branch, in the `configs` directory, edit `community.build` and `project-refs.conf` and submit a PR with the change. (The PR doesn't necessarily need to be fully baked; it can be a starting point for conversation and collaboration.)
 
-The [dbuild documentation](http://typesafehub.github.com/dbuild) might help.
+The [dbuild documentation](https://lightbend.github.io/dbuild/) might help.
 
 See also [[Maintenance]] for a great deal of relevant practical advice.
 

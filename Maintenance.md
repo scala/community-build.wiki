@@ -16,7 +16,7 @@ Getting set up to make scala-jenkins-infra is harder; you might wait and see if 
 
 dbuild is the meta-build-tool that is the foundation of the community build. (It was also used to build version 1 of Lightbend's [Reactive Platform](https://www.lightbend.com/platform).)
 
-You'll need at least a basic grounding in what dbuild is about; so at least skim through the dbuild manual at https://typesafehub.github.io/dbuild/ . If it isn't clear 1) why something like dbuild is needed for this, and 2) basically how dbuild does its job, talk to someone on the Scala or RP teams about it.
+You'll need at least a basic grounding in what dbuild is about; so at least skim through the dbuild manual at https://lightbend.github.io/dbuild/ . If it isn't clear 1) why something like dbuild is needed for this, and 2) basically how dbuild does its job, talk to someone on the Scala or RP teams about it.
 
 ## Jenkins
 
