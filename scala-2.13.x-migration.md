@@ -171,3 +171,9 @@
 | wartremover/wartremover                               |   |       |
 | wheaties/TwoTails                                     |   |       |
 | zainab-ali/fs2-reactive-streams                       |   |       |
+
+## What's next ?
+
+![out](https://user-images.githubusercontent.com/921490/41471370-bcba4814-70b3-11e8-9a09-ab27a3c9137c.png)
+
+https://gist.github.com/MasseGuillaume/990898413e7fb7013792034b09055c1f
