@@ -136,7 +136,7 @@
 | scalaz/scalaz                                         | ✓ | https://github.com/scalaz/scalaz/pull/1730 |
 | scallop/scallop                                       |   | https://github.com/scallop/scallop/pull/166 |
 | scodec/scodec                                         |   |       |
-| scodec/scodec-bits                                    |   |       |
+| scodec/scodec-bits                                    |   | https://github.com/scodec/scodec-bits/pull/91 |
 | scopt/scopt                                           |   |       |
 | scoverage/scalac-scoverage-plugin                     |   |       |
 | SethTisue/breeze                                      |   |       |
