@@ -1,0 +1,173 @@
+| Project                                               | D | PR/Commit |
+| ----------------------------------------------------- | - | ----- |
+| 47deg/github4s                                        |   |       |
+| akka/akka                                             |   |       |
+| akka/akka-http                                        |   |       |
+| akka/akka-persistence-cassandra                       |   |       |
+| alexarchambault/argonaut-shapeless                    |   |       |
+| alexarchambault/scalacheck-shapeless                  |   |       |
+| allanrenucci/scala-xml-quote                          |   |       |
+| argonaut-io/argonaut                                  |   | https://github.com/argonaut-io/argonaut/pull/304 |
+| atnos-org/eff                                         |   |       |
+| bmc/classutil                                         |   |       |
+| bmc/grizzled-scala                                    |   |       |
+| Chymyst/curryhoward                                   |   |       |
+| circe/circe                                           |   |       |
+| circe/circe-config                                    |   |       |
+| coursier/coursier                                     |   |       |
+| denisrosset/algebra                                   |   |       |
+| dispatch/reboot                                       |   |       |
+| dnvriend/akka-persistence-jdbc                        |   |       |
+| eed3si9n/expecty                                      |   |       |
+| eed3si9n/gigahorse                                    |   |       |
+| eed3si9n/sjson-new                                    |   |       |
+| ensime/pcplod                                         |   |       |
+| ensime/scala-debugger                                 |   |       |
+| erikvanoosten/metrics-scala                           |   |       |
+| estatico/scala-newtype                                |   |       |
+| etorreborre/specs2                                    |   |       |
+| FasterXML/jackson-module-scala                        |   |       |
+| foundweekends/giter8                                  |   |       |
+| fthomas/refined                                       |   |       |
+| fthomas/singleton-ops                                 |   |       |
+| functional-streams-for-scala/fs2                      |   |       |
+| ghik/silencer                                         |   |       |
+| hairyfotr/linter                                      |   |       |
+| hseeberger/akka-http-json                             |   |       |
+| http4s/blaze                                          |   |       |
+| http4s/http4s                                         |   |       |
+| http4s/http4s-websocket                               |   |       |
+| http4s/parboiled2                                     |   |       |
+| Ichoran/scala-collections-laws                        |   |       |
+| japgolly/nyaya                                        |   |       |
+| json4s/json4s                                         | ✓ | https://github.com/json4s/json4s/commit/4053ceedde625524cbfaf34d155fbbc6c1013236 |
+| julien-truffaut/Monocle                               |   |       |
+| kxbmap/configs                                        |   | https://github.com/kxbmap/configs/pull/30, https://github.com/kxbmap/configs/pull/31 |
+| lagom/lagom                                           |   |       |
+| lift/framework                                        |   |       |
+| lightbend/genjavadoc                                  |   |       |
+| lightbend/lightbend-emoji                             |   |       |
+| lightbend/migration-manager                           |   |       |
+| lightbend/scala-logging                               |   |       |
+| lightbend/scala-sculpt                                |   |       |
+| lightbend/ssl-config                                  |   |       |
+| lihaoyi/acyclic                                       |   |       |
+| lihaoyi/ammonite                                      |   |       |
+| lihaoyi/autowire                                      |   |       |
+| lihaoyi/fastparse                                     |   |       |
+| lihaoyi/geny                                          |   |       |
+| lihaoyi/pprint                                        |   |       |
+| lihaoyi/scalatags                                     |   |       |
+| lihaoyi/scalatex                                      |   |       |
+| lihaoyi/utest                                         |   | https://github.com/lihaoyi/utest/pull/163 |
+| Log4s/log4s                                           |   |       |
+| lomigmegard/akka-http-cors                            |   |       |
+| marklister/base64                                     |   |       |
+| mdedetrich/scalajson                                  |   |       |
+| milessabin/macro-compat                               | ✓ | https://github.com/milessabin/macro-compat/commit/b1bbe40105a649abf35511fe8e7de4c0419192f7 |
+| milessabin/shapeless                                  | ✓ | https://github.com/milessabin/shapeless/tree/shapeless-2.3.3-scala-2.13.0-M4 |
+| monix/minitest                                        | ✓ | https://github.com/monix/minitest/pull/18 |
+| mpilquist/simulacrum                                  |   |       |
+| nbronson/scala-stm                                    |   |       |
+| non/jawn                                              |   |       |
+| non/kind-projector                                    | ✓ | https://github.com/non/kind-projector/pull/68 |
+| non/spire                                             |   |       |
+| nscala-time/nscala-time                               | ✓ | https://github.com/nscala-time/nscala-time/pull/126 |
+| olafurpg/metaconfig                                   |   |       |
+| olafurpg/metaconfig                                   |   |       |
+| OlegYch/multibot                                      |   |       |
+| ornicar/scalachess                                    |   |       |
+| ornicar/scalalib                                      | ✓ |       |
+| pathikrit/better-files                                |   |       |
+| paulbutcher/ScalaMock                                 |   |       |
+| playframework/cachecontrol                            |   |       |
+| playframework/play-doc                                |   |       |
+| playframework/play-json                               |   |       |
+| playframework/play-webgoat                            |   |       |
+| playframework/play-ws                                 |   |       |
+| playframework/playframework                           |   |       |
+| playframework/twirl                                   |   |       |
+| plokhotnyuk/jsoniter-scala                            |   |       |
+| propensive/magnolia                                   |   | https://github.com/propensive/magnolia/pull/93 |
+| rickynils/scalacheck                                  | ✓ | https://github.com/rickynils/scalacheck/pull/391 |
+| rossabaker/jawn-fs2                                   |   |       |
+| rssh/scala-gopher                                     |   |       |
+| sbt/io                                                |   | https://github.com/sbt/io/commit/6c4364e6348e3f34c46eefac3db6596d3ee5cf54 |
+| sbt/librarymanagement                                 |   |       |
+| sbt/sbinary                                           |   | https://github.com/sbt/sbinary/pull/16 |
+| sbt/sbt                                               |   |       |
+| sbt/sbt-testng                                        | ✓ |       |
+| sbt/util                                              |   |       |
+| sbt/zinc                                              |   |       |
+| scala-ide/scala-refactoring                           |   |       |
+| scala-ide/scalariform                                 |   |       |
+| scala-js/scala-js                                     |   |       |
+| scala-js/scala-js                                     |   |       |
+| scala-records/scala-records                           |   |       |
+| scala/scala-async                                     |   |       |
+| scala/scala-collection-compat                         | ✓ |       |
+| scala/scala-continuations                             |   |       |
+| scala/scala-java8-compat                              |   | https://github.com/scala/scala-java8-compat/commits/2.13.x |
+| scala/scala-parser-combinators                        | ✓ | https://github.com/scala/scala-parser-combinators/pull/148 |
+| scala/scala-partest                                   |   |       |
+| scala/scala-swing                                     |   |       |
+| scala/scala-xml                                       | ✓ | https://github.com/scala/scala-xml/pull/222 |
+| scalacenter/scaladex                                  |   |       |
+| scalacommunitybuild/case-app                          |   |       |
+| scalacommunitybuild/fansi                             |   |       |
+| scalacommunitybuild/monix                             |   |       |
+| scalacommunitybuild/paradise                          |   | https://github.com/scala/scala/pull/6606 |
+| scalacommunitybuild/pureconfig                        |   |       |
+| scalacommunitybuild/scalafix                          |   |       |
+| scalacommunitybuild/scalameta                         |   |       |
+| scalacommunitybuild/ScalaPB                           |   |       |
+| scalacommunitybuild/scalasti                          |   |       |
+| scalacommunitybuild/scalatest                         |   |       |
+| scalacommunitybuild/scapegoat                         |   |       |
+| scalacommunitybuild/semanticdb-sbt                    |   |       |
+| scalacommunitybuild/sourcecode                        | ✓ |       |
+| scalacommunitybuild/sttp                              |   |       |
+| scalacommunitybuild/upickle-pprint                    |   |       |
+| scalaj/scalaj-http                                    | ✓ |       |
+| scalikejdbc/scalikejdbc                               |   | https://github.com/scalikejdbc/scalikejdbc/pull/887 |
+| scalameter/scalameter                                 |   |       |
+| scalapb/Lenses                                        |   |       |
+| scalaprops/scalaprops                                 | ✓ | https://github.com/scalaprops/scalaprops/commit/b98d71cc43178cd2be9122bf956d1377c48fea25 |
+| scalastyle/scalastyle                                 |   |       |
+| scalaz/scalaz                                         | ✓ | https://github.com/scalaz/scalaz/pull/1730 |
+| scalikejdbc/scalikejdbc                               |   |       |
+| scallop/scallop                                       |   | https://github.com/scallop/scallop/pull/166 |
+| scodec/scodec                                         |   |       |
+| scodec/scodec-bits                                    |   |       |
+| scopt/scopt                                           |   |       |
+| scoverage/scalac-scoverage-plugin                     |   |       |
+| SethTisue/breeze                                      |   |       |
+| SethTisue/paradox                                     |   |       |
+| SethTisue/scalafmt                                    |   |       |
+| sirthias/parboiled                                    |   |       |
+| sirthias/parboiled2                                   |   |       |
+| sirthias/scala-ssh                                    |   |       |
+| Sizmek/fast-string-interpolator                       |   |       |
+| sksamuel/elastic4s                                    |   |       |
+| sksamuel/exts                                         |   |       |
+| slick/slick                                           |   |       |
+| softwaremill/akka-http-session                        |   |       |
+| spray/spray-json                                      |   |       |
+| TomasMikula/pascal                                    |   |       |
+| tpolecat/atto                                         |   |       |
+| tpolecat/tut                                          |   |       |
+| twitter/util                                          |   |       |
+| typelevel/catalysts                                   |   |       |
+| typelevel/cats                                        |   |       |
+| typelevel/cats-effect                                 |   |       |
+| typelevel/discipline                                  |   |       |
+| typelevel/machinist                                   | ✓ | https://github.com/typelevel/machinist/pull/29 |
+| typelevel/mouse                                       |   |       |
+| typelevel/paiges                                      |   |       |
+| typesafehub/akka-contrib-extra                        |   |       |
+| typesafehub/conductr-lib                              |   |       |
+| underscoreio/doodle                                   |   |       |
+| unfiltered/unfiltered                                 |   |       |
+| wartremover/wartremover                               |   |       |
+| wheaties/TwoTails                                     |   |       |
+| zainab-ali/fs2-reactive-streams                       |   |       |
