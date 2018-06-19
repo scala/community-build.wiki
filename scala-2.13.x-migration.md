@@ -20,7 +20,7 @@
 | dnvriend/akka-persistence-jdbc                        |   |       |
 | eed3si9n/expecty                                      |   |       |
 | eed3si9n/gigahorse                                    |   |       |
-| eed3si9n/sjson-new                                    |   |       |
+| eed3si9n/sjson-new                                    |   | https://github.com/eed3si9n/sjson-new/pull/95 |
 | ensime/pcplod                                         |   |       |
 | ensime/scala-debugger                                 |   |       |
 | erikvanoosten/metrics-scala                           |   |       |
@@ -29,7 +29,7 @@
 | FasterXML/jackson-module-scala                        |   |       |
 | foundweekends/giter8                                  |   |       |
 | fthomas/refined                                       |   |       |
-| fthomas/singleton-ops                                 |   |       |
+| fthomas/singleton-ops                                 | ✓ | https://github.com/fthomas/singleton-ops/pull/68 |
 | functional-streams-for-scala/fs2                      |   |       |
 | ghik/silencer                                         |   |       |
 | hairyfotr/linter                                      |   |       |
@@ -48,7 +48,7 @@
 | lightbend/genjavadoc                                  |   |       |
 | lightbend/lightbend-emoji                             |   |       |
 | lightbend/migration-manager                           |   |       |
-| lightbend/scala-logging                               |   |       |
+| lightbend/scala-logging                               | ✓ | https://github.com/lightbend/scala-logging/pull/124 |
 | lightbend/scala-sculpt                                |   |       |
 | lightbend/ssl-config                                  |   |       |
 | lihaoyi/acyclic                                       |   |       |
@@ -94,7 +94,7 @@
 | rssh/scala-gopher                                     |   |       |
 | sbt/io                                                |   | https://github.com/sbt/io/commit/6c4364e6348e3f34c46eefac3db6596d3ee5cf54 |
 | sbt/librarymanagement                                 |   |       |
-| sbt/sbinary                                           |   | https://github.com/sbt/sbinary/pull/16 |
+| sbt/sbinary                                           | ✓ | https://github.com/sbt/sbinary/pull/16 |
 | sbt/sbt                                               |   |       |
 | sbt/sbt-testng                                        | ✓ |       |
 | sbt/util                                              |   |       |
@@ -107,7 +107,7 @@
 | scala/scala-async                                     |   |       |
 | scala/scala-collection-compat                         | ✓ |       |
 | scala/scala-continuations                             |   |       |
-| scala/scala-java8-compat                              |   | https://github.com/scala/scala-java8-compat/commits/2.13.x |
+| scala/scala-java8-compat                              | ✓ | https://github.com/scala/scala-java8-compat/commits/2.13.x |
 | scala/scala-parser-combinators                        | ✓ | https://github.com/scala/scala-parser-combinators/pull/148 |
 | scala/scala-partest                                   |   |       |
 | scala/scala-swing                                     |   |       |
@@ -132,6 +132,7 @@
 | scalikejdbc/scalikejdbc                               |   | https://github.com/scalikejdbc/scalikejdbc/pull/887 |
 | scalameter/scalameter                                 |   |       |
 | scalapb/Lenses                                        |   |       |
+| scalapb/protobuf-scala-runtime                        |   | https://github.com/scalapb/protobuf-scala-runtime/pull/21 |
 | scalaprops/scalaprops                                 | ✓ | https://github.com/scalaprops/scalaprops/commit/b98d71cc43178cd2be9122bf956d1377c48fea25 |
 | scalastyle/scalastyle                                 |   |       |
 | scalaz/scalaz                                         | ✓ | https://github.com/scalaz/scalaz/pull/1730 |
@@ -144,7 +145,7 @@
 | SethTisue/breeze                                      |   |       |
 | SethTisue/paradox                                     |   |       |
 | SethTisue/scalafmt                                    |   |       |
-| sirthias/parboiled                                    |   |       |
+| sirthias/parboiled                                    |   | https://github.com/sirthias/parboiled/pull/120 |
 | sirthias/parboiled2                                   |   |       |
 | sirthias/scala-ssh                                    |   |       |
 | Sizmek/fast-string-interpolator                       |   |       |
@@ -167,7 +168,7 @@
 | typesafehub/akka-contrib-extra                        |   |       |
 | typesafehub/conductr-lib                              |   |       |
 | underscoreio/doodle                                   |   |       |
-| unfiltered/unfiltered                                 |   |       |
+| unfiltered/unfiltered                                 | ✓ | https://github.com/unfiltered/unfiltered/commit/6150fc42271ec45b1f43e5d715f963 |
 | wartremover/wartremover                               |   |       |
 | wheaties/TwoTails                                     |   |       |
 | zainab-ali/fs2-reactive-streams                       |   |       |
