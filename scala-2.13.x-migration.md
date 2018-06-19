@@ -92,7 +92,7 @@
 | rickynils/scalacheck                                  | ✓ | https://github.com/rickynils/scalacheck/pull/391 |
 | rossabaker/jawn-fs2                                   |   |       |
 | rssh/scala-gopher                                     |   |       |
-| sbt/io                                                |   | https://github.com/sbt/io/commit/6c4364e6348e3f34c46eefac3db6596d3ee5cf54 |
+| sbt/io                                                | ✓ | https://github.com/sbt/io/commit/6c4364e6348e3f34c46eefac3db6596d3ee5cf54 |
 | sbt/librarymanagement                                 |   |       |
 | sbt/sbinary                                           | ✓ | https://github.com/sbt/sbinary/pull/16 |
 | sbt/sbt                                               |   |       |
