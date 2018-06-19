@@ -45,7 +45,7 @@
 | kxbmap/configs                                        | ✓ | https://github.com/kxbmap/configs/pull/30, https://github.com/kxbmap/configs/pull/31 |
 | lagom/lagom                                           |   |       |
 | lift/framework                                        |   |       |
-| lightbend/genjavadoc                                  |   |       |
+| lightbend/genjavadoc                                  |   | https://github.com/lightbend/genjavadoc/commit/df1dfe5d900181270ae1fd93399cede3da125feb |
 | lightbend/lightbend-emoji                             |   |       |
 | lightbend/migration-manager                           |   |       |
 | lightbend/scala-logging                               | ✓ | https://github.com/lightbend/scala-logging/pull/124 |
@@ -74,7 +74,6 @@
 | non/spire                                             |   |       |
 | nscala-time/nscala-time                               | ✓ | https://github.com/nscala-time/nscala-time/pull/126 |
 | olafurpg/metaconfig                                   |   |       |
-| olafurpg/metaconfig                                   |   |       |
 | OlegYch/multibot                                      |   |       |
 | ornicar/scalachess                                    |   |       |
 | ornicar/scalalib                                      | ✓ |       |
@@ -101,7 +100,6 @@
 | sbt/zinc                                              |   |       |
 | scala-ide/scala-refactoring                           |   |       |
 | scala-ide/scalariform                                 |   |       |
-| scala-js/scala-js                                     |   |       |
 | scala-js/scala-js                                     |   |       |
 | scala-records/scala-records                           |   |       |
 | scala/scala-async                                     |   |       |
@@ -131,12 +129,11 @@
 | scalaj/scalaj-http                                    | ✓ |       |
 | scalikejdbc/scalikejdbc                               |   | https://github.com/scalikejdbc/scalikejdbc/pull/887 |
 | scalameter/scalameter                                 |   |       |
-| scalapb/Lenses                                        |   |       |
+| scalapb/Lenses                                        |   | merged with the main ScalaPB repository |
 | scalapb/protobuf-scala-runtime                        |   | https://github.com/scalapb/protobuf-scala-runtime/pull/21 |
 | scalaprops/scalaprops                                 | ✓ | https://github.com/scalaprops/scalaprops/commit/b98d71cc43178cd2be9122bf956d1377c48fea25 |
 | scalastyle/scalastyle                                 |   |       |
 | scalaz/scalaz                                         | ✓ | https://github.com/scalaz/scalaz/pull/1730 |
-| scalikejdbc/scalikejdbc                               |   |       |
 | scallop/scallop                                       |   | https://github.com/scallop/scallop/pull/166 |
 | scodec/scodec                                         |   |       |
 | scodec/scodec-bits                                    |   |       |
@@ -159,7 +156,7 @@
 | tpolecat/tut                                          |   |       |
 | twitter/util                                          |   |       |
 | typelevel/catalysts                                   |   |       |
-| typelevel/cats                                        |   |       |
+| typelevel/cats                                        |   | https://github.com/typelevel/cats/issues/2267 |
 | typelevel/cats-effect                                 |   |       |
 | typelevel/discipline                                  |   |       |
 | typelevel/machinist                                   | ✓ | https://github.com/typelevel/machinist/pull/29 |
