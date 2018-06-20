@@ -18,7 +18,7 @@
 | denisrosset/algebra                                   |   |       |
 | dispatch/reboot                                       |   |       |
 | dnvriend/akka-persistence-jdbc                        |   |       |
-| eed3si9n/expecty                                      |   |       |
+| eed3si9n/expecty                                      |   | https://github.com/eed3si9n/expecty/commit/29361efb88dbf2d |
 | eed3si9n/gigahorse                                    |   |       |
 | eed3si9n/sjson-new                                    |   | https://github.com/eed3si9n/sjson-new/pull/95 |
 | ensime/pcplod                                         |   |       |
