@@ -50,7 +50,7 @@
 | lightbend/migration-manager                           |   |       |
 | lightbend/scala-logging                               | ✓ | https://github.com/lightbend/scala-logging/pull/124 |
 | lightbend/scala-sculpt                                |   |       |
-| lightbend/ssl-config                                  |   |       |
+| lightbend/ssl-config                                  |   | https://github.com/lightbend/ssl-config/pull/83 |
 | lihaoyi/acyclic                                       |   |       |
 | lihaoyi/ammonite                                      |   |       |
 | lihaoyi/autowire                                      |   |       |
