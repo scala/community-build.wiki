@@ -41,7 +41,7 @@
 | Ichoran/scala-collections-laws                        |   |       |
 | japgolly/nyaya                                        |   |       |
 | json4s/json4s                                         | ✓ | https://github.com/json4s/json4s/commit/4053ceedde625524cbfaf34d155fbbc6c1013236 |
-| julien-truffaut/Monocle                               |   |       |
+| julien-truffaut/Monocle                               |   | https://github.com/julien-truffaut/Monocle/issues/575 |
 | kxbmap/configs                                        | ✓ | https://github.com/kxbmap/configs/pull/30, https://github.com/kxbmap/configs/pull/31 |
 | lagom/lagom                                           |   |       |
 | lift/framework                                        |   |       |
