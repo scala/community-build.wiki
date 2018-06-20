@@ -29,7 +29,7 @@
 | FasterXML/jackson-module-scala                        |   |       |
 | foundweekends/giter8                                  |   |       |
 | fthomas/refined                                       |   | https://github.com/fthomas/refined/pull/512 |
-| fthomas/singleton-ops                                 | ✓ | https://github.com/fthomas/singleton-ops/pull/68 |
+| fthomas/singleton-ops                                 |   | https://github.com/fthomas/singleton-ops/pull/68 |
 | functional-streams-for-scala/fs2                      |   |       |
 | ghik/silencer                                         |   |       |
 | hairyfotr/linter                                      |   |       |
