@@ -166,7 +166,7 @@
 | typesafehub/conductr-lib                              |   |       |
 | underscoreio/doodle                                   |   |       |
 | unfiltered/unfiltered                                 | ✓ | https://github.com/unfiltered/unfiltered/commit/6150fc42271ec45b1f43e5d715f963 |
-| wartremover/wartremover                               |   |       |
+| wartremover/wartremover                               |   | https://github.com/wartremover/wartremover/pull/424 |
 | wheaties/TwoTails                                     |   |       |
 | zainab-ali/fs2-reactive-streams                       |   |       |
 
