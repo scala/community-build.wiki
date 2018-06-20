@@ -126,7 +126,7 @@
 | scalacommunitybuild/sourcecode                        | ✓ |       |
 | scalacommunitybuild/sttp                              |   |       |
 | scalacommunitybuild/upickle-pprint                    |   |       |
-| scalaj/scalaj-http                                    | ✓ |       |
+| scalaj/scalaj-http                                    | ✓ | https://github.com/scalaj/scalaj-http/pull/166 |
 | scalikejdbc/scalikejdbc                               |   | https://github.com/scalikejdbc/scalikejdbc/pull/887 |
 | scalameter/scalameter                                 |   |       |
 | scalapb/Lenses                                        |   | merged with the main ScalaPB repository |
