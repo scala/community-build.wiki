@@ -158,7 +158,7 @@
 | typelevel/catalysts                                   |   |       |
 | typelevel/cats                                        |   | https://github.com/typelevel/cats/issues/2267 |
 | typelevel/cats-effect                                 |   |       |
-| typelevel/discipline                                  |   |       |
+| typelevel/discipline                                  |   | https://github.com/typelevel/discipline/pull/54 |
 | typelevel/machinist                                   | ✓ | https://github.com/typelevel/machinist/pull/29 |
 | typelevel/mouse                                       |   |       |
 | typelevel/paiges                                      |   |       |
