@@ -150,7 +150,7 @@
 | sksamuel/exts                                         |   |       |
 | slick/slick                                           |   |       |
 | softwaremill/akka-http-session                        |   |       |
-| spray/spray-json                                      |   |       |
+| spray/spray-json                                      |   | https://github.com/spray/spray-json/pull/263 |
 | TomasMikula/pascal                                    |   |       |
 | tpolecat/atto                                         |   |       |
 | tpolecat/tut                                          |   |       |
