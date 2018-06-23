@@ -107,7 +107,7 @@
 | scala/scala-continuations                             |   |       |
 | scala/scala-java8-compat                              | ✓ | https://github.com/scala/scala-java8-compat/commits/2.13.x |
 | scala/scala-parser-combinators                        | ✓ | https://github.com/scala/scala-parser-combinators/pull/148 |
-| scala/scala-partest                                   |   |       |
+| scala/scala-partest                                   | ✓ | https://github.com/scala/scala/pull/6566 |
 | scala/scala-swing                                     |   |       |
 | scala/scala-xml                                       | ✓ | https://github.com/scala/scala-xml/pull/222 |
 | scalacenter/scaladex                                  |   |       |
