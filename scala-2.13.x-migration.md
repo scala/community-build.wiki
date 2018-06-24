@@ -31,7 +31,7 @@
 | fthomas/refined                                       |   | https://github.com/fthomas/refined/pull/512 |
 | fthomas/singleton-ops                                 |   | https://github.com/fthomas/singleton-ops/pull/68 |
 | functional-streams-for-scala/fs2                      |   |       |
-| ghik/silencer                                         |   |       |
+| ghik/silencer                                         |   | https://github.com/ghik/silencer/pull/13 |
 | hairyfotr/linter                                      |   |       |
 | hseeberger/akka-http-json                             |   |       |
 | http4s/blaze                                          |   |       |
