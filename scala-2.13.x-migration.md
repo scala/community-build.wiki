@@ -46,7 +46,7 @@
 | lagom/lagom                                           |   |       |
 | lift/framework                                        |   |       |
 | lightbend/genjavadoc                                  |   | https://github.com/lightbend/genjavadoc/commit/df1dfe5d900181270ae1fd93399cede3da125feb |
-| lightbend/lightbend-emoji                             |   |       |
+| lightbend/lightbend-emoji                             |   | https://github.com/lightbend/lightbend-emoji/pull/30  |
 | lightbend/migration-manager                           |   |       |
 | lightbend/scala-logging                               | ✓ | https://github.com/lightbend/scala-logging/pull/124 |
 | lightbend/scala-sculpt                                |   |       |
