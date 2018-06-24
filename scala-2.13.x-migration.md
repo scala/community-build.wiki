@@ -5,7 +5,7 @@
 | akka/akka-http                                        |   |       |
 | akka/akka-persistence-cassandra                       |   |       |
 | alexarchambault/argonaut-shapeless                    |   |       |
-| alexarchambault/scalacheck-shapeless                  |   |       |
+| alexarchambault/scalacheck-shapeless                  |   | https://github.com/alexarchambault/scalacheck-shapeless/pull/85 |
 | allanrenucci/scala-xml-quote                          |   |       |
 | argonaut-io/argonaut                                  |   | https://github.com/argonaut-io/argonaut/pull/304 |
 | atnos-org/eff                                         |   |       |
