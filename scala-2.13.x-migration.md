@@ -36,7 +36,7 @@
 | hseeberger/akka-http-json                             |   |       |
 | http4s/blaze                                          |   |       |
 | http4s/http4s                                         |   |       |
-| http4s/http4s-websocket                               |   |       |
+| http4s/http4s-websocket                               |   | https://github.com/http4s/http4s-websocket/pull/11 |
 | http4s/parboiled2                                     |   |       |
 | Ichoran/scala-collections-laws                        |   |       |
 | japgolly/nyaya                                        |   |       |
