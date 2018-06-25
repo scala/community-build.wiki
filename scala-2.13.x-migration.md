@@ -1,7 +1,7 @@
 | Project                                               | D | PR/Commit |
 | ----------------------------------------------------- | - | ----- |
 | 47deg/github4s                                        |   |       |
-| akka/akka                                             |   |       |
+| akka/akka                                             |   | https://github.com/akka/akka/issues/25105 |
 | akka/akka-http                                        |   |       |
 | akka/akka-persistence-cassandra                       |   |       |
 | alexarchambault/argonaut-shapeless                    |   |       |
