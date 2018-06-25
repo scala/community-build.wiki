@@ -2,7 +2,7 @@
 | ----------------------------------------------------- | - | ----- |
 | 47deg/github4s                                        |   |       |
 | akka/akka                                             |   | https://github.com/akka/akka/issues/25105 |
-| akka/akka-http                                        |   |       |
+| akka/akka-http                                        |   | https://github.com/akka/akka-http/issues/2017 |
 | akka/akka-persistence-cassandra                       |   |       |
 | alexarchambault/argonaut-shapeless                    |   |       |
 | alexarchambault/scalacheck-shapeless                  |   | https://github.com/alexarchambault/scalacheck-shapeless/pull/85 |
