@@ -153,7 +153,7 @@
 | spray/spray-json                                      |   | https://github.com/spray/spray-json/pull/263 |
 | TomasMikula/pascal                                    |   |       |
 | tpolecat/atto                                         |   |       |
-| tpolecat/tut                                          |   |       |
+| tpolecat/tut                                          |   | https://github.com/tpolecat/tut/pull/225 |
 | twitter/util                                          |   | https://contributors.scala-lang.org/t/2-13-x-migration-and-source-compatibility/2000 |
 | typelevel/catalysts                                   |   |       |
 | typelevel/cats                                        |   | https://github.com/typelevel/cats/issues/2267 |
