@@ -69,7 +69,7 @@
 | monix/minitest                                        | ✓ | https://github.com/monix/minitest/pull/18 |
 | mpilquist/simulacrum                                  |   |       |
 | nbronson/scala-stm                                    |   |       |
-| non/jawn                                              |   |       |
+| non/jawn                                              |   | https://github.com/non/jawn/pull/108 |
 | non/kind-projector                                    | ✓ | https://github.com/non/kind-projector/pull/68 |
 | non/spire                                             |   |       |
 | nscala-time/nscala-time                               | ✓ | https://github.com/nscala-time/nscala-time/pull/126 |
