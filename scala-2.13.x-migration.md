@@ -67,7 +67,7 @@
 | milessabin/macro-compat                               | ✓ | https://github.com/milessabin/macro-compat/commit/b1bbe40105a649abf35511fe8e7de4c0419192f7 |
 | milessabin/shapeless                                  | ✓ | https://github.com/milessabin/shapeless/tree/shapeless-2.3.3-scala-2.13.0-M4 |
 | monix/minitest                                        | ✓ | https://github.com/monix/minitest/pull/18 |
-| mpilquist/simulacrum                                  |   |       |
+| mpilquist/simulacrum                                  |   | https://github.com/mpilquist/simulacrum/pull/107 |
 | nbronson/scala-stm                                    |   |       |
 | non/jawn                                              |   | https://github.com/non/jawn/pull/108 |
 | non/kind-projector                                    | ✓ | https://github.com/non/kind-projector/pull/68 |
