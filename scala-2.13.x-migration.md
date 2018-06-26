@@ -87,7 +87,7 @@
 | playframework/playframework                           |   |       |
 | playframework/twirl                                   |   |       |
 | plokhotnyuk/jsoniter-scala                            |   |       |
-| propensive/magnolia                                   |   | https://github.com/propensive/magnolia/pull/93 |
+| propensive/magnolia                                   |   |       |
 | rickynils/scalacheck                                  | ✓ | https://github.com/rickynils/scalacheck/pull/391 |
 | rossabaker/jawn-fs2                                   |   |       |
 | rssh/scala-gopher                                     |   |       |
