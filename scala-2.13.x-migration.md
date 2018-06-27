@@ -16,7 +16,7 @@
 | circe/circe-config                                    |   |       |
 | coursier/coursier                                     |   |       |
 | denisrosset/algebra                                   |   |       |
-| dispatch/reboot                                       |   |       |
+| dispatch/reboot                                       |   | https://github.com/dispatch/reboot/pull/203 |
 | dnvriend/akka-persistence-jdbc                        |   |       |
 | eed3si9n/expecty                                      |   | https://github.com/eed3si9n/expecty/commit/29361efb88dbf2d |
 | eed3si9n/gigahorse                                    |   |       |
