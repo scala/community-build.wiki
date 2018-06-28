@@ -101,7 +101,7 @@
 | scala-ide/scala-refactoring                           |   |       |
 | scala-ide/scalariform                                 |   |       |
 | scala-js/scala-js                                     |   |       |
-| scala-records/scala-records                           |   |       |
+| scala-records/scala-records                           |   | https://github.com/scala-records/scala-records/pull/136 |
 | scala/scala-async                                     |   |       |
 | scala/scala-collection-compat                         | ✓ |       |
 | scala/scala-continuations                             |   |       |
