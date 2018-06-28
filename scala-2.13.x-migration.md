@@ -137,7 +137,7 @@
 | scallop/scallop                                       |   | https://github.com/scallop/scallop/pull/166 |
 | scodec/scodec                                         |   |       |
 | scodec/scodec-bits                                    |   | https://github.com/scodec/scodec-bits/pull/91 |
-| scopt/scopt                                           |   |       |
+| scopt/scopt                                           |   | https://github.com/scopt/scopt/pull/185 |
 | scoverage/scalac-scoverage-plugin                     |   |       |
 | SethTisue/breeze                                      |   |       |
 | SethTisue/paradox                                     |   |       |
