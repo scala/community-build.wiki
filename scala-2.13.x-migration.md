@@ -25,7 +25,7 @@
 | ensime/scala-debugger                                 |   |       |
 | erikvanoosten/metrics-scala                           |   |       |
 | estatico/scala-newtype                                |   |       |
-| etorreborre/specs2                                    |   | https://github.com/etorreborre/specs2/issues/666 |
+| etorreborre/specs2                                    | ✓ | https://github.com/etorreborre/specs2/issues/666 |
 | FasterXML/jackson-module-scala                        |   |       |
 | foundweekends/giter8                                  |   |       |
 | fthomas/refined                                       |   | https://github.com/fthomas/refined/pull/512 |
