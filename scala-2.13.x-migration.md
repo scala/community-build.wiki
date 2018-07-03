@@ -4,10 +4,10 @@
 | akka/akka                                             |   | https://github.com/akka/akka/issues/25105 |
 | akka/akka-http                                        |   | https://github.com/akka/akka-http/issues/2017 |
 | akka/akka-persistence-cassandra                       |   |       |
-| alexarchambault/argonaut-shapeless                    |   |       |
+| alexarchambault/argonaut-shapeless                    | ✓ |       |
 | alexarchambault/scalacheck-shapeless                  |   | https://github.com/alexarchambault/scalacheck-shapeless/pull/85 |
 | allanrenucci/scala-xml-quote                          |   |       |
-| argonaut-io/argonaut                                  |   | https://github.com/argonaut-io/argonaut/pull/304 |
+| argonaut-io/argonaut                                  | ✓ | https://github.com/argonaut-io/argonaut/pull/304 |
 | atnos-org/eff                                         |   |       |
 | bmc/classutil                                         |   |       |
 | bmc/grizzled-scala                                    |   |       |
@@ -19,7 +19,7 @@
 | dispatch/reboot                                       |   | https://github.com/dispatch/reboot/pull/203 |
 | dnvriend/akka-persistence-jdbc                        |   |       |
 | eed3si9n/expecty                                      |   | https://github.com/eed3si9n/expecty/commit/29361efb88dbf2d |
-| eed3si9n/gigahorse                                    |   |       |
+| eed3si9n/gigahorse                                    | ✓ |       |
 | eed3si9n/sjson-new                                    |   | https://github.com/eed3si9n/sjson-new/pull/95 |
 | ensime/pcplod                                         |   |       |
 | ensime/scala-debugger                                 |   |       |
@@ -31,12 +31,12 @@
 | fthomas/refined                                       |   | https://github.com/fthomas/refined/pull/512 |
 | fthomas/singleton-ops                                 |   | https://github.com/fthomas/singleton-ops/pull/68 |
 | functional-streams-for-scala/fs2                      |   |       |
-| ghik/silencer                                         |   | https://github.com/ghik/silencer/pull/13 |
+| ghik/silencer                                         | ✓ | https://github.com/ghik/silencer/pull/13 |
 | hairyfotr/linter                                      |   |       |
 | hseeberger/akka-http-json                             |   |       |
 | http4s/blaze                                          |   |       |
 | http4s/http4s                                         |   |       |
-| http4s/http4s-websocket                               |   | https://github.com/http4s/http4s-websocket/pull/11 |
+| http4s/http4s-websocket                               | ✓ | https://github.com/http4s/http4s-websocket/pull/11 |
 | http4s/parboiled2                                     |   |       |
 | Ichoran/scala-collections-laws                        |   |       |
 | japgolly/nyaya                                        |   |       |
@@ -45,12 +45,12 @@
 | kxbmap/configs                                        | ✓ | https://github.com/kxbmap/configs/pull/30, https://github.com/kxbmap/configs/pull/31 |
 | lagom/lagom                                           |   |       |
 | lift/framework                                        |   |       |
-| lightbend/genjavadoc                                  |   | https://github.com/lightbend/genjavadoc/commit/df1dfe5d900181270ae1fd93399cede3da125feb |
-| lightbend/lightbend-emoji                             |   | https://github.com/lightbend/lightbend-emoji/pull/30  |
+| lightbend/genjavadoc                                  | ✓ | https://github.com/lightbend/genjavadoc/commit/df1dfe5d900181270ae1fd93399cede3da125feb |
+| lightbend/lightbend-emoji                             | ✓ | https://github.com/lightbend/lightbend-emoji/pull/30  |
 | lightbend/migration-manager                           |   |       |
 | lightbend/scala-logging                               | ✓ | https://github.com/lightbend/scala-logging/pull/124 |
 | lightbend/scala-sculpt                                |   |       |
-| lightbend/ssl-config                                  |   | https://github.com/lightbend/ssl-config/pull/83 |
+| lightbend/ssl-config                                  | ✓ | https://github.com/lightbend/ssl-config/pull/83 |
 | lihaoyi/acyclic                                       |   |       |
 | lihaoyi/ammonite                                      |   |       |
 | lihaoyi/autowire                                      |   |       |
@@ -67,7 +67,7 @@
 | milessabin/macro-compat                               | ✓ | https://github.com/milessabin/macro-compat/commit/b1bbe40105a649abf35511fe8e7de4c0419192f7 |
 | milessabin/shapeless                                  | ✓ | https://github.com/milessabin/shapeless/tree/shapeless-2.3.3-scala-2.13.0-M4 |
 | monix/minitest                                        | ✓ | https://github.com/monix/minitest/pull/18 |
-| mpilquist/simulacrum                                  |   | https://github.com/mpilquist/simulacrum/pull/107 |
+| mpilquist/simulacrum                                  | ✓ | https://github.com/mpilquist/simulacrum/pull/107 |
 | nbronson/scala-stm                                    |   |       |
 | non/jawn                                              |   | https://github.com/non/jawn/pull/108 |
 | non/kind-projector                                    | ✓ | https://github.com/non/kind-projector/pull/68 |
@@ -86,7 +86,7 @@
 | playframework/play-ws                                 |   |       |
 | playframework/playframework                           |   |       |
 | playframework/twirl                                   |   |       |
-| plokhotnyuk/jsoniter-scala                            |   |       |
+| plokhotnyuk/jsoniter-scala                            | ✓ |       |
 | propensive/magnolia                                   |   |       |
 | rickynils/scalacheck                                  | ✓ | https://github.com/rickynils/scalacheck/pull/391 |
 | rossabaker/jawn-fs2                                   |   |       |
@@ -99,9 +99,9 @@
 | sbt/util                                              |   |       |
 | sbt/zinc                                              |   |       |
 | scala-ide/scala-refactoring                           |   |       |
-| scala-ide/scalariform                                 |   |       |
+| scala-ide/scalariform                                 | ✓ |       |
 | scala-js/scala-js                                     |   |       |
-| scala-records/scala-records                           |   | https://github.com/scala-records/scala-records/pull/136 |
+| scala-records/scala-records                           | ✓ | https://github.com/scala-records/scala-records/pull/136 |
 | scala/scala-async                                     |   |       |
 | scala/scala-collection-compat                         | ✓ |       |
 | scala/scala-continuations                             |   |       |
@@ -120,7 +120,7 @@
 | scalacommunitybuild/scalameta                         |   |       |
 | scalacommunitybuild/ScalaPB                           |   |       |
 | scalacommunitybuild/scalasti                          |   |       |
-| scalacommunitybuild/scalatest                         |   |       |
+| scalacommunitybuild/scalatest                         | ✓ |       |
 | scalacommunitybuild/scapegoat                         |   |       |
 | scalacommunitybuild/semanticdb-sbt                    |   |       |
 | scalacommunitybuild/sourcecode                        | ✓ |       |
@@ -136,16 +136,17 @@
 | scalaz/scalaz                                         | ✓ | https://github.com/scalaz/scalaz/pull/1730 |
 | scallop/scallop                                       |   | https://github.com/scallop/scallop/pull/166 |
 | scodec/scodec                                         |   |       |
-| scodec/scodec-bits                                    |   | https://github.com/scodec/scodec-bits/pull/91 |
+| scodec/scodec-bits                                    | ✓ | https://github.com/scodec/scodec-bits/pull/91 |
 | scopt/scopt                                           |   | https://github.com/scopt/scopt/pull/185 |
 | scoverage/scalac-scoverage-plugin                     |   |       |
 | SethTisue/breeze                                      |   |       |
 | SethTisue/paradox                                     |   |       |
 | SethTisue/scalafmt                                    |   |       |
+| SethTisue/cloc-plugin                                 | ✓ |       |
 | sirthias/parboiled                                    |   | https://github.com/sirthias/parboiled/pull/120 |
 | sirthias/parboiled2                                   |   |       |
 | sirthias/scala-ssh                                    |   |       |
-| Sizmek/fast-string-interpolator                       |   |       |
+| Sizmek/fast-string-interpolator                       | ✓ |       |
 | sksamuel/elastic4s                                    |   |       |
 | sksamuel/exts                                         |   |       |
 | slick/slick                                           |   |       |
@@ -166,7 +167,7 @@
 | typesafehub/conductr-lib                              |   |       |
 | underscoreio/doodle                                   |   |       |
 | unfiltered/unfiltered                                 | ✓ | https://github.com/unfiltered/unfiltered/commit/6150fc42271ec45b1f43e5d715f963 |
-| wartremover/wartremover                               |   | https://github.com/wartremover/wartremover/pull/424 |
+| wartremover/wartremover                               | ✓ | https://github.com/wartremover/wartremover/pull/424 |
 | wheaties/TwoTails                                     |   |       |
 | zainab-ali/fs2-reactive-streams                       |   |       |
 
