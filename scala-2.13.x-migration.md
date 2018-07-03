@@ -77,7 +77,7 @@
 * [X] [ornicar/scalalib]                    
 * [ ] [pathikrit/better-files]              
 * [ ] [paulbutcher/ScalaMock]               
-* [ ] [playframework/cachecontrol]          
+* [ ] [playframework/cachecontrol](https://github.com/playframework/cachecontrol/pull/29)
 * [ ] [playframework/play-doc]              
 * [ ] [playframework/play-json]             
 * [ ] [playframework/play-webgoat]          
