@@ -40,7 +40,7 @@
 * [ ] [japgolly/nyaya]                      
 * [X] [json4s/json4s](https://github.com/json4s/json4s/commit/4053ceedde625524cbfaf34d155fbbc6c1013236)                       
 * [ ] [julien-truffaut/Monocle](https://github.com/julien-truffaut/Monocle/issues/575)             
-* [X] [kxbmap/configs](https://github.com/kxbmap/configs/pull/30, https://github.com/kxbmap/configs/pull/31)                      
+* [X] [kxbmap/configs] [PR1](https://github.com/kxbmap/configs/pull/30) [PR2](https://github.com/kxbmap/configs/pull/31)
 * [ ] [lagom/lagom]                         
 * [ ] [lift/framework]                      
 * [X] [lightbend/genjavadoc](https://github.com/lightbend/genjavadoc/commit/df1dfe5d900181270ae1fd93399cede3da125feb)                
