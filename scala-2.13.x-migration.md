@@ -39,7 +39,7 @@
 * [ ] [Ichoran/scala-collections-laws]      
 * [ ] [japgolly/nyaya]                      
 * [X] [json4s/json4s](https://github.com/json4s/json4s/commit/4053ceedde625524cbfaf34d155fbbc6c1013236)                       
-* [ ] [julien-truffaut/Monocle](https://github.com/julien-truffaut/Monocle/issues/575)             
+* [ ] [julien-truffaut/Monocle](https://github.com/julien-truffaut/Monocle/pull/571)
 * [X] [kxbmap/configs] [PR1](https://github.com/kxbmap/configs/pull/30) [PR2](https://github.com/kxbmap/configs/pull/31)
 * [ ] [lagom/lagom]                         
 * [ ] [lift/framework]                      
@@ -84,7 +84,7 @@
 * [ ] [playframework/play-ws]               
 * [ ] [playframework/playframework]         
 * [ ] [playframework/twirl]                 
-* [X] [plokhotnyuk/jsoniter-scala]          
+* [X] [plokhotnyuk/jsoniter-scala](https://github.com/plokhotnyuk/jsoniter-scala/pull/117) [PR2](https://github.com/plokhotnyuk/jsoniter-scala/commit/ff0fab7849f41a6fac062fa138eb34c822e4fc7a)
 * [ ] [propensive/magnolia]                 
 * [X] [rickynils/scalacheck](https://github.com/rickynils/scalacheck/pull/391)                
 * [ ] [rossabaker/jawn-fs2]                 
