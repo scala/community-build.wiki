@@ -83,7 +83,7 @@
 * [ ] [playframework/play-webgoat]          
 * [ ] [playframework/play-ws]               
 * [ ] [playframework/playframework]         
-* [ ] [playframework/twirl]                 
+* [ ] [playframework/twirl](https://github.com/playframework/twirl/pull/180)
 * [X] [plokhotnyuk/jsoniter-scala](https://github.com/plokhotnyuk/jsoniter-scala/pull/117) [PR2](https://github.com/plokhotnyuk/jsoniter-scala/commit/ff0fab7849f41a6fac062fa138eb34c822e4fc7a)
 * [ ] [propensive/magnolia]                 
 * [X] [rickynils/scalacheck](https://github.com/rickynils/scalacheck/pull/391)                
