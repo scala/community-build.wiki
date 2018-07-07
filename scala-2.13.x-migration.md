@@ -166,7 +166,7 @@
 * [ ] [underscoreio/doodle]                 
 * [X] [unfiltered/unfiltered](https://github.com/unfiltered/unfiltered/commit/6150fc42271ec45b1f43e5d715f963)               
 * [X] [wartremover/wartremover](https://github.com/wartremover/wartremover/pull/424)             
-* [ ] [wheaties/TwoTails]                   
+* [ ] [wheaties/TwoTails](https://github.com/wheaties/TwoTails/pull/33)
 * [ ] [zainab-ali/fs2-reactive-streams]     
 
 ## What's next ?
