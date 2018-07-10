@@ -24,7 +24,7 @@
 * [ ] [erikvanoosten/metrics-scala]         
 * [ ] [estatico/scala-newtype]              
 * [X] [etorreborre/specs2](https://github.com/etorreborre/specs2/issues/666)                  
-* [ ] [FasterXML/jackson-module-scala]      
+* [ ] [FasterXML/jackson-module-scala](https://github.com/FasterXML/jackson-module-scala/pull/385)
 * [ ] [foundweekends/giter8]                
 * [ ] [fthomas/refined](https://github.com/fthomas/refined/pull/512)                     
 * [ ] [fthomas/singleton-ops](https://github.com/fthomas/singleton-ops/pull/68)               
