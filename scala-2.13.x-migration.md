@@ -3,7 +3,7 @@
 * [ ] [akka/akka-http](https://github.com/akka/akka-http/issues/2017)                      
 * [ ] [akka/akka-persistence-cassandra]     
 * [X] [alexarchambault/argonaut-shapeless]  
-* [ ] [alexarchambault/scalacheck-shapeless](https://github.com/alexarchambault/scalacheck-shapeless/pull/85)
+* [X] [alexarchambault/scalacheck-shapeless](https://github.com/alexarchambault/scalacheck-shapeless/pull/85)
 * [ ] [allanrenucci/scala-xml-quote]        
 * [X] [argonaut-io/argonaut](https://github.com/argonaut-io/argonaut/pull/304)                
 * [ ] [atnos-org/eff]                       
@@ -16,7 +16,7 @@
 * [ ] [denisrosset/algebra]                 
 * [ ] [dispatch/reboot](https://github.com/dispatch/reboot/pull/203)                     
 * [ ] [dnvriend/akka-persistence-jdbc]      
-* [ ] [eed3si9n/expecty](https://github.com/eed3si9n/expecty/commit/29361efb88dbf2d)                    
+* [X] [eed3si9n/expecty](https://github.com/eed3si9n/expecty/commit/29361efb88dbf2d)                    
 * [X] [eed3si9n/gigahorse]                  
 * [ ] [eed3si9n/sjson-new](https://github.com/eed3si9n/sjson-new/pull/95)                  
 * [ ] [ensime/pcplod]                       
@@ -24,10 +24,10 @@
 * [ ] [erikvanoosten/metrics-scala]         
 * [ ] [estatico/scala-newtype]              
 * [X] [etorreborre/specs2](https://github.com/etorreborre/specs2/issues/666)                  
-* [ ] [FasterXML/jackson-module-scala](https://github.com/FasterXML/jackson-module-scala/pull/385)
+* [X] [FasterXML/jackson-module-scala](https://github.com/FasterXML/jackson-module-scala/pull/385)
 * [ ] [foundweekends/giter8]                
-* [ ] [fthomas/refined](https://github.com/fthomas/refined/pull/512)                     
-* [ ] [fthomas/singleton-ops](https://github.com/fthomas/singleton-ops/pull/68)               
+* [X] [fthomas/refined](https://github.com/fthomas/refined/pull/512)                     
+* [X] [fthomas/singleton-ops](https://github.com/fthomas/singleton-ops/pull/68)               
 * [ ] [functional-streams-for-scala/fs2]    
 * [X] [ghik/silencer](https://github.com/ghik/silencer/pull/13)                       
 * [ ] [hairyfotr/linter]                    
@@ -38,12 +38,12 @@
 * [ ] [http4s/parboiled2]                   
 * [ ] [Ichoran/scala-collections-laws]      
 * [ ] [japgolly/nyaya]                      
-* [X] [json4s/json4s](https://github.com/json4s/json4s/commit/4053ceedde625524cbfaf34d155fbbc6c1013236)                       
-* [ ] [julien-truffaut/Monocle](https://github.com/julien-truffaut/Monocle/pull/571)
+* [X] [json4s/json4s](https://github.com/json4s/json4s/pull/521)                       
+* [X] [julien-truffaut/Monocle](https://github.com/julien-truffaut/Monocle/pull/571)
 * [X] [kxbmap/configs] [PR1](https://github.com/kxbmap/configs/pull/30) [PR2](https://github.com/kxbmap/configs/pull/31)
 * [ ] [lagom/lagom]                         
 * [ ] [lift/framework]                      
-* [X] [lightbend/genjavadoc](https://github.com/lightbend/genjavadoc/commit/df1dfe5d900181270ae1fd93399cede3da125feb)                
+* [X] [lightbend/genjavadoc](https://github.com/lightbend/genjavadoc/pull/141)                
 * [X] [lightbend/lightbend-emoji](https://github.com/lightbend/lightbend-emoji/pull/30 )           
 * [ ] [lightbend/migration-manager]         
 * [X] [lightbend/scala-logging](https://github.com/lightbend/scala-logging/pull/124)             
@@ -63,7 +63,7 @@
 * [ ] [marklister/base64]                   
 * [ ] [mdedetrich/scalajson]                
 * [X] [milessabin/macro-compat](https://github.com/milessabin/macro-compat/commit/b1bbe40105a649abf35511fe8e7de4c0419192f7)             
-* [X] [milessabin/shapeless](https://github.com/milessabin/shapeless/tree/shapeless-2.3.3-scala-2.13.0-M4)                
+* [X] [milessabin/shapeless](https://github.com/milessabin/shapeless/commit/f185aa38b59d34529ef9e4c2dc51e667365376ce)                
 * [X] [monix/minitest](https://github.com/monix/minitest/pull/18)                      
 * [X] [mpilquist/simulacrum](https://github.com/mpilquist/simulacrum/pull/107)                
 * [ ] [nbronson/scala-stm]                  
@@ -83,13 +83,13 @@
 * [ ] [playframework/play-webgoat]          
 * [ ] [playframework/play-ws]               
 * [ ] [playframework/playframework]         
-* [ ] [playframework/twirl](https://github.com/playframework/twirl/pull/180)
+* [X] [playframework/twirl](https://github.com/playframework/twirl/pull/180)
 * [X] [plokhotnyuk/jsoniter-scala](https://github.com/plokhotnyuk/jsoniter-scala/pull/117) [PR2](https://github.com/plokhotnyuk/jsoniter-scala/commit/ff0fab7849f41a6fac062fa138eb34c822e4fc7a)
 * [ ] [propensive/magnolia]                 
 * [X] [rickynils/scalacheck](https://github.com/rickynils/scalacheck/pull/391)                
 * [ ] [rossabaker/jawn-fs2]                 
 * [ ] [rssh/scala-gopher]                   
-* [X] [sbt/io](https://github.com/sbt/io/commit/6c4364e6348e3f34c46eefac3db6596d3ee5cf54)                              
+* [X] [sbt/io](https://github.com/sbt/io/pull/148)                              
 * [ ] [sbt/librarymanagement]               
 * [X] [sbt/sbinary](https://github.com/sbt/sbinary/pull/16)                         
 * [ ] [sbt/sbt]                             
@@ -112,7 +112,7 @@
 * [ ] [scalacommunitybuild/case-app]        
 * [ ] [scalacommunitybuild/fansi]           
 * [ ] [scalacommunitybuild/monix]           
-* [ ] [scalacommunitybuild/paradise](https://github.com/scala/scala/pull/6606)        
+* [X] [scalacommunitybuild/paradise](https://github.com/scala/scala/pull/6606)        
 * [ ] [scalacommunitybuild/pureconfig]      
 * [ ] [scalacommunitybuild/scalafix]        
 * [ ] [scalacommunitybuild/scalameta]       
@@ -125,7 +125,7 @@
 * [ ] [scalacommunitybuild/sttp]            
 * [ ] [scalacommunitybuild/upickle-pprint]  
 * [X] [scalaj/scalaj-http](https://github.com/scalaj/scalaj-http/pull/166)                  
-* [ ] [scalikejdbc/scalikejdbc](https://github.com/scalikejdbc/scalikejdbc/pull/887)             
+* [X] [scalikejdbc/scalikejdbc](https://github.com/scalikejdbc/scalikejdbc/pull/887)             
 * [ ] [scalameter/scalameter]               
 * [ ] [scalapb/Lenses](merged with the main ScalaPB repository)                      
 * [ ] [scalapb/protobuf-scala-runtime](https://github.com/scalapb/protobuf-scala-runtime/pull/21)      
@@ -135,7 +135,7 @@
 * [ ] [scallop/scallop](https://github.com/scallop/scallop/pull/166)                     
 * [ ] [scodec/scodec](https://github.com/scodec/scodec/pull/119)
 * [X] [scodec/scodec-bits](https://github.com/scodec/scodec-bits/pull/91)                  
-* [ ] [scopt/scopt](https://github.com/scopt/scopt/pull/185)                         
+* [X] [scopt/scopt](https://github.com/scopt/scopt/pull/185)                         
 * [ ] [scoverage/scalac-scoverage-plugin]   
 * [ ] [SethTisue/breeze]                    
 * [ ] [SethTisue/paradox]                   
@@ -150,14 +150,14 @@
 * [ ] [slick/slick]                         
 * [ ] [softwaremill/akka-http-session]      
 * [ ] [spray/spray-json](https://github.com/spray/spray-json/pull/263)                    
-* [ ] [TomasMikula/pascal](https://github.com/TomasMikula/pascal/pull/4)
+* [X] [TomasMikula/pascal](https://github.com/TomasMikula/pascal/pull/4)
 * [ ] [tpolecat/atto]                       
-* [ ] [tpolecat/tut](https://github.com/tpolecat/tut/pull/225)                        
+* [X] [tpolecat/tut](https://github.com/tpolecat/tut/pull/225)                        
 * [ ] [twitter/util](https://contributors.scala-lang.org/t/2-13-x-migration-and-source-compatibility/2000)                        
 * [ ] [typelevel/catalysts]                 
 * [ ] [typelevel/cats](https://github.com/typelevel/cats/issues/2267)                      
 * [ ] [typelevel/cats-effect]               
-* [ ] [typelevel/discipline](https://github.com/typelevel/discipline/pull/54)                
+* [X] [typelevel/discipline](https://github.com/typelevel/discipline/pull/54)                
 * [X] [typelevel/machinist](https://github.com/typelevel/machinist/pull/29)                 
 * [ ] [typelevel/mouse]                     
 * [ ] [typelevel/paiges]                    
@@ -166,7 +166,7 @@
 * [ ] [underscoreio/doodle]                 
 * [X] [unfiltered/unfiltered](https://github.com/unfiltered/unfiltered/commit/6150fc42271ec45b1f43e5d715f963)               
 * [X] [wartremover/wartremover](https://github.com/wartremover/wartremover/pull/424)             
-* [ ] [wheaties/TwoTails](https://github.com/wheaties/TwoTails/pull/33)
+* [X] [wheaties/TwoTails](https://github.com/wheaties/TwoTails/pull/33)
 * [ ] [zainab-ali/fs2-reactive-streams]     
 
 ## What's next ?
