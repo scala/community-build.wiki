@@ -68,7 +68,7 @@ For the general tracking effort see <https://github.com/scala/community-builds/i
 * [ ] [mdedetrich/scalajson]
 * [X] [milessabin/macro-compat](https://github.com/milessabin/macro-compat/commit/b1bbe40105a649abf35511fe8e7de4c0419192f7)
 * [X] [milessabin/shapeless](https://github.com/milessabin/shapeless/commit/f185aa38b59d34529ef9e4c2dc51e667365376ce)
-* [X] [monix/minitest](https://github.com/monix/minitest/pull/18)
+* [X] [monix/minitest](https://github.com/monix/minitest/pull/18) [🚢d](https://github.com/monix/minitest/issues/23)
 * [X] [mpilquist/simulacrum](https://github.com/mpilquist/simulacrum/pull/107)
 * [ ] [nbronson/scala-stm]
 * [ ] [non/jawn](https://github.com/non/jawn/pull/108)
@@ -109,6 +109,7 @@ For the general tracking effort see <https://github.com/scala/community-builds/i
 * [ ] [scala/scala-continuations]
 * [X] [scala/scala-java8-compat](https://github.com/scala/scala-java8-compat/commits/2.13.x)
 * [X] [scala/scala-parser-combinators](https://github.com/scala/scala-parser-combinators/pull/148)
+* [ ] [scala/scala-parallel-collections](https://github.com/scala/scala-parallel-collections/issues/41)
 * [X] [scala/scala-partest](https://github.com/scala/scala/pull/6566)
 * [ ] [scala/scala-swing]
 * [X] [scala/scala-xml](https://github.com/scala/scala-xml/pull/222)
@@ -135,12 +136,13 @@ For the general tracking effort see <https://github.com/scala/community-builds/i
 * [ ] [scalapb/protobuf-scala-runtime](https://github.com/scalapb/protobuf-scala-runtime/pull/21)
 * [X] [scalaprops/scalaprops](https://github.com/scalaprops/scalaprops/commit/b98d71cc43178cd2be9122bf956d1377c48fea25)
 * [ ] [scalastyle/scalastyle]
+* [ ] [scalate/scalate](https://github.com/scalate/scalate/issues/133)
 * [X] [scalaz/scalaz](https://github.com/scalaz/scalaz/pull/1730)
 * [ ] [scallop/scallop](https://github.com/scallop/scallop/pull/166)
 * [ ] [scodec/scodec](https://github.com/scodec/scodec/pull/119)
 * [X] [scodec/scodec-bits](https://github.com/scodec/scodec-bits/pull/91)
 * [X] [scopt/scopt](https://github.com/scopt/scopt/pull/185)
-* [ ] [scoverage/scalac-scoverage-plugin]
+* [ ] [scoverage/scalac-scoverage-plugin](https://github.com/scoverage/scalac-scoverage-plugin/issues/225)
 * [ ] [SethTisue/breeze]
 * [ ] [SethTisue/paradox]
 * [ ] [SethTisue/scalafmt]
@@ -157,7 +159,7 @@ For the general tracking effort see <https://github.com/scala/community-builds/i
 * [X] [TomasMikula/pascal](https://github.com/TomasMikula/pascal/pull/4)
 * [ ] [tpolecat/atto]
 * [X] [tpolecat/tut](https://github.com/tpolecat/tut/pull/225)
-* [ ] [twitter/util](https://contributors.scala-lang.org/t/2-13-x-migration-and-source-compatibility/2000)
+* [ ] [twitter/util](https://github.com/twitter/util/issues/219)
 * [ ] [typelevel/catalysts]
 * [ ] [typelevel/cats](https://github.com/typelevel/cats/issues/2267)
 * [ ] [typelevel/cats-effect]
