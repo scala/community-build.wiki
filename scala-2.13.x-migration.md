@@ -1,3 +1,7 @@
+Tracking individual projects to rebuild the 2.13 community build with the new collections that landed in Scala 2.13.0-M4.
+
+For the general tracking effort see <https://github.com/scala/community-builds/issues/710>.
+
 * [ ] [47deg/github4s]
 * [ ] [akka/akka](https://github.com/akka/akka/issues/25105)                           
 * [ ] [akka/akka-http](https://github.com/akka/akka-http/issues/2017)                      
