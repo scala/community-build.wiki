@@ -68,7 +68,7 @@ For the general tracking effort see <https://github.com/scala/community-builds/i
 * [ ] [mdedetrich/scalajson]
 * [X] [milessabin/macro-compat](https://github.com/milessabin/macro-compat/commit/b1bbe40105a649abf35511fe8e7de4c0419192f7)
 * [X] [milessabin/shapeless](https://github.com/milessabin/shapeless/commit/f185aa38b59d34529ef9e4c2dc51e667365376ce)
-* [X] [monix/minitest](https://github.com/monix/minitest/pull/18) [🚢d](https://github.com/monix/minitest/issues/23)
+* [X] [monix/minitest](https://github.com/monix/minitest/pull/18) and [tracking issue for publishing](https://github.com/monix/minitest/issues/23)
 * [X] [mpilquist/simulacrum](https://github.com/mpilquist/simulacrum/pull/107)
 * [ ] [nbronson/scala-stm]
 * [ ] [non/jawn](https://github.com/non/jawn/pull/108)
