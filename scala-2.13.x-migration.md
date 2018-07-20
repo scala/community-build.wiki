@@ -61,7 +61,7 @@ For the general tracking effort see <https://github.com/scala/community-builds/i
 * [ ] [lihaoyi/pprint]
 * [ ] [lihaoyi/scalatags]
 * [ ] [lihaoyi/scalatex]
-* [ ] [lihaoyi/utest](https://github.com/lihaoyi/utest/pull/163)
+* [X] [lihaoyi/utest](https://github.com/lihaoyi/utest/pull/163)
 * [ ] [Log4s/log4s]
 * [ ] [lomigmegard/akka-http-cors]
 * [ ] [marklister/base64]
