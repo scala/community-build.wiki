@@ -137,6 +137,7 @@ For the general tracking effort see <https://github.com/scala/community-builds/i
 * [X] [scalaprops/scalaprops](https://github.com/scalaprops/scalaprops/commit/b98d71cc43178cd2be9122bf956d1377c48fea25)
 * [ ] [scalastyle/scalastyle]
 * [ ] [scalate/scalate](https://github.com/scalate/scalate/issues/133)
+* [ ] [scalatra/scalatra](https://github.com/scalatra/scalatra/issues/831)
 * [X] [scalaz/scalaz](https://github.com/scalaz/scalaz/pull/1730)
 * [ ] [scallop/scallop](https://github.com/scallop/scallop/pull/166)
 * [ ] [scodec/scodec](https://github.com/scodec/scodec/pull/119)
