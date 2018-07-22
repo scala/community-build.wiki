@@ -29,6 +29,7 @@ some non-requirements:
 
 * It's fine if you support multiple Scala versions via sbt's cross-building feature, or by branching. dbuild can cope either way.
 * It's fine if you only want certain subprojects in your build included.
+    * Sometimes it's a lot easier, yet still worthwhile, to get one core subproject, or a handful of them, in.
 * It's fine to use any sbt plugin in your build. (We don't build these from source.)
 
 we _don't_ accept:
