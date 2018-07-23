@@ -31,7 +31,7 @@ For the general tracking effort see <https://github.com/scala/community-builds/i
 * [X] [FasterXML/jackson-module-scala](https://github.com/FasterXML/jackson-module-scala/pull/385)
 * [ ] [foundweekends/giter8]
 * [X] [fthomas/refined](https://github.com/fthomas/refined/pull/512)
-* [X] [fthomas/singleton-ops](https://github.com/fthomas/singleton-ops/pull/68)
+* [ ] [fthomas/singleton-ops](https://github.com/fthomas/singleton-ops/issues/71)
 * [ ] [functional-streams-for-scala/fs2]
 * [X] [ghik/silencer](https://github.com/ghik/silencer/pull/13)
 * [ ] [hairyfotr/linter]
