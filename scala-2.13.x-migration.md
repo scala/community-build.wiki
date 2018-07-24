@@ -71,7 +71,7 @@ For the general tracking effort see <https://github.com/scala/community-builds/i
 * [X] [monix/minitest](https://github.com/monix/minitest/pull/18) and [tracking issue for publishing](https://github.com/monix/minitest/issues/23)
 * [X] [mpilquist/simulacrum](https://github.com/mpilquist/simulacrum/pull/107)
 * [ ] [nbronson/scala-stm]
-* [ ] [non/jawn](https://github.com/non/jawn/pull/108)
+* [X] [non/jawn](https://github.com/non/jawn/pull/108)
 * [X] [non/kind-projector](https://github.com/non/kind-projector/pull/68)
 * [ ] [non/spire]
 * [X] [nscala-time/nscala-time](https://github.com/nscala-time/nscala-time/pull/126)
