@@ -80,7 +80,7 @@ For the general tracking effort see <https://github.com/scala/community-builds/i
 * [ ] [ornicar/scalachess]
 * [X] [ornicar/scalalib]
 * [ ] [pathikrit/better-files]
-* [ ] [paulbutcher/ScalaMock]
+* [ ] [paulbutcher/ScalaMock](https://github.com/paulbutcher/ScalaMock/issues/243)
 * [ ] [playframework/cachecontrol](https://github.com/playframework/cachecontrol/pull/29)
 * [ ] [playframework/play-doc]
 * [ ] [playframework/play-json](https://github.com/playframework/play-json/issues/167)
