@@ -49,7 +49,7 @@ For the general tracking effort see <https://github.com/scala/community-builds/i
 * [ ] [lift/framework]
 * [X] [lightbend/genjavadoc](https://github.com/lightbend/genjavadoc/pull/141)
 * [X] [lightbend/lightbend-emoji](https://github.com/lightbend/lightbend-emoji/pull/30 )
-* [ ] [lightbend/migration-manager]
+* [X] [lightbend/migration-manager](https://github.com/lightbend/migration-manager/issues/227)
 * [X] [lightbend/scala-logging](https://github.com/lightbend/scala-logging/pull/124)
 * [ ] [lightbend/scala-sculpt]
 * [X] [lightbend/ssl-config](https://github.com/lightbend/ssl-config/pull/83)
