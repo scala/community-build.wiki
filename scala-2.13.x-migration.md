@@ -158,7 +158,7 @@ For the general tracking effort see <https://github.com/scala/community-builds/i
 * [ ] [softwaremill/akka-http-session]
 * [ ] [spray/spray-json](https://github.com/spray/spray-json/pull/263)
 * [X] [TomasMikula/pascal](https://github.com/TomasMikula/pascal/pull/4)
-* [ ] [tpolecat/atto](https://github.com/tpolecat/atto/pull/88)
+* [X] [tpolecat/atto](https://github.com/tpolecat/atto/pull/88)
 * [X] [tpolecat/tut](https://github.com/tpolecat/tut/pull/225)
 * [ ] [twitter/util](https://github.com/twitter/util/issues/219)
 * [ ] [typelevel/catalysts]
