@@ -167,7 +167,7 @@ For the general tracking effort see <https://github.com/scala/community-builds/i
 * [X] [typelevel/discipline](https://github.com/typelevel/discipline/pull/54)
 * [X] [typelevel/machinist](https://github.com/typelevel/machinist/pull/29)
 * [ ] [typelevel/mouse]
-* [ ] [typelevel/paiges]
+* [ ] [typelevel/paiges](https://github.com/typelevel/paiges/pull/114)
 * [ ] [typesafehub/akka-contrib-extra]
 * [ ] [typesafehub/conductr-lib]
 * [ ] [underscoreio/doodle]
