@@ -166,7 +166,7 @@ For the general tracking effort see <https://github.com/scala/community-builds/i
 * [ ] [typelevel/cats-effect]
 * [X] [typelevel/discipline](https://github.com/typelevel/discipline/pull/54)
 * [X] [typelevel/machinist](https://github.com/typelevel/machinist/pull/29)
-* [ ] [typelevel/mouse]
+* [ ] [typelevel/mouse](https://github.com/typelevel/mouse/pull/47)
 * [ ] [typelevel/paiges](https://github.com/typelevel/paiges/pull/114)
 * [ ] [typesafehub/akka-contrib-extra]
 * [ ] [typesafehub/conductr-lib]
