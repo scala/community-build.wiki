@@ -17,7 +17,7 @@ For the general tracking effort see <https://github.com/scala/community-builds/i
 * [ ] [circe/circe]
 * [ ] [circe/circe-config]
 * [ ] [coursier/coursier]
-* [ ] [denisrosset/algebra]
+* [ ] [typelevel/algebra](https://github.com/typelevel/algebra/pull/217)
 * [ ] [dispatch/reboot](https://github.com/dispatch/reboot/pull/203)
 * [ ] [dnvriend/akka-persistence-jdbc]
 * [X] [eed3si9n/expecty](https://github.com/eed3si9n/expecty/commit/29361efb88dbf2d)
