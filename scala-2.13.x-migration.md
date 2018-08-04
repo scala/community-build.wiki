@@ -163,7 +163,7 @@ For the general tracking effort see <https://github.com/scala/community-builds/i
 * [ ] [twitter/util](https://github.com/twitter/util/issues/219)
 * [ ] [typelevel/catalysts]
 * [ ] [typelevel/cats](https://github.com/typelevel/cats/issues/2267)
-* [ ] [typelevel/cats-effect]
+* [ ] [typelevel/cats-effect](https://github.com/typelevel/cats-effect/pull/294)
 * [X] [typelevel/discipline](https://github.com/typelevel/discipline/pull/54)
 * [X] [typelevel/machinist](https://github.com/typelevel/machinist/pull/29)
 * [ ] [typelevel/mouse](https://github.com/typelevel/mouse/pull/47)
