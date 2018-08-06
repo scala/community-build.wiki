@@ -171,7 +171,7 @@ For the general tracking effort see <https://github.com/scala/community-builds/i
 * [ ] [typelevel/paiges](https://github.com/typelevel/paiges/pull/114)
 * [ ] [typesafehub/akka-contrib-extra]
 * [ ] [typesafehub/conductr-lib]
-* [ ] [underscoreio/doodle]
+* [ ] [underscoreio/doodle](https://github.com/underscoreio/doodle/pull/64)
 * [X] [unfiltered/unfiltered](https://github.com/unfiltered/unfiltered/commit/6150fc42271ec45b1f43e5d715f963)
 * [X] [wartremover/wartremover](https://github.com/wartremover/wartremover/pull/424)
 * [X] [wheaties/TwoTails](https://github.com/wheaties/TwoTails/pull/33)
