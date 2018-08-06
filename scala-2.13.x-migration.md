@@ -165,6 +165,7 @@ For the general tracking effort see <https://github.com/scala/community-builds/i
 * [ ] [typelevel/cats](https://github.com/typelevel/cats/issues/2267)
 * [ ] [typelevel/cats-effect](https://github.com/typelevel/cats-effect/pull/294)
 * [X] [typelevel/discipline](https://github.com/typelevel/discipline/pull/54)
+* [ ] [typelevel/kittens](https://github.com/typelevel/kittens/pull/100)
 * [X] [typelevel/machinist](https://github.com/typelevel/machinist/pull/29)
 * [ ] [typelevel/mouse](https://github.com/typelevel/mouse/pull/47)
 * [ ] [typelevel/paiges](https://github.com/typelevel/paiges/pull/114)
