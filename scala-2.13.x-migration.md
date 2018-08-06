@@ -26,7 +26,7 @@ For the general tracking effort see <https://github.com/scala/community-builds/i
 * [ ] [ensime/pcplod]
 * [ ] [ensime/scala-debugger]
 * [ ] [erikvanoosten/metrics-scala]
-* [ ] [estatico/scala-newtype]
+* [ ] [estatico/scala-newtype](https://github.com/estatico/scala-newtype/pull/36)
 * [X] [etorreborre/specs2](https://github.com/etorreborre/specs2/issues/666)
 * [X] [FasterXML/jackson-module-scala](https://github.com/FasterXML/jackson-module-scala/pull/385)
 * [ ] [foundweekends/giter8]
