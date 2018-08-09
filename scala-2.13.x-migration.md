@@ -56,7 +56,7 @@ For the general tracking effort see <https://github.com/scala/community-builds/i
 * [ ] [lihaoyi/acyclic]
 * [ ] [lihaoyi/ammonite]
 * [ ] [lihaoyi/autowire]
-* [ ] [lihaoyi/fastparse]
+* [ ] [lihaoyi/fastparse](https://github.com/lihaoyi/fastparse/issues/188)
 * [ ] [lihaoyi/geny]
 * [ ] [lihaoyi/pprint]
 * [ ] [lihaoyi/scalatags]
