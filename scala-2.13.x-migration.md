@@ -12,7 +12,7 @@ For the general tracking effort see <https://github.com/scala/community-builds/i
 * [X] [argonaut-io/argonaut](https://github.com/argonaut-io/argonaut/pull/304)
 * [ ] [atnos-org/eff]
 * [ ] [bmc/classutil]
-* [ ] [bmc/grizzled-scala]
+* [ ] [bmc/grizzled-scala](https://github.com/bmc/grizzled-scala/pull/16)
 * [ ] [Chymyst/curryhoward]
 * [ ] [circe/circe]
 * [ ] [circe/circe-config]
