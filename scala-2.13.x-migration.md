@@ -14,7 +14,7 @@ For the general tracking effort see <https://github.com/scala/community-builds/i
 * [ ] [bmc/classutil]
 * [ ] [bmc/grizzled-scala](https://github.com/bmc/grizzled-scala/pull/16)
 * [ ] [Chymyst/curryhoward]
-* [ ] [circe/circe]
+* [ ] [circe/circe](https://github.com/circe/circe/pull/945)
 * [ ] [circe/circe-config]
 * [ ] [coursier/coursier]
 * [ ] [typelevel/algebra](https://github.com/typelevel/algebra/pull/217)
