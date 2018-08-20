@@ -153,7 +153,7 @@ For the general tracking effort see <https://github.com/scala/community-builds/i
 * [ ] [sirthias/scala-ssh]
 * [X] [Sizmek/fast-string-interpolator]
 * [ ] [sksamuel/elastic4s]
-* [ ] [sksamuel/exts]
+* [ ] [sksamuel/exts](https://github.com/sksamuel/exts/pull/25)
 * [ ] [slick/slick]
 * [ ] [softwaremill/akka-http-session]
 * [ ] [spray/spray-json](https://github.com/spray/spray-json/pull/263)
