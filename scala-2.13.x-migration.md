@@ -150,7 +150,7 @@ For the general tracking effort see <https://github.com/scala/community-builds/i
 * [X] [SethTisue/cloc-plugin]
 * [ ] [sirthias/parboiled](https://github.com/sirthias/parboiled/pull/120)
 * [ ] [sirthias/parboiled2]
-* [ ] [sirthias/scala-ssh]
+* [ ] [sirthias/scala-ssh](https://github.com/sirthias/scala-ssh/pull/40)
 * [X] [Sizmek/fast-string-interpolator]
 * [ ] [sksamuel/elastic4s]
 * [ ] [sksamuel/exts](https://github.com/sksamuel/exts/pull/25)
