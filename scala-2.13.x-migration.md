@@ -32,7 +32,7 @@ For the general tracking effort see <https://github.com/scala/community-builds/i
 * [ ] [foundweekends/giter8]
 * [X] [fthomas/refined](https://github.com/fthomas/refined/pull/512)
 * [ ] [fthomas/singleton-ops](https://github.com/fthomas/singleton-ops/issues/71)
-* [ ] [functional-streams-for-scala/fs2]
+* [ ] [functional-streams-for-scala/fs2](https://github.com/functional-streams-for-scala/fs2/issues/1232)
 * [X] [ghik/silencer](https://github.com/ghik/silencer/pull/13)
 * [ ] [hairyfotr/linter]
 * [ ] [hseeberger/akka-http-json]
