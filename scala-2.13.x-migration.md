@@ -5,6 +5,7 @@ For the general tracking effort see <https://github.com/scala/community-builds/i
 * [ ] [47deg/github4s]
 * [ ] [akka/akka](https://github.com/akka/akka/issues/25105)
 * [ ] [akka/akka-http](https://github.com/akka/akka-http/issues/2017)
+* [ ] [akka/akka-management](https://github.com/akka/akka-management/issues/268)
 * [ ] [akka/akka-persistence-cassandra]
 * [X] [alexarchambault/argonaut-shapeless]
 * [X] [alexarchambault/scalacheck-shapeless](https://github.com/alexarchambault/scalacheck-shapeless/pull/85)
