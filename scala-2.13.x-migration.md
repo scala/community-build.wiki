@@ -45,7 +45,7 @@ For the general tracking effort see <https://github.com/scala/community-builds/i
 * [X] [json4s/json4s](https://github.com/json4s/json4s/pull/521)
 * [X] [julien-truffaut/Monocle](https://github.com/julien-truffaut/Monocle/pull/571)
 * [X] [kxbmap/configs] [PR1](https://github.com/kxbmap/configs/pull/30) [PR2](https://github.com/kxbmap/configs/pull/31)
-* [ ] [lagom/lagom]
+* [ ] [lagom/lagom](https://github.com/lagom/lagom/issues/1240)
 * [ ] [lift/framework]
 * [X] [lightbend/genjavadoc](https://github.com/lightbend/genjavadoc/pull/141)
 * [X] [lightbend/lightbend-emoji](https://github.com/lightbend/lightbend-emoji/pull/30 )
