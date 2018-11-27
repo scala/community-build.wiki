@@ -56,7 +56,7 @@ There are currently six:
 | 2.12.x        | OpenJDK 8   | `2.12.x`      | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-integrate-community-build/) |
 | 2.12.x        | OpenJDK 11   | `2.12.x-jdk11` | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-jdk11-integrate-community-build/) |
 | 2.13.x        | OpenJDK 8   | `2.13.x`      | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-integrate-community-build/) |
-| 2.13.x        | OpenJDK 11   | `2.13.x-jdk11` | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-integrate-community-build/) |
+| 2.13.x        | OpenJDK 11   | `2.13.x-jdk11` | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk11-integrate-community-build/) |
 
 We also have branches where all projects are frozen at fixed SHAs.  These were the SHAs used to test Scala before a release, so the branch names correspond to Scala version numbers (2.12.0, 2.12.1, etc).
 
