@@ -14,15 +14,13 @@ See the repo [commit log](https://github.com/scala/community-builds/commits/2.12
 
 ## What projects are included?
 
-as of January 2018, there are **141** repos in [the config file](https://github.com/scala/community-builds/blob/2.12.x/configs/project-refs.conf)
+as of November 2018, there are **188** repos in [the config file](https://github.com/scala/community-builds/blob/2.12.x/configs/project-refs.conf)
 
 ## Where does this run?
 
-A community build is typically run as part of Scala's
-CI infrastructure, as documented in the
+The community builds run on Scala's
+Jenkins-based CI, as documented in the
 [scala-jenkins-infra README](https://github.com/scala/scala-jenkins-infra/blob/master/README.md).
-
-The community builds are included in Scala's nightly-build jobs on Jenkins.
 
 Build results are viewable on [scala-ci.typesafe.com](https://scala-ci.typesafe.com).
 (For example, see the [2.12.x results](https://scala-ci.typesafe.com/job/scala-2.12.x-integrate-community-build/).)
@@ -45,18 +43,20 @@ Jenkins job parameters.)
 
 Sure, just clone the repo and `./run.sh`.
 
-For more details, see [[Local runs]].
+It takes a long time. For more details, see [[Local runs]].
 
 ## What variations of the build exist?
 
-There are currently four:
+There are currently six:
 
 | Scala version | JDK version | branch name   | Jenkins job |
 |---------------|-------------|---------------|-------------|
 | 2.11.x        | Oracle JDK 6| `2.11.x`      | [link](https://scala-ci.typesafe.com/job/scala-2.11.x-integrate-community-build/) |
 | 2.11.x        | OpenJDK 8   | `2.11.x-jdk8` | [link](https://scala-ci.typesafe.com/job/scala-2.11.x-jdk8-integrate-community-build/) |
 | 2.12.x        | OpenJDK 8   | `2.12.x`      | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-integrate-community-build/) |
+| 2.12.x        | OpenJDK 11   | `2.12.x-jdk11` | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-jdk11-integrate-community-build/) |
 | 2.13.x        | OpenJDK 8   | `2.13.x`      | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-integrate-community-build/) |
+| 2.13.x        | OpenJDK 11   | `2.13.x-jdk11` | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-integrate-community-build/) |
 
 We also have branches where all projects are frozen at fixed SHAs.  These were the SHAs used to test Scala before a release, so the branch names correspond to Scala version numbers (2.12.0, 2.12.1, etc).
 
@@ -70,7 +70,7 @@ See [[Eligibility]].
 
 Sorry, not yet. We do build Scala.js itself and run its tests, but we cannot (yet?) build Scala.js or Scala Native projects.
 
-Of course, many projects support multiple back ends. That's not a problem for the community build; we just disable the non-JVM portions.
+Of course, many included projects support multiple back ends. That's okay; we just disable the non-JVM portions.
 
 ## How do I add my project?
 
