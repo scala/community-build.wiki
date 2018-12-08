@@ -8,7 +8,11 @@ If you're maintaining the community build as a whole, go the Jenkins route first
 
 ### How do I run it locally?
 
-You might want to set `JAVA_HOME` first.  You must use Java 8.  (Perhaps Java 9 works, we haven't tried it yet.)
+You might want to set `JAVA_HOME` first.  
+
+You must use Java 8.  (Perhaps Java 9 works, we haven't tried it yet.)
+
+You need to install [cloc](http://cloc.sourceforge.net/).
 
 Then do:
 
