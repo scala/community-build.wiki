@@ -26,11 +26,17 @@ You're also free to specify the nightly Scala you want, e.g.:
 
 but you don't have to.  If you don't, the last successful nightly will be used.
 
+### Building only certain projects
+
 You can build just a subset if you want:
 
     ./run.sh scalatest,scalacheck,specs2,utest
 
 This will build only the listed projects and their dependencies.  (In the Jenkins GUI, use the `projects` setting for this.)
+
+Note that dbuild will still extract dependencies for all projects before building any of them. The first time this happens, it can take an hour or longer. After that the results are cached and it will only take about 2 minutes.
+
+It's possible to save on extraction time by removing unneeded projects temporarily from configs/community.dbuild. (We have tried to keep the projects ordered such that it's always safe to remove everything below the project you care about.)
 
 ### Can I use a locally built Scala?
 
