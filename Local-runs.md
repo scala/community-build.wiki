@@ -14,6 +14,10 @@ You must use Java 8.  (Perhaps Java 9 works, we haven't tried it yet.)
 
 You need to install [cloc](http://cloc.sourceforge.net/).
 
+The source and build artifacts that dbuild produces require at least 30GB of disk space.
+
+Several gigabytes of network data are retrieved with git.
+
 Then do:
 
     ./run.sh
