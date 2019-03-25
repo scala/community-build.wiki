@@ -14,7 +14,7 @@ But should you submit a pull request to be added to the official build?
     * At the moment, everything in the community build is hosted on GitHub. We assume other hosting services would work, though.
     * If you use a different version control system such as Subversion or Mercurial, consider establishing a Git mirror.
 * Your project must target JVM Scala. (It's fine if other back ends such as Scala.js and Scala Native are supported, but we will disable those portions of your build.)
-* All of your transitive Scala-based dependencies must be in the community build as well.
+* All of your transitive Scala-based library dependencies must be in the community build as well.
     * Furthermore, your project must be source-compatible with the versions of those dependencies that are in the community build. (Everything in the community build is built from source, so it doesn't matter what exact version your `libraryDependencies` lists; dbuild will override it.)
     * Note that Java-based dependencies are never a problem; dbuild will just pull those binary JARs from Maven Central. It's only Scala-based dependencies that need to be explicitly included in the community build so they can be rebuilt from source.
 * Your project must have a stable development branch or tag we can reference.
