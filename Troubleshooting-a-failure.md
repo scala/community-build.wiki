@@ -46,7 +46,7 @@ If you're unable to reproduce the problem the community build sees, or if local 
 
 Choose this option if you're already comfortable with dbuild, or if option 1 doesn't work out, or if the Scala version is binary incompatible and there are more than one or two dependencies involved.
 
-[[Local runs]] explains how to run the community build locally. In short, you just `./run.sh` or e.g. `version=2.13.0-pre-abcd123 ./run.sh` if the Scala version hardcoded near the top of `run.sh` isn't the one you want.
+[[Local runs]] explains how to run the community build locally. Read that first. In short, you just `./run.sh` or e.g. `version=2.13.0-pre-abcd123 ./run.sh` if the Scala version hardcoded near the top of `run.sh` isn't the one you want.
 
 ### Saving time on dependency extraction
 
