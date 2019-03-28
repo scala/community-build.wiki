@@ -2,6 +2,8 @@
 
 This is partly for community build maintainers on the Scala team, and partly for project authors interested in having their projects in the community build and keeping the version included current.
 
+The [[Troubleshooting a failure]] page is more specifically targeted at project authors and external contributors. (It overlaps somewhat with this page.)
+
 ## Background
 
 You'll want to be familiar with the basics of our CI infrastructure, as documented at https://github.com/scala/scala-jenkins-infra/blob/master/doc/overview.md. Most community build maintenance tasks only involve making commits in the `scala/community-builds` repo, but some types of improvements may require `scala/scala-jenkins-infra` changes.
