@@ -1,12 +1,10 @@
-## Local runs
-
-### Should I run it locally?
+## Should I run it locally?
 
 If you're a library author, yes.
 
 If you're maintaining the community build as a whole, go the Jenkins route first and get familiar with that as it's usually more practical. You can decide later whether to supplement Jenkins with local runs.
 
-### How do I run it locally?
+## How do I run it locally?
 
 You might want to set `JAVA_HOME` first.  
 
@@ -30,7 +28,7 @@ You're also free to specify the nightly Scala you want, e.g.:
 
 but you don't have to.  If you don't, the last successful nightly will be used.
 
-### Building only certain projects
+## Building only certain projects
 
 You can build just a subset if you want:
 
@@ -42,7 +40,7 @@ Note that dbuild will still extract dependencies for all projects before buildin
 
 It's possible to save on extraction time by removing unneeded projects temporarily from `configs/community.dbuild`. (We have tried to keep the projects ordered such that it's always safe to remove everything below the project you care about.)
 
-### Can I use a locally built Scala?
+## Can I use a locally built Scala?
 
 Yes, `version=` works with any Scala version dbuild can resolve.
 
