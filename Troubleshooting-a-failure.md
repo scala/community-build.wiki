@@ -78,7 +78,7 @@ I don’t generally use `dbuild checkout` for “normal” work, but for difficu
 
 ## (OPTIONAL) Saving time with a local Artifactory
 
-Extracting dependencies from lots of projects, and resolving and retrieving build-time dependencies such as sbt plugins from lots of projects is inherently slow. If you do a lot of community build work, you'll want to run a local Artifactory to speed it up substantially, especially if your internet connection is slow.
+Extracting dependencies from lots of projects, and resolving and retrieving build-time dependencies such as sbt plugins from lots of projects, is inherently slow. If you do a lot of community build work, you'll want to run a local Artifactory to speed it up substantially, especially if your internet connection is slow.
 
 This option is currently under-documented, but here is some advice:
 
