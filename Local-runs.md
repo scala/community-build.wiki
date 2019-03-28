@@ -55,3 +55,7 @@ So then you can:
     version=2.12.5-bin-SNAPSHOT ./run.sh
 
 This works because `configs/resolvers.conf` includes `local`.
+
+## The build is painfully slow, would running Artifactory locally help?
+
+Yes. See [[Local Artifactory]] for guidance.
