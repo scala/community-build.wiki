@@ -213,3 +213,9 @@ Experts only! This is definitely bad advice at least some of the time.
 Just because a project was in at one time doesn't mean we need to keep it forever. Keep cost/benefit in mind.
 
 The same goes for questions of whether to run tests, what subprojects to include, and so forth.
+
+## Local Artifactory
+
+Extracting dependencies from lots of projects, and resolving and retrieving build-time dependencies such as sbt plugins from lots of projects, is inherently slow. If you do a lot of community build work, you'll want to run a local Artifactory to speed it up substantially, especially if your internet connection is slow.
+
+See [[Local Artifactory]] for instructions.
