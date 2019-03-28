@@ -24,7 +24,7 @@ Now you have a choice: do your work in dbuild, or outside dbuild?
 
 Outside may be easier and more natural for you if you know nothing about dbuild and prefer to avoid learning it if possible, but has drawbacks.
 
-### Option 1: Outside of dbuild
+## Option 1: Outside of dbuild
 
 This is a workable option if:
 
@@ -42,7 +42,7 @@ If you go this route, you publish those dependencies locally for the Scala versi
 
 If you're unable to reproduce the problem the community build sees, or if local publishing proves too much hassle, you'll have to switch to the dbuild route.
 
-### Option 2: Within dbuild
+## Option 2: Within dbuild
 
 Choose this option if you're already comfortable with dbuild, or if option 1 doesn't work out, or if the Scala version is binary incompatible and there are more than one or two dependencies involved.
 
@@ -76,7 +76,7 @@ Another possibility is to use dbuild’s feature where you can ask dbuild to run
 
 I don’t generally use `dbuild checkout` for “normal” work, but for difficult debugging/troubleshooting, it can be a lifesaver, it cuts your turnaround time on code changes (as opposed to build config changes) down to almost nothing.
 
-### Saving time with a local Artifactory
+## (OPTIONAL) Saving time with a local Artifactory
 
 Extracting dependencies from lots of projects, and resolving and retrieving build-time dependencies such as sbt plugins from lots of projects is inherently slow. If you do a lot of community build work, you'll want to run a local Artifactory to speed it up substantially, especially if your internet connection is slow.
 
