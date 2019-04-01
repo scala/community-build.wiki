@@ -1,23 +1,35 @@
 Extracting dependencies from lots of projects, and resolving and retrieving build-time dependencies such as sbt plugins from lots of projects, is inherently slow. If you do a lot of community build work, you'll want to run a local Artifactory to speed it up substantially, especially if your internet connection is slow.
 
-Tutorial for macOS:
+## Tutorial for macOS
+
+Installation
   - `brew install artifactory`
-  - `brew pin artifactory`
+  - `brew pin artifactory` (tested with 6.8.2 - consider using that exact version as it's known to work with the config in this repository)
 
+`brew services` uses `launchctl`
+  - `brew services list`
+  - `brew services start artifactory`
+  - `launchctl list`
 
-This option is currently under-documented, but here is some advice:
+If you have Java newer than 8 installed, or no Java installed in the default location (e.g., because you use [jabba](https://github.com/shyiko/jabba)), starting the service may fail. There are various solutions, the easiest is to edit `/usr/local/opt/artifactory/libexec/bin/artifactory.default` and add `export JAVA_HOME=/path/to/jdk8/Contents/Home`. Another option is described here: https://gist.github.com/lrytz/202aa06b0153dbd6c606fef3b6b4c713.
 
-* the Artifactory config to use is `artifactory/artifactory-lightbend.xml`
-* that config file is known to work with Artifactory 6.8.2, consider using that exact version (e.g. using `brew pin`)
-* on MacOS, installing Artifactory using `brew` works fine
+Artifactory's local storage is at `/usr/local/var/artifactory` (to exclude from backup).
 
-Here's a sample `.sbt/repositories` file:
+Import the config from this repo:
+  - `cp artifactory/artifactory-lightbend.xml /usr/local/Cellar/artifactory/6.8.2/libexec/etc/artifactory.config.import.xml`
+  - `brew restart artifactory`
 
-```[repositories]
+Edit `.sbt/repositories` in the following way:
+
+```
+[repositories]
   local
   cache-ivy: http://127.0.0.1:8081/artifactory/scala-ci-virtual/, [organisation]/[module]/(scala_[scalaVersion]/)(sbt_[sbtVersion]/)[revision]/[type]s/[artifact](-[classifier]).[ext]
-  cache: http://127.0.0.1:8081/artifactory/scala-ci-virtual/```
+  cache: http://127.0.0.1:8081/artifactory/scala-ci-virtual/
+```
 
-To require all resolution to go through Artifactory, you also want `SBT_OPTS=-Dsbt.override.build.repos=true`.
+Set the `SBT_OPTS` env var `export SBT_OPTS=-Dsbt.override.build.repos=true`.
+
+Access the artifactory UI at http://localhost:8081. Username: admin, password: password.
 
 You can ask for help in https://gitter.im/scala/community-builds.
