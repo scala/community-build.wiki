@@ -11,7 +11,11 @@ Installation
   - `brew services start artifactory`
   - `launchctl list`
 
-If you have Java newer than 8 installed, or no Java installed in the default location (e.g., because you use [jabba](https://github.com/shyiko/jabba)), starting the service may fail. There are various solutions, the easiest is to edit `/usr/local/opt/artifactory/libexec/bin/artifactory.default` and add `export JAVA_HOME=/path/to/jdk8/Contents/Home`. Another option is described here: https://gist.github.com/lrytz/202aa06b0153dbd6c606fef3b6b4c713.
+If you have Java newer than 8 installed, or no Java installed in the default location (e.g., because you use [jabba](https://github.com/shyiko/jabba)), starting the service may fail. There are various solutions, the easiest is to:
+  - edit `/usr/local/opt/artifactory/libexec/bin/artifactory.default`
+  - add `export JAVA_HOME=/path/to/jdk8/Contents/Home`
+
+Another option is described here: https://gist.github.com/lrytz/202aa06b0153dbd6c606fef3b6b4c713.
 
 Artifactory's local storage is at `/usr/local/var/artifactory` (to exclude from backup).
 
