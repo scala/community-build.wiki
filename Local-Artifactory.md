@@ -32,7 +32,7 @@ Edit `.sbt/repositories` in the following way:
   cache: http://127.0.0.1:8081/artifactory/scala-ci-virtual/
 ```
 
-Set the `SBT_OPTS` env var `export SBT_OPTS=-Dsbt.override.build.repos=true`.
+Set the `SBT_OPTS` env var: `export SBT_OPTS=-Dsbt.override.build.repos=true`
 
 Access the artifactory UI at http://localhost:8081. Username: admin, password: password.
 
