@@ -101,8 +101,9 @@ so then to troubleshoot, you follow with:
 ```
 ./dbuild-0.9.16/bin/dbuild checkout e30be73033236284f66b4b246b2b9ab802ed13b2 akka akka-wip
 ./akka-wip/.dbuild/start
-and from the sbt prompt:
 ```
+
+and then from the sbt prompt:
 
 ```
 akka-actor-tests/test
