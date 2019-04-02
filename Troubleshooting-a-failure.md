@@ -76,6 +76,42 @@ Another possibility is to use dbuild’s feature where you can ask dbuild to run
 
 I don’t generally use `dbuild checkout` for “normal” work, but for difficult debugging/troubleshooting, it can be a lifesaver, it cuts your turnaround time on code changes (as opposed to build config changes) down to almost nothing.
 
+#### Example
+
+let's take Akka for example, a sample session looks like:
+
+```
+hub clone scala/community-builds
+cd community-builds
+git checkout 2.13.x
+./run.sh akka
+```
+
+suppose there are test failures, at the end you would see something like:
+
+```
+[akka] [error] Error: Total 1074, Failed 64, Errors 1, Passed 1009, Ignored 1, Pending 1
+[akka] [error] Failed tests:
+...
+The repeatable UUID of this build was: e30be73033236284f66b4b246b2b9ab802ed13b2
+```
+
+so then to troubleshoot, you follow with:
+
+```
+./dbuild-0.9.16/bin/dbuild checkout e30be73033236284f66b4b246b2b9ab802ed13b2 akka akka-wip
+./akka-wip/.dbuild/start
+and from the sbt prompt:
+```
+
+```
+akka-actor-tests/test
+```
+
+or whatever other sbt commands you want to issue, at this point you're in normal sbt. `dbuild-build` will run all the exact same stuff the community build would. normal commands like `akka-actor-tests/test` are fine to issue as well
+
+you can also make source code changes in the akka-wip directory and test them like normal.
+
 ## (OPTIONAL) Saving time with a local Artifactory
 
 See https://github.com/scala/community-builds/wiki/Local-Artifactory.
