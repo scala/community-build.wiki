@@ -43,7 +43,9 @@ we _don't_ accept:
 
 Most everything in the community build is an established open-source library on which a substantial number of other projects (open or closed source) depend (directly or transitively).
 
-We do include a sampling of other sorts of things, in the interest of having a diverse collection. Projects that have a history of catching Scala regressions are good to get in. So are projects that exercise Scala features that are otherwise underexercised in the build.
+We do include a sampling of other sorts of things, in the interest of having a diverse collection. Projects that have a history of catching Scala regressions are good to get in. So are projects that exercise Scala features that are otherwise under-exercised in the build.
+
+That said, the community build's main purpose is regression testing the Scala compiler, to complement the main regression test suite that is maintained over in scala/scala. Inclusion remains subject to Lightbend's sole discretion. We occasionally cull the list of projects to maintain a good cost/benefit of maintaining the build from an engineering perspective, as well as the operational cost.
 
 If you're wondering if something in particular would fit, it doesn't hurt to ask ([on Gitter](https://gitter.im/scala/community-builds), or open an issue).
 
