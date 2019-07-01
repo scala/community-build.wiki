@@ -15,13 +15,11 @@ If you have Java newer than 8 installed, or no Java installed in the default loc
   - edit `/usr/local/opt/artifactory/libexec/bin/artifactory.default`
   - add `export JAVA_HOME=/path/to/jdk8/Contents/Home`
 
-Another option is described here: https://gist.github.com/lrytz/202aa06b0153dbd6c606fef3b6b4c713.
-
 Artifactory's local storage is at `/usr/local/var/artifactory` (to exclude from backup).
 
 Import the config from this repo:
   - `cp artifactory/artifactory-lightbend.xml /usr/local/Cellar/artifactory/6.8.2/libexec/etc/artifactory.config.import.xml`
-  - `brew restart artifactory`
+  - `brew services restart artifactory`
 
 Edit `.sbt/repositories` in the following way:
 
