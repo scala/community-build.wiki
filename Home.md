@@ -52,11 +52,11 @@ There are currently six:
 | Scala version | JDK version | branch name   | Jenkins job |
 |---------------|-------------|---------------|-------------|
 | 2.11.x        | OpenJDK 8   | `2.11.x`      | [link](https://scala-ci.typesafe.com/job/scala-2.11.x-integrate-community-build/) |
-| 2.11.x        | OpenJDK 8   | `2.11.x-jdk11` | [link](https://scala-ci.typesafe.com/job/scala-2.11.x-jdk11-integrate-community-build/) |
+| 2.11.x        | OpenJDK 11  | `2.11.x-jdk11` | [link](https://scala-ci.typesafe.com/job/scala-2.11.x-jdk11-integrate-community-build/) |
 | 2.12.x        | OpenJDK 8   | `2.12.x`      | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-integrate-community-build/) |
-| 2.12.x        | OpenJDK 11   | `2.12.x-jdk11` | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-jdk11-integrate-community-build/) |
+| 2.12.x        | OpenJDK 11  | `2.12.x-jdk11` | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-jdk11-integrate-community-build/) |
 | 2.13.x        | OpenJDK 8   | `2.13.x`      | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-integrate-community-build/) |
-| 2.13.x        | OpenJDK 11   | `2.13.x-jdk11` | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk11-integrate-community-build/) |
+| 2.13.x        | OpenJDK 11  | `2.13.x-jdk11` | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk11-integrate-community-build/) |
 
 There may also be experimental jobs for JDK 12, JDK 13, Graal, etc.
 
