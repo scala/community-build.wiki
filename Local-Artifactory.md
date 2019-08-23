@@ -2,6 +2,12 @@ Extracting dependencies from lots of projects, and resolving and retrieving buil
 
 ## Tutorial for macOS
 
+Fully remove any past homebrew-based installation
+  - `brew services stop artifactory`
+  - `brew unpin artifactory`
+  - `brew rm artifactory`
+  - `rm -rf /usr/local/var/artifactory /usr/local/Cellar/artifactory`
+
 Installation
   - `brew install artifactory@6.10.3` (consider using 6.10.3 exactly, as it's known to work with the config in this repository)
   - `brew pin artifactory`
