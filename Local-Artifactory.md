@@ -7,6 +7,7 @@ Fully remove any past homebrew-based installation
   - `brew unpin artifactory`
   - `brew rm artifactory`
   - `rm -rf /usr/local/var/artifactory /usr/local/Cellar/artifactory`
+    - my experience (most recently in 2019, and also stretching back a ways) is that if you don't do this, the files left behind may prevent a new installation from even being able to start up
 
 Installation
   - `brew install artifactory@6.10.3` (consider using 6.10.3 exactly, as it's known to work with the config in this repository)
