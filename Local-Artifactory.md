@@ -3,8 +3,8 @@ Extracting dependencies from lots of projects, and resolving and retrieving buil
 ## Tutorial for macOS
 
 Installation
-  - `brew install artifactory`
-  - `brew pin artifactory` (tested with 6.10.3 - consider using that exact version as it's known to work with the config in this repository)
+  - `brew install artifactory@6.10.3` (consider using 6.10.3 exactly, as it's known to work with the config in this repository)
+  - `brew pin artifactory`
 
 `brew services` uses `launchctl`
   - `brew services list`
