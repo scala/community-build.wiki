@@ -4,7 +4,7 @@ Extracting dependencies from lots of projects, and resolving and retrieving buil
 
 Installation
   - `brew install artifactory`
-  - `brew pin artifactory` (tested with 6.8.2 - consider using that exact version as it's known to work with the config in this repository)
+  - `brew pin artifactory` (tested with 6.11.3 - consider using that exact version as it's known to work with the config in this repository)
 
 `brew services` uses `launchctl`
   - `brew services list`
