@@ -10,8 +10,8 @@ Fully remove any past homebrew-based installation
     - my experience (most recently in 2019, and also stretching back a ways) is that if you don't do this, the files left behind may prevent a new installation from even being able to start up
 
 Installation
-  - `brew install artifactory@6.10.3` (consider using 6.10.3 exactly, as it's known to work with the config in this repository)
-  - `brew pin artifactory`
+  - `brew install artifactory` (at present (August 2019) this installs 6.10.3, which is known to work with the config in this repository)
+  - `brew pin artifactory` (perhaps not really necessary, I like to stay on a known-good version)
 
 `brew services` uses `launchctl`
   - `brew services list`
