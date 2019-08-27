@@ -25,7 +25,7 @@ Installation
 Artifactory's local storage is at `/usr/local/var/artifactory` (to exclude from backup).
 
 Import the config from this repo:
-  - `cp artifactory/artifactory-lightbend.xml /usr/local/Cellar/artifactory/6.8.2/libexec/etc/artifactory.config.import.xml`
+  - `cp artifactory/artifactory-lightbend.xml /usr/local/Cellar/artifactory/6.10.3/libexec/etc/artifactory.config.import.xml`
   - `brew services restart artifactory`
 
 Edit `.sbt/repositories` in the following way:
