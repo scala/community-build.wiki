@@ -1,6 +1,6 @@
 (as of August 2019)
 
-199 repos, 2.8 million lines of code
+199 repos, ?.? million lines of code
 
 the numbers below are lines-of-code counts, counted by `cloc`, omitting blank lines and comments
 
