@@ -14,7 +14,7 @@ See the repo [commit log](https://github.com/scala/community-builds/commits/2.12
 
 ## What projects are included?
 
-as of November 2018, there are **188** repos in [the config file](https://github.com/scala/community-builds/blob/2.12.x/configs/project-refs.conf)
+as of August 2019, there are **199** repos in [the config file](https://github.com/scala/community-builds/blob/2.12.x/configs/project-refs.conf)
 
 ## Where does this run?
 
@@ -49,20 +49,18 @@ It takes a long time. For more details, see [[Local runs]].
 
 There are currently six:
 
-| Scala version | JDK version | branch name   | Jenkins job |
-|---------------|-------------|---------------|-------------|
-| 2.11.x        | OpenJDK 8   | `2.11.x`      | [link](https://scala-ci.typesafe.com/job/scala-2.11.x-integrate-community-build/) |
-| 2.11.x        | OpenJDK 11  | `2.11.x-jdk11` | [link](https://scala-ci.typesafe.com/job/scala-2.11.x-jdk11-integrate-community-build/) |
-| 2.12.x        | OpenJDK 8   | `2.12.x`      | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-integrate-community-build/) |
-| 2.12.x        | OpenJDK 11  | `2.12.x-jdk11` | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-jdk11-integrate-community-build/) |
-| 2.13.x        | OpenJDK 8   | `2.13.x`      | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-integrate-community-build/) |
-| 2.13.x        | OpenJDK 11  | `2.13.x-jdk11` | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk11-integrate-community-build/) |
-
-There may also be experimental jobs for JDK 12, JDK 13, Graal, etc.
+| branch name   | JDK version | Jenkins job |
+|---------------|-------------|-------------|
+| 2.11.x        | AdoptOpenJDK 8   | [link](https://scala-ci.typesafe.com/job/scala-2.11.x-integrate-community-build/) |
+| 2.11.x        | AdoptOpenJDK 11   | [link](https://scala-ci.typesafe.com/job/scala-2.11.x-jdk11-integrate-community-build/) |
+| 2.12.x        | AdoptOpenJDK 8   | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-integrate-community-build/) |
+| 2.12.x        | AdoptOpenJDK 11  | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-jdk11-integrate-community-build/) |
+| 2.12.x        | AdoptOpenJDK 12  | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-jdk12-integrate-community-build/) |
+| 2.13.x        | AdoptOpenJDK 8   | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-integrate-community-build/) |
+| 2.13.x        | AdoptOpenJDK 11  | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk11-integrate-community-build/) |
+| 2.13.x        | AdoptOpenJDK 12  | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk12-integrate-community-build/) |
 
 In general, most changes happen on the 2.12.x branch, which is expected to be entirely green. From there, changes are merged backwards to 2.11.x and forward to 2.13.x.
-
-We also have branches where all projects are frozen at fixed SHAs.  These were the SHAs used to test Scala before a release, so the branch names correspond to Scala version numbers (2.12.0, 2.12.1, etc).
 
 Further details on these variations is [here](https://github.com/scala/community-builds/wiki/Maintenance#branches).
 
@@ -78,7 +76,7 @@ Of course, many included projects support multiple back ends. That's okay; we ju
 
 ## How do I add my project?
 
-On the `2.12.x` branch, in the `configs` directory, edit `community.build` and `project-refs.conf` and submit a PR with the change. (The PR doesn't necessarily need to be fully baked; it can be a starting point for conversation and collaboration.)
+On the `2.12.x` branch (usually), in the `configs` directory, edit `community.build` and `project-refs.conf` and submit a PR with the change. (The PR doesn't necessarily need to be fully baked; it can be a starting point for conversation and collaboration.)
 
 The [dbuild documentation](https://lightbend.github.io/dbuild/) might help.
 
