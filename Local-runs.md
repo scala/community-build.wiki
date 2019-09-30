@@ -54,6 +54,29 @@ So then you can:
 
 This works because `configs/resolvers.conf` includes `local`.
 
-## The build is painfully slow, would running Artifactory locally help?
+## The build is painfully slow, what helps?
 
-Yes. See [[Local Artifactory]] for guidance.
+### Running Artifactory locally
+
+See [[Local Artifactory]] for guidance.
+
+### Local caches
+
+Note: Caching is enabled by default when running locally.  However, if you're using Jenkins or any other CI as a service to run the community build, be sure to verify these items are cached:
+
+1. Cache the Community Build git branch (most services take care of this for you by default):
+```
+.git/
+```
+2. Scala and dbuild/sbt dependencies (most systems that support Scala also know to do this):
+```
+~/.ivy2/cache/
+~/.sbt/
+~/.m2/
+```
+3. Clones, extractions and build cache of dbuild
+```
+~/.dbuild/cache-0.9.16/
+clones-0.9.16/
+target-0.9.16/extraction/
+```
