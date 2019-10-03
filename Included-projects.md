@@ -217,7 +217,6 @@ the numbers below are lines-of-code counts, counted by `cloc`, omitting blank li
 ## Alphabetical
 
 ```
-TOTAL
 acyclic
 airframe
 akka
