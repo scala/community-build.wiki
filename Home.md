@@ -55,10 +55,10 @@ There are currently six:
 | 2.11.x        | AdoptOpenJDK 11   | [link](https://scala-ci.typesafe.com/job/scala-2.11.x-jdk11-integrate-community-build/) |
 | 2.12.x        | AdoptOpenJDK 8   | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-integrate-community-build/) |
 | 2.12.x        | AdoptOpenJDK 11  | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-jdk11-integrate-community-build/) |
-| 2.12.x        | AdoptOpenJDK 12  | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-jdk12-integrate-community-build/) |
+| 2.12.x        | AdoptOpenJDK 13  | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-jdk13-integrate-community-build/) |
 | 2.13.x        | AdoptOpenJDK 8   | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-integrate-community-build/) |
 | 2.13.x        | AdoptOpenJDK 11  | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk11-integrate-community-build/) |
-| 2.13.x        | AdoptOpenJDK 12  | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk12-integrate-community-build/) |
+| 2.13.x        | AdoptOpenJDK 13  | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk13-integrate-community-build/) |
 
 In general, most changes happen on the 2.12.x branch, which is expected to be entirely green. From there, changes are merged backwards to 2.11.x and forward to 2.13.x.
 
