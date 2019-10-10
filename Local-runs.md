@@ -52,7 +52,7 @@ So then you can:
 
     version=2.12.5-bin-SNAPSHOT ./run.sh
 
-This works because `configs/resolvers.conf` includes `local`.
+This works because `resolvers.conf` includes `local`.
 
 ## The build is painfully slow, what helps?
 

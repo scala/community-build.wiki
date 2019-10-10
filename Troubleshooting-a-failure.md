@@ -14,8 +14,8 @@ Suppose a project is failing and the problem is a compilation failure or test fa
 
 To initially get oriented:
 
-* find the project's config in `proj/*.conf` and read it, there may be useful comments, and it may be useful to know how we've customized the project's build, if it all
-* also look at `configs/projects.conf` to see what branch or tag or whatever we’re using
+* find the project's config in `proj/foo.conf` and read it, there may be useful comments, and it may be useful to know how we've customized the project's build, if it all
+* also look at `proj/foo.conf` to see what branch or tag or whatever we’re using
   * if the community build is currently frozen, you'll only see a SHA rather than branch or tag information. in this case, consult the git history to see what branch or tag was being used before the freeze happened
 
 ## Choose a troubleshooting method
@@ -70,7 +70,7 @@ This is everything the `akka` entry needs, transitively, so you can keep only th
 
 ### Actually doing the troubleshooting
 
-If you need to make changes to a project’s code, then fork the project and push your changes to a branch in your fork, and change `config/project-refs.conf` to point to your fork, and `./run.sh myproject`.
+If you need to make changes to a project’s code, then fork the project and push your changes to a branch in your fork, and change the projects `proj/foo.conf` file to point to your fork, and `./run.sh myproject`.
 
 Another possibility is to use dbuild’s feature where you can ask dbuild to run, then pause and open sbt for you in the project you care about, using all of the actual settings and dependencies in the actual context of the build. This feature is documented at http://lightbend.github.io/dbuild/0.9.16/introduction.html#what-if-the-build-fails . There isn't much to know, you just issue the magic `dbuild checkout` command with the right arguments.
 

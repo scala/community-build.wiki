@@ -90,7 +90,7 @@ It is normal for disk usage to creep up slowly over time, and eventually a behem
 
 ### Upstream changes cause regression
 
-As you'll see in `project-refs.conf`, we actively track current development branches of many projects, so if a build fails, the cause isn't always your last change to the build config. It might just be because some project's code changed since the last time you built and tested it.
+As you'll see in the URLs referenced in `proj/*.conf`, we actively track current development branches of many projects, so if a build fails, the cause isn't always your last change to the build config. It might just be because some project's code changed since the last time you built and tested it.
 
 In response, you can either:
 

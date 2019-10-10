@@ -40,7 +40,7 @@ Edit `.sbt/repositories` in the following way:
 Then, to point dbuild at your local cache:
 
   - Set the `SBT_OPTS` env var: `export SBT_OPTS=-Dsbt.override.build.repos=true`
-  - Make sure to update `configs/resolvers.conf` to point to your local cache. By default it uses the scala-ci.typesafe.com artifactory.
+  - Make sure to update `resolvers.conf` to point to your local cache. By default it uses the scala-ci.typesafe.com artifactory.
 
 Access the artifactory UI at http://localhost:8081. Username: `admin`, password: `password`. First thing you do, change the admin password!
 

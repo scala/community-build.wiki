@@ -14,7 +14,7 @@ See the repo [commit log](https://github.com/scala/community-build/commits/2.12.
 
 ## What projects are included?
 
-as of August 2019, there are **199** repos in [the config file](https://github.com/scala/community-build/blob/2.12.x/configs/project-refs.conf)
+as of August 2019, there are **199** repos in [the config file](https://github.com/scala/community-build/blob/2.12.x/community.conf)
 
 ## Where does this run?
 
@@ -76,7 +76,7 @@ Of course, many included projects support multiple back ends. That's okay; we ju
 
 ## How do I add my project?
 
-On the `2.12.x` branch (usually), in the `configs` directory, edit `community.build` and `project-refs.conf` and submit a PR with the change. (The PR doesn't necessarily need to be fully baked; it can be a starting point for conversation and collaboration.)
+On the `2.12.x` branch (usually), edit `community.conf` and add `proj/foo.conf` and submit a PR with the change. (The PR doesn't necessarily need to be fully baked; it can be a starting point for conversation and collaboration.)
 
 The [dbuild documentation](https://lightbend.github.io/dbuild/) might help.
 
