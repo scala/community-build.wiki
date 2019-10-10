@@ -94,7 +94,7 @@ As you'll see in `project-refs.conf`, we actively track current development bran
 
 In response, you can either:
 
-* continue tracking but add something to `community.dbuild` to address the problem (e.g. by disabling a subproject, changing the build settings, etc.)
+* continue tracking but add something to `community.conf` to address the problem (e.g. by disabling a subproject, changing the build settings, etc.)
 * freeze at an older rev (perhaps also forking to make a needed change)
     * when depending on an old rev it's better to depend on a version tag than a raw SHA
     * if you fork, include in your comment what the fork point was and why; be nice to future you and future maintainers
@@ -117,7 +117,7 @@ If a particular project regresses often, it may be worth contacting the project 
 
 ### Project's build is too picky
 
-e.g., they might be using `-Xfatal-warnings`. It's rarely worth the effort to maintain that high a standard in the context of the community build. There are examples in `community.dbuild` of how to disable this.
+e.g., they might be using `-Xfatal-warnings`. It's rarely worth the effort to maintain that high a standard in the context of the community build. There are examples in `proj/*.conf` of how to disable this.
 
 or the build might be picky about Scala version numbers and get confused by the unusual/unexpected `scalaVersion` and `scalaBinaryVersion` values that are used in the community build.
 

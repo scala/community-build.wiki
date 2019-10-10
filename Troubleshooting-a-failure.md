@@ -14,7 +14,7 @@ Suppose a project is failing and the problem is a compilation failure or test fa
 
 To initially get oriented:
 
-* find the project's entry in `configs/community.dbuild` and read it, there may be useful comments, and it may be useful to know how we've customized the project's build, if it all
+* find the project's config in `proj/*.conf` and read it, there may be useful comments, and it may be useful to know how we've customized the project's build, if it all
 * also look at `configs/projects.conf` to see what branch or tag or whatever we’re using
   * if the community build is currently frozen, you'll only see a SHA rather than branch or tag information. in this case, consult the git history to see what branch or tag was being used before the freeze happened
 
@@ -36,7 +36,7 @@ And may also be workable if:
 * The Scala version isn't binary compatible (for example, 2.13.x nightly builds are numbered `2.13.n-pre-abcd123`, the `-pre-` indicates a non-binary-compatible prerelease)
 * *AND* the project in question has only one or two dependencies
 * *AND* publishing those dependencies locally doesn't involve weird hassles
-  * (you might not be able to determine this in advance, but the dependencies' `config/community.dbuild` entries might provide clues. otherwise just guess, and/or just try it)
+  * (you might not be able to determine this in advance, but the dependencies' `proj/*.conf` entries might provide clues. otherwise just guess, and/or just try it)
 
 If you go this route, you publish those dependencies locally for the Scala version you’re working with, and you’re good to go, it's normal development work otherwise. https://stackoverflow.com/questions/40622878/how-do-i-tell-sbt-to-use-a-nightly-build-of-scala-2-12-or-2-13 explains how to use a nightly Scala build during publishing and troubleshooting.
 
@@ -52,9 +52,9 @@ Choose this option if you're already comfortable with dbuild, or if option 1 doe
 
 The first time you run the build for a particular Scala version, it takes at least an hour to extract all dependencies from all projects, so you might want to start that ahead of time and then go make yourself a sandwich or do other work.
 
-But also, you can really save yourself some time by taking a few minutes to delete all the entries from `configs/community.dbuild` that you aren’t using.
+But also, you can really save yourself some time by taking a few minutes to delete all the entries from `community.conf` that you aren’t using.
 
-`configs/community.dbuild` is supposed to be in an order (and usually, actually _is_ in an order) such that you can delete all entries below any project and it’s fine and that project will still build.
+`community.conf` is supposed to be in an order (and usually, actually _is_ in an order) such that you can delete all entries below any project and it’s fine and that project will still build.
 
 That might cut down the extraction time enough all by itself that you can `./run.sh myproject` and have reasonable turnaround time.
 
@@ -66,7 +66,7 @@ For example for Akka the log has:
 [info]   depends on: cloc-plugin, genjavadoc, scala, scala-collection-compat, scala-java8-compat, scala-xml, scalacheck, scalatest
 ```
 
-This is everything the `akka` entry needs, transitively, so you can keep only those entries in `community.dbuild` and extraction will be quite fast, especially after the first run.
+This is everything the `akka` entry needs, transitively, so you can keep only those entries in `community.conf` and extraction will be quite fast, especially after the first run.
 
 ### Actually doing the troubleshooting
 

@@ -38,7 +38,7 @@ This will build only the listed projects and their dependencies.  (In the Jenkin
 
 Note that dbuild will still extract dependencies for all projects before building any of them. The first time this happens, it can take an hour or longer. After that the results are cached and it will only take about 2 minutes.
 
-It's possible to save on extraction time by removing unneeded projects temporarily from `configs/community.dbuild`. (We have tried to keep the projects ordered such that it's always safe to remove everything below the project you care about.)
+It's possible to save on extraction time by removing unneeded projects temporarily from `community.conf`. (We have tried to keep the projects ordered such that it's always safe to remove everything below the project you care about.)
 
 ## Can I use a locally built Scala?
 
