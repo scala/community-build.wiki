@@ -1,6 +1,6 @@
 ## What is this? Why?
 
-see the [README](https://github.com/scala/community-builds/blob/2.12.x/README.md)
+see the [README](https://github.com/scala/community-build/blob/2.12.x/README.md)
 
 ## Who maintains this?
 
@@ -10,11 +10,11 @@ Primarily the Scala team at Lightbend, with help from:
 * the dbuild maintainers
 * others at Lightbend and the Scala Center
 
-See the repo [commit log](https://github.com/scala/community-builds/commits/2.12.x) to see who specifically has been most active recently.
+See the repo [commit log](https://github.com/scala/community-build/commits/2.12.x) to see who specifically has been most active recently.
 
 ## What projects are included?
 
-as of August 2019, there are **199** repos in [the config file](https://github.com/scala/community-builds/blob/2.12.x/configs/project-refs.conf)
+as of August 2019, there are **199** repos in [the config file](https://github.com/scala/community-build/blob/2.12.x/configs/project-refs.conf)
 
 ## Where does this run?
 
@@ -62,7 +62,7 @@ There are currently six:
 
 In general, most changes happen on the 2.12.x branch, which is expected to be entirely green. From there, changes are merged backwards to 2.11.x and forward to 2.13.x.
 
-Further details on these variations is [here](https://github.com/scala/community-builds/wiki/Maintenance#branches).
+Further details on these variations is [here](https://github.com/scala/community-build/wiki/Maintenance#branches).
 
 ## Is my project eligible?
 

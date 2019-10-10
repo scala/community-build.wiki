@@ -6,7 +6,7 @@ The [[Troubleshooting a failure]] page is more specifically targeted at project 
 
 ## Background
 
-You'll want to be familiar with the basics of our CI infrastructure, as documented at https://github.com/scala/scala-jenkins-infra/blob/master/doc/overview.md. Most community build maintenance tasks only involve making commits in the `scala/community-builds` repo, but some types of improvements may require `scala/scala-jenkins-infra` changes.
+You'll want to be familiar with the basics of our CI infrastructure, as documented at https://github.com/scala/scala-jenkins-infra/blob/master/doc/overview.md. Most community build maintenance tasks only involve making commits in the `scala/community-build` repo, but some types of improvements may require `scala/scala-jenkins-infra` changes.
 
 ## Credentials
 
@@ -30,7 +30,7 @@ Except for 2.11.x-jdk8, the builds run nightly as part of the `release-main` flo
 
 Each build has parameters, with an appropriate set of defaults. When manually triggering a build, you'll often want to change some of the following:
 
-* `repo_user`: if you're testing a change in your fork of the community-builds repo, change this from `scala` to your own GitHub user name
+* `repo_user`: if you're testing a change in your fork of the community-build repo, change this from `scala` to your own GitHub user name
 * `repo_ref`: your change in your fork is presumably in a feature branch, so put the branch name here
 * `version`: this is a Scala version number such as `2.12.1-933bab2-nightly` (nightly Scala) or `2.12.1-933bab2-SNAPSHOT` (Scala from PR validation)
     * dbuild caches results from previous runs of the community build, so when testing changes, your first choice will to be use a version number for which a recent fully-green build exists.
@@ -51,7 +51,7 @@ The 2.11 and 2.13 builds run on jenkins-worker-behemoth-1 only.  The 2.12 build 
 
 ## Quality standard
 
-You'll want to look over the issues in https://github.com/scala/community-builds/issues to get an idea of what shortcomings currently exist. The community build is capable of absorbing a practically unlimited amount of time and effort if you let it, so it's often necessary to make cost/benefit tradeoffs between getting things right and getting them "good enough".
+You'll want to look over the issues in https://github.com/scala/community-build/issues to get an idea of what shortcomings currently exist. The community build is capable of absorbing a practically unlimited amount of time and effort if you let it, so it's often necessary to make cost/benefit tradeoffs between getting things right and getting them "good enough".
 
 In an ideal world:
 

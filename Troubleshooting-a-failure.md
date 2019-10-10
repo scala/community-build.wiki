@@ -81,8 +81,8 @@ I don’t generally use `dbuild checkout` for “normal” work, but for difficu
 let's take Akka for example, a sample session looks like:
 
 ```
-hub clone scala/community-builds
-cd community-builds
+hub clone scala/community-build
+cd community-build
 git checkout 2.13.x
 ./run.sh akka
 ```
@@ -115,4 +115,4 @@ you can also make source code changes in the akka-wip directory and test them li
 
 ## (OPTIONAL) Saving time with a local Artifactory
 
-See https://github.com/scala/community-builds/wiki/Local-Artifactory.
+See https://github.com/scala/community-build/wiki/Local-Artifactory.
