@@ -90,11 +90,11 @@ It is normal for disk usage to creep up slowly over time, and eventually a behem
 
 ### Upstream changes cause regression
 
-As you'll see in the URLs referenced in `proj/*.conf`, we actively track current development branches of many projects, so if a build fails, the cause isn't always your last change to the build config. It might just be because some project's code changed since the last time you built and tested it.
+As you'll see in the URLs referenced in `proj/*.conf`, we actively track current development branches of many projects, by running the `advance` script to move to newer SHAs.  Advancing the SHAs is very likely to cause failures, so we normally make a PR for the new SHAs and make sure it's green before merging the changes.  When advancing many SHAs at once, it may be difficult to determine the true source of a failure.  If a build fails, the cause isn't always that repo. It might be because some upstream project's code changed.
 
 In response, you can either:
 
-* continue tracking but add something to `community.conf` to address the problem (e.g. by disabling a subproject, changing the build settings, etc.)
+* advance the SHA but add something to `community.conf` to address the problem (e.g. by disabling a subproject, changing the build settings, etc.)
 * freeze at an older rev (perhaps also forking to make a needed change)
     * when depending on an old rev it's better to depend on a version tag than a raw SHA
     * if you fork, include in your comment what the fork point was and why; be nice to future you and future maintainers
@@ -154,6 +154,11 @@ Currently (November 2016) all the builds use just one space.  (For a while, the 
 If some project is needed as a dependency but building it from source is too difficult or annoying, consider adding it as a binary dependency.  dbuild supports this with `system: "ivy"`; there are a few examples in the history.
 
 ## General advice
+
+### Advance the SHAs reasonably often
+
+Run the `advance` script and PR the changes it makes.  It's hard to
+know how often makes sense, but monthly seems like a bare minimum.
 
 ### Put forks in the scalacommunitybuild organization
 
