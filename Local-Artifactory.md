@@ -44,4 +44,10 @@ Then, to point dbuild at your local cache:
 
 Access the artifactory UI at http://localhost:8081. Username: `admin`, password: `password`. First thing you do, change the admin password!
 
+# Running the build
+
+To use your local Artifactory for the community build, `./run.sh -l` (instead of just `./run.sh`).
+
+# Help?
+
 You can ask for help in https://gitter.im/scala/community-builds.
