@@ -43,7 +43,7 @@ Jenkins job parameters.)
 
 Sure, just clone the repo and `./run.sh`.
 
-It takes a long time. For more details, see [[Local runs]].
+It takes a long time. But there are ways to speed it up, or run just a subset. See [[Local runs]].
 
 ## What variations of the build exist?
 
@@ -60,7 +60,7 @@ There are currently six:
 | 2.13.x        | AdoptOpenJDK 11  | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk11-integrate-community-build/) |
 | 2.13.x        | AdoptOpenJDK 13  | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk13-integrate-community-build/) |
 
-In general, most changes happen on the 2.12.x branch, which is expected to be entirely green. From there, changes are merged backwards to 2.11.x and forward to 2.13.x.
+In general, most changes happen on the 2.12.x branch, which is expected to be entirely green. From there, changes are merged backwards to 2.11.x and forward to 2.13.x. `report/Report.scala` has lists of known-failing projects that don't prevent the Jenkins outcome from being green.
 
 Further details on these variations is [here](https://github.com/scala/community-build/wiki/Maintenance#branches).
 
