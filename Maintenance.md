@@ -18,36 +18,32 @@ Getting set up to make scala-jenkins-infra is harder; you might wait and see if 
 
 dbuild is the meta-build-tool that is the foundation of the community build. (It was also used to build version 1 of Lightbend's [Reactive Platform](https://www.lightbend.com/platform).)
 
-You'll need at least a basic grounding in what dbuild is about; so at least skim through the dbuild manual at https://lightbend.github.io/dbuild/ . If it isn't clear 1) why something like dbuild is needed for this, and 2) basically how dbuild does its job, talk to someone on the Scala or RP teams about it.
+You'll need at least a basic grounding in what dbuild is about; so at least skim through the dbuild manual at https://lightbend.github.io/dbuild/ . If it isn't clear 1) why something like dbuild is needed for this, and 2) basically how dbuild does its job, talk to someone on the Scala team about it.
 
 ## Jenkins
 
 Don't forget to login into Jenkins, or you won't see all of the options that are available. Jenkins is exceptionally eager to log you out again, so prepare to find yourself clicking that "login" link a lot. (Help wanted: find out why that is and fix it?)
 
-There are four community builds: the 2.11.x (JDK6) and 2.11.x-jdk8 (JDK8) builds in the 2.11.x tab in Jenkins, and the 2.12.x and 2.13.x builds in their respective tabs.
+There are multiple jobs, entries in a matrix of Scala versions (2.11/2.12/2.13) and JDK versions (8/11/13).
 
-Except for 2.11.x-jdk8, the builds run nightly as part of the `release-main` flows on each branch. When you're actively maintaining the builds, you'll be triggering a lot of runs manually. The "rebuild last" button is handy for this.
+All the builds run nightly. When you're actively maintaining the builds, you'll be triggering a lot of runs manually. The "rebuild last" button is handy for this.
 
 Each build has parameters, with an appropriate set of defaults. When manually triggering a build, you'll often want to change some of the following:
 
 * `repo_user`: if you're testing a change in your fork of the community-build repo, change this from `scala` to your own GitHub user name
 * `repo_ref`: your change in your fork is presumably in a feature branch, so put the branch name here
-* `version`: this is a Scala version number such as `2.12.1-933bab2-nightly` (nightly Scala) or `2.12.1-933bab2-SNAPSHOT` (Scala from PR validation)
+* `version`: this is a Scala version number such as `2.13.2-bin-abcd123` (nightly Scala) or `2.13.2-bin-abcd123-SNAPSHOT` (Scala from PR validation)
     * dbuild caches results from previous runs of the community build, so when testing changes, your first choice will to be use a version number for which a recent fully-green build exists.
 
 Manually aborting a community build through the Jenkins UI doesn't lose any completed and cached builds; so if you have additional changes you want to test, it's OK to abort an existing run and start a new one with your additional changes.
 
 ## Branches
 
-As mentioned already, there are four builds: 2.11.x on JDK6 (`2.11.x` branch in this repo), 2.11.x on JDK8 (`2.11.x-jdk8` branch in this repo), and 2.12.x and 2.13.x on JDK8 (`2.12.x` and `2.13.x` branches in this repo).
+As mentioned already, there are multiple builds by Scala version and JDK version.
 
-The contents of the various branches have now diverged substantially. Only the 2.12.x build is still actively developed; the older builds now receive only minimal maintenance.
+The contents of the branches (2.11.x/2.12.x/2.13.x) branch have diverged somewhat, but not all that far. It remains possible to merge (not cherry-pick) changes from 2.12.x backwards to 2.11.x and forwards to 2.13.x, and we do so often. There isn't any schedule or automation for this, it's just something we do when we remember to.
 
-At Scala release time, we also make a branch with the same name as the Scala version number, so e.g. `2.12.0`, `2.12.1`, and so on. On these branches, all included projects are frozen at fixed SHAs. This speeds rebuilding and narrows down the possible causes of failures as we prepare a Scala release.
-
-We manually merge changes from `2.11.x` to `2.11.x-jdk8` and from there to `2.12.x`, and from there to `2.13.x`. There isn't any schedule or automation for this, it's just something we do when we remember to.
-
-The 2.11 and 2.13 builds run on jenkins-worker-behemoth-1 only.  The 2.12 build runs on jenkins-worker-behemoth-2 only. They are assigned to particular workers to get the greatest advantage of dbuild's build caching.
+Particular builds are assigned to particular Jenkins workers ("behemoth" 1, 2, or 3) to get the greatest advantage of dbuild's build caching.
 
 ## Quality standard
 
@@ -163,17 +159,17 @@ We try to use dbuild's "spaces" feature as little as possible, since it makes th
 
 Sometimes, though, it may be necessary to support two different versions of the same project, if the versions are source-incompatible and both used by important projects. In that case, putting the different versions in separate spaces is the only way forward.
 
-Currently (November 2016) all the builds use just one space.  (For a while, the 2.12.x build used multiple spaces in order to accommodate different versions of Specs2, but we were able to get rid of that.)
+Currently (December 2019) the only such split we have is a jawn 0.10 versus 0.11 split, which you'll see in the config file.
 
 ### Binary dependencies
 
-If some project is needed as a dependency but building it from source is too difficult or annoying, consider adding it as a binary dependency.  dbuild supports this with `system: "ivy"`; there are a few examples in the history.
+If some project is needed as a dependency but building it from source is too difficult or annoying, consider adding it as a binary dependency.  dbuild supports this with `system: "ivy"`; there are a few examples in the history. (This only works for Scala versions where binary compatibility is frozen; during the milestone and release candidate phases, everything must be built from source.)
 
 ## General advice
 
 ### Advance the SHAs reasonably often
 
-Run the `advance` script and PR the changes it makes.  It's hard to
+Run the `advance` script and PR the changes it makes, and test them before merging.  It's hard to
 know how often makes sense, but monthly seems like a bare minimum.
 
 ### Use the `narrow` script for local runs
@@ -197,23 +193,21 @@ would go away.)
 
 ### Don't trust old forks
 
-At present (November 2016) all forks in the 2.12.x build have recently been checked for being reasonably current, but we'll probably backslide on that as time passes.
+They gradually become out of date, since `advance` doesn't advance them.
 
 ### Get help from project maintainers
 
 It's not your job to troubleshoot every failure yourself. Open a ticket, paste in relevant section of the error log (with a link to the full log on Jenkins), @-mention the maintainer, and ask for their help. It's their code, so they'll probably spot the problem faster, and usually maintainers are happy to be included in the community build and happy to help.
 
-### Talk to the dbuild and RP teams
+### Talk to other maintainers
 
-Toni, Eugene, etc. They know more about dbuild, sbt, resolvers, Artifactory, etc than you ever will.  Everyone on the Scala team has a history with these things, too.
+Toni (dbuild author), Eugene and Dale (sbt wizards), etc. They know more about dbuild, sbt, resolvers, Artifactory, etc than you ever will.  Everyone on the Scala team has a history with these things, too.
 
 ### Be patient
 
-The community build is important, but it is usually not urgent.
+The community build is important, but it is rarely urgent. It only becomes urgent when a Scala release is impending.
 
-Now that the community build is part of our nightly release flows, it's fairly urgent to find *some* solution if something is failing, perhaps by freezing, forking, or commenting out the offending project.
-
-After that, it's fine if it takes a while to go back and find a longer-term solution: because you're waiting for a project maintainer, because you're waiting for slow builds to finish, because a change needs multiple rounds of testing to get right, etc. It's common for this to drag on for days and weeks. It's fine. The community build is a moving target.
+The rest of the time, it's fine if things move slowly: because you're waiting for a project maintainer, because you're waiting for slow builds to finish, because a change needs multiple rounds of testing to get right, etc. It's common for this to drag on for days and weeks. It's fine. The community build is a moving target.
 
 ### Leave bread crumbs
 
