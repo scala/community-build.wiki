@@ -60,4 +60,4 @@ Re goal #1: thank you! Your interest and concern is very much appreciated.
 
 But for both goals, you don't really need dbuild. We [publish nightly builds](https://stackoverflow.com/q/40622878/86485) of Scala 2.11 and 2.12 and 2.13, so you can just do your testing with those.
 
-It would be marvelous, and we would be grateful, if you used your own preferred CI setup (for example, Travis-CI) to routinely build your own project against the latest nightly builds. Please let us know (for example, by opening a bug report, or by talking to us on Gitter, the mailing lists, etc) about any suspected regressions that you find.
+It would be marvelous, and we would be grateful, if you used your own preferred CI setup (for example, Travis-CI) to routinely build your own project against the latest nightly builds. See https://github.com/scala/scala-dev/issues/648 for advice on this. Please let us know (for example, by opening a bug report, or by talking to us on Gitter, the mailing lists, etc) about any suspected regressions that you find.
