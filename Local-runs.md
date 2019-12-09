@@ -36,9 +36,17 @@ You can build just a subset if you want:
 
 This will build only the listed projects and their dependencies.  (In the Jenkins GUI, use the `projects` setting for this.)
 
-Note that dbuild will still extract dependencies for all projects before building any of them. The first time this happens, it can take an hour or longer. After that the results are cached and it will only take about 2 minutes.
+Note that dbuild will still extract dependencies for all projects before building any of them. The first time you run the build for a particular Scala version, it takes at least an hour, so you might want to start that ahead of time and then go make yourself a sandwich or do other work. Or, to save time, see next section.
 
-It's possible to save on extraction time by removing unneeded projects temporarily from `community.conf`. (We have tried to keep the projects ordered such that it's always safe to remove everything below the project you care about.)
+## Extracting only certain projects
+
+Extracting dependencies for all projects can take over an hour. After that, and assuming you didn't e.g. change Scala versions, then the results are cached and it will only take about 4 minutes. But even 4 minutes is annoying when you're actively troubleshooting something
+
+The `narrow` script lets you save on extraction time by removing unneeded projects temporarily from `projs.conf`. This can be a huge time-saver, not only on the first run, but also during subsequent runs even when extractions are cached.
+
+Example usage: `./narrow akka`. Or, you can specify multiple targets separated by spaces, e.g. `./narrow specs2 scalatest utest`.
+
+The script works by reading dependency information from `dependencies.txt` and then altering `projs.conf`. (Don't check the `projs.conf` changes in to version control.)
 
 ## Can I use a locally built Scala?
 
@@ -55,6 +63,10 @@ So then you can:
 This works because `resolvers.conf` includes `local`.
 
 ## The build is painfully slow, what helps?
+
+### Work on a subset
+
+See "Extracting only certain projects", above.
 
 ### Running Artifactory locally
 
