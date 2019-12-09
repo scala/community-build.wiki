@@ -14,7 +14,7 @@ See the repo [commit log](https://github.com/scala/community-build/commits/2.12.
 
 ## What projects are included?
 
-as of August 2019, there are **199** repos in [the config file](https://github.com/scala/community-build/blob/2.12.x/community.conf)
+as of October 2019, there are **203** repos in the [2.12 config file](https://github.com/scala/community-build/blob/2.12.x/community.conf)
 
 ## Where does this run?
 
