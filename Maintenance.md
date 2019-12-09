@@ -68,7 +68,23 @@ Regardless, as long as we include lots of projects, with lots of code, in reason
 
 ## Scala and sbt versions
 
-Every so often, check to see if we're using the latest Scala and the latest sbt to do extractions and builds, and bump the versions if not.  Use `git grep` to find all the places that need to be updated.
+Every so often, check to see if we're using the latest Scala and the latest sbt to do extractions and builds, and bump the versions if not.
+
+To bump the Scala version, you only need to edit `nightly.properties`.
+
+For sbt, use `git grep` to find all the places that need to be updated. The main one is in `community.conf`, but it's also good to use the latest version in the other places.
+
+## Project versions
+
+All projects are built from fixed SHAs.
+
+Every so often, we move them all to new SHAs, by using the latest commit on the branch or tag specified in the first line of each `proj/*.conf` file.
+
+How often? More often is good because we catch problems earlier. Less often is good because it avoids unnecessary effort and churn. What's a good compromise? Monthly or so, probably.
+
+To advance all the SHAs, run `./advance`. There is a high likelihood something will break, so you want to do this on a branch (and probably a pull request), run Jenkins on the branch, and make sure everything is green before merging the changes.
+
+Note that the `./advance` script can also be a run for one or more more specific target names, e.g. `./advance akka playframework lagom`, that kind of thing. This is useful in various circumstances, but it's especially common if you want to use a different branch or tag. Editing the URL in the comment at the top of a project's config file doesn't affect dbuild directly; you have to `./advance myproject` to make the change take effect.
 
 ## Troubleshooting
 
