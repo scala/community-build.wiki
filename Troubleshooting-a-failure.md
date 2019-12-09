@@ -48,25 +48,7 @@ Choose this option if you're already comfortable with dbuild, or if option 1 doe
 
 [[Local runs]] explains how to run the community build locally. Read that first. In short, you just `./run.sh` or e.g. `version=2.13.0-pre-abcd123 ./run.sh` if the Scala version hardcoded near the top of `run.sh` isn't the one you want.
 
-### Saving time on dependency extraction
-
-The first time you run the build for a particular Scala version, it takes at least an hour to extract all dependencies from all projects, so you might want to start that ahead of time and then go make yourself a sandwich or do other work.
-
-But also, you can really save yourself some time by taking a few minutes to delete all the entries from `community.conf` that you aren’t using.
-
-`community.conf` is supposed to be in an order (and usually, actually _is_ in an order) such that you can delete all entries below any project and it’s fine and that project will still build.
-
-That might cut down the extraction time enough all by itself that you can `./run.sh myproject` and have reasonable turnaround time.
-
-But if you want to cut the number of projects down even further in order to shorten turnaround, consult the last run log on Jenkins (or your last local run log) to see what a project’s dependencies are.
-
-For example for Akka the log has:
-```
-[info] Project akka
-[info]   depends on: cloc-plugin, genjavadoc, scala, scala-collection-compat, scala-java8-compat, scala-xml, scalacheck, scalatest
-```
-
-This is everything the `akka` entry needs, transitively, so you can keep only those entries in `community.conf` and extraction will be quite fast, especially after the first run.
+Note the advice on that page about using the `narrow` script to work on only a subset of the full build. This can be a huge time-saver.
 
 ### Actually doing the troubleshooting
 
