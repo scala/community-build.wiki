@@ -4,6 +4,12 @@
 
 the numbers below are lines-of-code counts, counted by `cloc`, omitting blank lines and comments
 
+this page is only occasionally updated. for up-to-the-minute info, see:
+
+* https://github.com/scala/community-build/blob/2.11.x/projs.conf
+* https://github.com/scala/community-build/blob/2.12.x/projs.conf (the main build)
+* https://github.com/scala/community-build/blob/2.13.x/projs.conf
+
 ## By size
 
 ```
