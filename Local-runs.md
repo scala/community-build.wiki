@@ -8,7 +8,7 @@ If you're maintaining the community build as a whole, go the Jenkins route first
 
 You might want to set `JAVA_HOME` first.  
 
-You must use Java 8.  (Perhaps Java 9 works, we haven't tried it yet.)
+Use Java 8. (Unless, of course, you are specifically interested in troubleshooting issues that are specific to JDK 11+.)
 
 You need to install [cloc](http://cloc.sourceforge.net/).
 
@@ -26,7 +26,7 @@ You're also free to specify the nightly Scala you want, e.g.:
 
     version=2.12.1-bin-933bab2 ./run.sh
 
-but you don't have to.  If you don't, the last successful nightly will be used.
+but you don't have to.  If you don't, the version specified in `nightly.properties` will be used; this is usually a recent-ish nightly build.
 
 ## Building only certain projects
 
