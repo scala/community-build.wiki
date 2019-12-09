@@ -160,6 +160,10 @@ If some project is needed as a dependency but building it from source is too dif
 Run the `advance` script and PR the changes it makes.  It's hard to
 know how often makes sense, but monthly seems like a bare minimum.
 
+### Use the `narrow` script for local runs
+
+This can really save you a lot of time. See [[Local runs]].
+
 ### Put forks in the scalacommunitybuild organization
 
 https://github.com/scalacommunitybuild was created so we don't end up
@@ -201,7 +205,7 @@ When you fix an issue, leave clues for future-you by including the error message
 
 ### Pretend you're the main character of "Memento"
 
-Every Jenkins run begins with extracting the dependencies of all of the projects, even if none of them need to be rebuilt. This takes a few minutes, which is too long and sit and watch, so inevitably you'll start working on something else. And actually getting feedback on the change you made might take 30 minutes, or an hour, or 8+ hours if everything has to be rebuilt! By the time you get back to it, it's easy to forget what you were even doing.
+Every Jenkins run begins with extracting the dependencies of all of the projects, even if none of them need to be rebuilt. This takes a few minutes, which is too long and sit and watch, so inevitably you'll start working on something else. And actually getting feedback on the change you made might take 30 minutes, or an hour, or 10+ hours if everything has to be rebuilt! By the time you get back to it, it's easy to forget what you were even doing.
 
 It's tempting to maintain mental flow by keeping a tight watch on your builds, but doing so is a huge waste of time. It's better to always write down everything you're thinking and doing as you go, so it's never too costly to set the community build aside while you wait for results. Get something else done, and once your results are in, if you have good notes on where you were, it won't be that hard to reconstruct your mental state and figure out what your next move is.
 
