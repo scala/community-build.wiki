@@ -28,12 +28,12 @@ Outside may be easier and more natural for you if you know nothing about dbuild 
 
 This is a workable option if:
 
-* The Scala version involved is in a binary compatible series (for example, 2.12.x nightly builds are numbered `2.12.n-bin-abcd123`, the `-bin-` indicates binary compatibility)
+* The Scala version involved is in a binary compatible series (for example, 2.13.x nightly builds are numbered `2.13.n-bin-abcd123`, the `-bin-` indicates binary compatibility)
 * AND the version of all the dependencies involved are similar enough to what the community build uses
 
 And may also be workable if:
 
-* The Scala version isn't binary compatible (for example, 2.13.x nightly builds are numbered `2.13.n-pre-abcd123`, the `-pre-` indicates a non-binary-compatible prerelease)
+* The Scala version isn't binary compatible (for example, 2.14.x nightly builds would be numbered `2.14.n-pre-abcd123`, the `-pre-` indicates a non-binary-compatible prerelease)
 * *AND* the project in question has only one or two dependencies
 * *AND* publishing those dependencies locally doesn't involve weird hassles
   * (you might not be able to determine this in advance, but the dependencies' `proj/*.conf` entries might provide clues. otherwise just guess, and/or just try it)
@@ -46,7 +46,7 @@ If you're unable to reproduce the problem the community build sees, or if local 
 
 Choose this option if you're already comfortable with dbuild, or if option 1 doesn't work out, or if the Scala version is binary incompatible and there are more than one or two dependencies involved.
 
-[[Local runs]] explains how to run the community build locally. Read that first. In short, you just `./run.sh` or e.g. `version=2.13.0-pre-abcd123 ./run.sh` if the Scala version hardcoded near the top of `run.sh` isn't the one you want.
+[[Local runs]] explains how to run the community build locally. Read that first. In short, you just `./run.sh` or e.g. `version=2.13.2-bin-abcd123 ./run.sh` if the Scala version hardcoded near the top of `run.sh` isn't the one you want.
 
 Note the advice on that page about using the `narrow` script to work on only a subset of the full build. This can be a huge time-saver.
 
