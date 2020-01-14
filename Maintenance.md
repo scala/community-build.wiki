@@ -159,7 +159,7 @@ We try to use dbuild's "spaces" feature as little as possible, since it makes th
 
 Sometimes, though, it may be necessary to support two different versions of the same project, if the versions are source-incompatible and both used by important projects. In that case, putting the different versions in separate spaces is the only way forward.
 
-Currently (December 2019) the only such split we have is a jawn 0.10 versus 0.11 split, which you'll see in the config file.
+Currently (January 2020) the 2.13.x build doesn't use spaces. In the 2.12.x build, the only such split we have is a jawn 0.10 versus 0.11 split, which you'll see in the config file.
 
 ### Binary dependencies
 
