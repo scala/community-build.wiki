@@ -10,11 +10,11 @@ Primarily the Scala team at Lightbend, with help from:
 * the dbuild maintainers
 * others at Lightbend and the Scala Center
 
-See the repo [commit log](https://github.com/scala/community-build/commits/2.12.x) to see who specifically has been most active recently.
+See the repo [commit log](https://github.com/scala/community-build/commits/2.13.x) to see who specifically has been most active recently.
 
 ## What projects are included?
 
-as of October 2019, there are **203** repos in the [2.12 config file](https://github.com/scala/community-build/blob/2.12.x/community.conf)
+as of January 2020, there are **208** repos in the [2.13 config file](https://github.com/scala/community-build/blob/2.13.x/community.conf)
 
 ## Where does this run?
 
@@ -23,7 +23,7 @@ Jenkins-based CI, as documented in the
 [scala-jenkins-infra README](https://github.com/scala/scala-jenkins-infra/blob/master/README.md).
 
 Build results are viewable on [scala-ci.typesafe.com](https://scala-ci.typesafe.com).
-(For example, see the [2.12.x results](https://scala-ci.typesafe.com/job/scala-2.12.x-integrate-community-build/).)
+(For example, see the [2.13.x results](https://scala-ci.typesafe.com/job/scala-2.13.x-integrate-community-build/).)
 
 ## Can I run it against a pull request in scala/scala?
 
@@ -60,7 +60,9 @@ There are currently six:
 | 2.13.x        | AdoptOpenJDK 11  | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk11-integrate-community-build/) |
 | 2.13.x        | AdoptOpenJDK 13  | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk13-integrate-community-build/) |
 
-In general, most changes happen on the 2.12.x branch, which is expected to be entirely green. From there, changes are merged backwards to 2.11.x and forward to 2.13.x. `report/Report.scala` has lists of known-failing projects that don't prevent the Jenkins outcome from being green.
+In general, the 2.11.x and 2.12.x builds are frozen. They use up-to-date Scala SHAs, but we are no longer adding new repos or doing any disruptive version upgrades.
+
+The 2.13.x build is under somewhat more active development. `report/Report.scala` has lists of known-failing projects that don't prevent the Jenkins outcome from being green.
 
 Further details on these variations is [here](https://github.com/scala/community-build/wiki/Maintenance#branches).
 
@@ -76,7 +78,7 @@ Of course, many included projects support multiple back ends. That's okay; we ju
 
 ## How do I add my project?
 
-On the `2.12.x` branch (usually), edit `community.conf` and add `proj/foo.conf` and submit a PR with the change. (The PR doesn't necessarily need to be fully baked; it can be a starting point for conversation and collaboration.)
+On the `2.13.x` branch (usually), edit `community.conf` and `projs.conf` and add `proj/foo.conf` and submit a PR with the change. (The PR doesn't necessarily need to be fully baked; it can be a starting point for conversation and collaboration.)
 
 The [dbuild documentation](https://lightbend.github.io/dbuild/) might help.
 
