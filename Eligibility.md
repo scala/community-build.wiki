@@ -6,9 +6,8 @@ But should you submit a pull request to be added to the official build?
 
 ### Technical requirements
 
-* Your project must target Scala 2.12.
-    * We are no longer accepting new projects for the 2.11 community build.
-    * For now, the 2.13 build is a subset of the 2.12 build.
+* Your project must target Scala 2.13.
+    * We are no longer accepting new projects for the 2.11 or 2.12 community builds.
 * Your project must have an sbt build. (It doesn't need to be the main build that you use yourself, but it must exist and work.)
 * Your project must be an open-source project hosted in a public Git repository.
     * At the moment, everything in the community build is hosted on GitHub. We assume other hosting services would work, though.
@@ -23,7 +22,7 @@ But should you submit a pull request to be added to the official build?
     * Note that it's really best if we can run your tests. But if we have to disable them and can only check to make sure your code compiles, well, it's better than nothing.
 * Your project must be able to correctly handle Scala version numbers such as `2.12.1-933bab2-nightly`.
     * Instead of taking apart `scalaVersion.value` yourself, use sbt's `CrossVersion.partialVersion`.
-    * Don't assume that `scalaBinaryVersion` is always a short string such as `2.12`. It might be e.g. `2.12.0-RC1` or `2.12.1-bin-933bab2`. Again, use `CrossVersion.partialVersion`.
+    * Don't assume that `scalaBinaryVersion` is always a short string such as `2.13`. It might be e.g. `2.13.2-RC1` or `2.13.2-bin-933bab2` or `2.14.0-pre-abcd123`. Again, use `CrossVersion.partialVersion`.
 
 some non-requirements:
 
@@ -35,8 +34,7 @@ some non-requirements:
 
 we _don't_ accept:
 
-* sbt 0.13 plugins, since sbt 0.13 still uses Scala 2.10
-* sbt 1 plugins. perhaps we could, but for now it's out of scope.
+* sbt plugins
     * if only part of your project is an sbt plugin, make sure it's in a subproject so we can explicitly exclude it
 
 ### Other requirements
