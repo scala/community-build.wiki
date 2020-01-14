@@ -41,7 +41,9 @@ Manually aborting a community build through the Jenkins UI doesn't lose any comp
 
 As mentioned already, there are multiple builds by Scala version and JDK version.
 
-The contents of the branches (2.11.x/2.12.x/2.13.x) branch have diverged somewhat, but not all that far. It remains possible to merge (not cherry-pick) changes from 2.12.x backwards to 2.11.x and forwards to 2.13.x, and we do so often. There isn't any schedule or automation for this, it's just something we do when we remember to.
+Changes are merged as follows: 2.11.x -> 2.12.x -> 2.13.x. Since the 2.11 and 2.12 builds are pretty much frozen these days, this will normally just be things like sbt version bumps and things like improvements to the various scripts.
+
+There isn't any schedule or automation for the merging, it's just something we do when we remember to.
 
 Particular builds are assigned to particular Jenkins workers ("behemoth" 1, 2, or 3) to get the greatest advantage of dbuild's build caching.
 
