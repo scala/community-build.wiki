@@ -24,7 +24,7 @@ That's it. It will take hours, so while you wait, make yourself a sandwich. (Eve
 
 You're also free to specify the nightly Scala you want, e.g.:
 
-    version=2.12.1-bin-933bab2 ./run.sh
+    version=2.13.2-bin-933bab2 ./run.sh
 
 but you don't have to.  If you don't, the version specified in `nightly.properties` will be used; this is usually a recent-ish nightly build.
 
@@ -54,11 +54,11 @@ Yes, `version=` works with any Scala version dbuild can resolve.
 
 After `publishLocal` in scala/scala you'll see e.g.
 
-    published ivy to /Users/tisue/.ivy2/local/org.scala-lang/scala-compiler/2.12.5-bin-SNAPSHOT/ivys/ivy.xml
+    published ivy to /Users/tisue/.ivy2/local/org.scala-lang/scala-compiler/2.13.2-bin-SNAPSHOT/ivys/ivy.xml
 
 So then you can:
 
-    version=2.12.5-bin-SNAPSHOT ./run.sh
+    version=2.13.2-bin-SNAPSHOT ./run.sh
 
 This works because `resolvers.conf` includes `local`.
 
