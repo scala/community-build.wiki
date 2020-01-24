@@ -60,7 +60,7 @@ There are currently six:
 | 2.13.x        | AdoptOpenJDK 11  | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk11-integrate-community-build/) |
 | 2.13.x        | OpenJDK 14       | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk14-integrate-community-build/) |
 
-In general, the 2.11.x and 2.12.x builds are frozen. They use up-to-date Scala SHAs, but we are no longer adding new repos or doing any disruptive version upgrades.
+In general, the 2.11.x and 2.12.x builds are frozen. They use up-to-date Scala SHAs, but we are no longer adding new repos or doing any disruptive version upgrades. (We still advance some of the project SHAs, but not if doing so requires substantial effort.)
 
 The 2.13.x build is under somewhat more active development, but only somewhat. We will consider additions and disruptive version upgrades on a case-by-case basis, considering the likely cost/benefit.
 
