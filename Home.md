@@ -62,7 +62,9 @@ There are currently six:
 
 In general, the 2.11.x and 2.12.x builds are frozen. They use up-to-date Scala SHAs, but we are no longer adding new repos or doing any disruptive version upgrades.
 
-The 2.13.x build is under somewhat more active development. `report/Report.scala` has lists of known-failing projects that don't prevent the Jenkins outcome from being green.
+The 2.13.x build is under somewhat more active development.
+
+On JDK 11 and 14, `report/Report.scala` has lists of known-failing projects that don't prevent the Jenkins outcome from being green. (On JDK 8, all repos are expected to pass, on all branches.)
 
 Further details on these variations is [here](https://github.com/scala/community-build/wiki/Maintenance#branches).
 
