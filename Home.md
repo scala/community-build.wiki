@@ -55,10 +55,10 @@ There are currently six:
 | 2.11.x        | AdoptOpenJDK 11   | [link](https://scala-ci.typesafe.com/job/scala-2.11.x-jdk11-integrate-community-build/) |
 | 2.12.x        | AdoptOpenJDK 8   | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-integrate-community-build/) |
 | 2.12.x        | AdoptOpenJDK 11  | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-jdk11-integrate-community-build/) |
-| 2.12.x        | AdoptOpenJDK 13  | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-jdk13-integrate-community-build/) |
+| 2.12.x        | OpenJDK 14       | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-jdk14-integrate-community-build/) |
 | 2.13.x        | AdoptOpenJDK 8   | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-integrate-community-build/) |
 | 2.13.x        | AdoptOpenJDK 11  | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk11-integrate-community-build/) |
-| 2.13.x        | AdoptOpenJDK 13  | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk13-integrate-community-build/) |
+| 2.13.x        | OpenJDK 14       | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk14-integrate-community-build/) |
 
 In general, the 2.11.x and 2.12.x builds are frozen. They use up-to-date Scala SHAs, but we are no longer adding new repos or doing any disruptive version upgrades.
 
