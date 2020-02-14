@@ -2,7 +2,7 @@
 
 lines-of-code are counted by `cloc` and do not include blank lines and comments
 
-209 repos, 3.6 million lines of code
+209 repos, 3.4 million lines of code
 
 ## All repos
 
