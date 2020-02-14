@@ -20,9 +20,9 @@ But should you submit a pull request to be added to the official build?
     * If you have a branch where you never, ever commit changes that break CI, great, we'll track that. Else, we'll just point to a particular tag or SHA. (Which can then be updated from time to time.)
 * Your tests should not be prone to spurious failures.
     * Note that it's really best if we can run your tests. But if we have to disable them and can only check to make sure your code compiles, well, it's better than nothing.
-* Your project must be able to correctly handle Scala version numbers such as `2.12.1-933bab2-nightly`.
+* Your project must be able to correctly handle Scala version numbers such as `2.12.1-bin-933bab2-SNAPSHOT`.
     * Instead of taking apart `scalaVersion.value` yourself, use sbt's `CrossVersion.partialVersion`.
-    * Don't assume that `scalaBinaryVersion` is always a short string such as `2.13`. It might be e.g. `2.13.2-RC1` or `2.13.2-bin-933bab2` or `2.14.0-pre-abcd123`. Again, use `CrossVersion.partialVersion`.
+    * Don't assume that `scalaBinaryVersion` is always a short string such as `2.13`. It might be e.g. `2.13.2-RC1` or `2.13.2-bin-933bab2` or `2.14.0-pre-abcd123-SNAPSHOT`. Again, use `CrossVersion.partialVersion`.
 
 some non-requirements:
 
