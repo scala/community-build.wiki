@@ -1,6 +1,6 @@
 ## What is this? Why?
 
-see the [README](https://github.com/scala/community-build/blob/2.12.x/README.md)
+See the [README](https://github.com/scala/community-build/blob/2.13.x/README.md).
 
 ## Who maintains this?
 
