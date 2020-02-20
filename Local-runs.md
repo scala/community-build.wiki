@@ -86,7 +86,18 @@ Note: Caching is enabled by default when running locally.  However, if you're us
 ~/.sbt/
 ~/.m2/
 ```
-3. Clones, extractions and build cache of dbuild
+
+3. Coursier's cache (used as a part of sbt dependency resolution)
+
+See <https://get-coursier.io/docs/cache.html#default-location> for the official reference, but they should be:
+
+* `~/.cache/coursier/v1` on Linux (and FreeBSD)
+* `~/Library/Caches/Coursier/v1` on macOS
+* `%LOCALAPPDATA%\Coursier\Cache\v1` (e.g. `C:\Users\Alex\AppData\Local\Coursier\Cache\v1`)
+
+(There's also the older `~/.coursier/cache/v1` path, but that's from versions of Coursier in 2017 or earlier.)
+
+4. Clones, extractions and build cache of dbuild
 ```
 ~/.dbuild/cache-0.9.16/
 clones-0.9.16/
