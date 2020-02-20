@@ -1,6 +1,6 @@
 Extracting dependencies from lots of projects, and resolving and retrieving build-time dependencies such as sbt plugins from lots of projects, is inherently slow. If you do a lot of community build work, you'll want to run a local Artifactory to speed it up substantially, especially if your internet connection is slow.
 
-## Tutorial for macOS
+## Tutorial for macOS / Homebrew
 
 Fully remove any past homebrew-based installation
   - `brew services stop artifactory`
@@ -31,10 +31,10 @@ If you have Java newer than 8 installed, or no Java installed in the default loc
 Artifactory's local storage is at `/usr/local/var/artifactory` (to exclude from backup).
 
 Import the config from this repo:
-  - `cp artifactory/artifactory-lightbend.xml /usr/local/Cellar/artifactory/6.10.3/libexec/etc/artifactory.config.import.xml`
+  - `cp artifactory/artifactory-lightbend.xml /usr/local/opt/artifactory/libexec/etc/artifactory.config.import.xml`
   - `brew services restart artifactory`
 
-Edit `.sbt/repositories` in the following way:
+Edit `~/.sbt/repositories` in the following way:
 
 ```
 [repositories]
