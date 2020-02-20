@@ -6,11 +6,11 @@ If you're maintaining the community build as a whole, go the Jenkins route first
 
 ## How do I run it locally?
 
-You might want to set `JAVA_HOME` first.  
+You might want to set `JAVA_HOME` first.
 
 Use Java 8. (Unless, of course, you are specifically interested in troubleshooting issues that are specific to JDK 11+.)
 
-You need to install [cloc](http://cloc.sourceforge.net/).
+You need to install [cloc](https://github.com/AlDanial/cloc) (`brew install cloc`).
 
 The source and build artifacts that dbuild produces require at least 30GB of disk space.
 
