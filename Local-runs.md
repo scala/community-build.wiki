@@ -93,7 +93,7 @@ See <https://get-coursier.io/docs/cache.html#default-location> for the official 
 
 * `~/.cache/coursier/v1` on Linux (and FreeBSD)
 * `~/Library/Caches/Coursier/v1` on macOS
-* `%LOCALAPPDATA%\Coursier\Cache\v1` (e.g. `C:\Users\Alex\AppData\Local\Coursier\Cache\v1`)
+* `%LOCALAPPDATA%\Coursier\Cache\v1` on Windows (e.g. `C:\Users\Alex\AppData\Local\Coursier\Cache\v1`)
 
 (There's also the older `~/.coursier/cache/v1` path, but that's from versions of Coursier in 2017 or earlier.)
 
