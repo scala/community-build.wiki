@@ -47,12 +47,12 @@ It takes a long time. But there are ways to speed it up, or run just a subset. S
 
 ## What variations of the build exist?
 
-There are currently six:
+There are currently eight:
 
 | branch name   | JDK version | Jenkins job |
 |---------------|-------------|-------------|
 | 2.11.x        | AdoptOpenJDK 8   | [link](https://scala-ci.typesafe.com/job/scala-2.11.x-integrate-community-build/) |
-| 2.11.x        | AdoptOpenJDK 11   | [link](https://scala-ci.typesafe.com/job/scala-2.11.x-jdk11-integrate-community-build/) |
+| 2.11.x        | AdoptOpenJDK 11  | [link](https://scala-ci.typesafe.com/job/scala-2.11.x-jdk11-integrate-community-build/) |
 | 2.12.x        | AdoptOpenJDK 8   | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-integrate-community-build/) |
 | 2.12.x        | AdoptOpenJDK 11  | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-jdk11-integrate-community-build/) |
 | 2.12.x        | OpenJDK 14       | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-jdk14-integrate-community-build/) |

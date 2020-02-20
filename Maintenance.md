@@ -24,7 +24,7 @@ You'll need at least a basic grounding in what dbuild is about; so at least skim
 
 Don't forget to login into Jenkins, or you won't see all of the options that are available. Jenkins is exceptionally eager to log you out again, so prepare to find yourself clicking that "login" link a lot. (Help wanted: find out why that is and fix it?)
 
-There are multiple jobs, entries in a matrix of Scala versions (2.11/2.12/2.13) and JDK versions (8/11/13).
+There are multiple jobs, entries in a matrix of Scala versions (2.11/2.12/2.13) and JDK versions (8/11/14).
 
 All the builds run nightly. When you're actively maintaining the builds, you'll be triggering a lot of runs manually. The "rebuild last" button is handy for this.
 
