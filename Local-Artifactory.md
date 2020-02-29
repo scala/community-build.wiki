@@ -56,4 +56,4 @@ To use your local Artifactory for the community build, `./run.sh -l` (instead of
 
 # Help?
 
-You can ask for help in https://gitter.im/scala/community-builds.
+You can ask for help in https://gitter.im/scala/contributors, or open an issue.

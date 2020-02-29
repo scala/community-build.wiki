@@ -97,6 +97,4 @@ Good starting places for new folks to ask general questions about this include:
   * https://gitter.im/scala/contributors
   * https://contributors.scala-lang.org
 
-Detailed technical discussion can happen on https://gitter.im/scala/community-builds.
-
 And of course, we can also talk using issues and pull requests in this repo.

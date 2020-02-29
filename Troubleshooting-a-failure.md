@@ -1,4 +1,4 @@
-You can ask for help with any of this in https://gitter.im/scala/community-builds
+You can ask for help with any of this in https://gitter.im/scala/contributors, or open an issue.
 
 ## When is this page applicable? Who is it for?
 

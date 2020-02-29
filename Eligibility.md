@@ -45,7 +45,7 @@ We do include a sampling of other sorts of things, in the interest of having a d
 
 That said, the community build's main purpose is regression testing the Scala compiler, to complement the main regression test suite that is maintained over in scala/scala. Inclusion remains subject to Lightbend's sole discretion. We occasionally cull the list of projects to maintain a good cost/benefit of maintaining the build from an engineering perspective, as well as the operational cost.
 
-If you're wondering if something in particular would fit, it doesn't hurt to ask ([on Gitter](https://gitter.im/scala/community-builds), or open an issue).
+If you're wondering if something in particular would fit, it doesn't hurt to ask; just open an issue in this repo.
 
 #### You don't want my project? Really?
 
@@ -58,7 +58,7 @@ Re goal #1: thank you! Your interest and concern is very much appreciated.
 
 But for both goals, you don't really need dbuild. We [publish nightly builds](https://stackoverflow.com/q/40622878/86485) of Scala 2.11 and 2.12 and 2.13, so you can just do your testing with those.
 
-It would be marvelous, and we would be grateful, if you used your own preferred CI setup (for example, Travis-CI) to routinely build your own project against the latest nightly builds. See https://github.com/scala/scala-dev/issues/648 for advice on this. Please let us know (for example, by opening a bug report, or by talking to us on Gitter, the mailing lists, etc) about any suspected regressions that you find.
+It would be marvelous, and we would be grateful, if you used your own preferred CI setup (for example, Travis-CI) to routinely build your own project against the latest nightly builds. See https://github.com/scala/scala-dev/issues/648 for advice on this. Please let us know (for example, by opening a bug report, or by talking to us on https://gitter.im/scala/contributors, Discourse, etc) about any suspected regressions that you find.
 
 ## What about Dotty?
 
