@@ -51,20 +51,20 @@ There are currently eight:
 
 | branch name   | JDK version | Jenkins job |
 |---------------|-------------|-------------|
-| 2.11.x        | AdoptOpenJDK 8   | [link](https://scala-ci.typesafe.com/job/scala-2.11.x-integrate-community-build/) |
+| 2.11.x        | AdoptOpenJDK 8   | [link](https://scala-ci.typesafe.com/job/scala-2.11.x-jdk8-integrate-community-build/) |
 | 2.11.x        | AdoptOpenJDK 11  | [link](https://scala-ci.typesafe.com/job/scala-2.11.x-jdk11-integrate-community-build/) |
-| 2.12.x        | AdoptOpenJDK 8   | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-integrate-community-build/) |
+| 2.12.x        | AdoptOpenJDK 8   | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-jdk8-integrate-community-build/) |
 | 2.12.x        | AdoptOpenJDK 11  | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-jdk11-integrate-community-build/) |
-| 2.12.x        | OpenJDK 14       | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-jdk14-integrate-community-build/) |
-| 2.13.x        | AdoptOpenJDK 8   | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-integrate-community-build/) |
+| 2.12.x        | AdoptOpenJDK 15  | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-jdk15-integrate-community-build/) |
+| 2.13.x        | AdoptOpenJDK 8   | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk8-integrate-community-build/) |
 | 2.13.x        | AdoptOpenJDK 11  | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk11-integrate-community-build/) |
-| 2.13.x        | OpenJDK 14       | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk14-integrate-community-build/) |
+| 2.13.x        | AdoptOpenJDK 15  | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk15-integrate-community-build/) |
 
 In general, the 2.11.x and 2.12.x builds are frozen. They use up-to-date Scala SHAs, but we are no longer adding new repos or doing any disruptive version upgrades. (We still advance some of the project SHAs, but not if doing so requires substantial effort.)
 
 The 2.13.x build is under somewhat more active development, but only somewhat. We will consider additions and disruptive version upgrades on a case-by-case basis, considering the likely cost/benefit.
 
-On JDK 11 and 14, `report/Report.scala` has lists of known-failing projects that don't prevent the Jenkins outcome from being green. (On JDK 8, all repos are expected to pass, on all branches.)
+`report/Report.scala` has lists of projects that are known to fail on certain JDK versions only and thus don't prevent the Jenkins outcome from being green.
 
 Further details on these variations is [here](https://github.com/scala/community-build/wiki/Maintenance#branches).
 
