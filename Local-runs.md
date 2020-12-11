@@ -58,7 +58,7 @@ After `publishLocal` in scala/scala you'll see e.g.
 
 So then you can:
 
-    version=2.13.2-bin-SNAPSHOT ./run.sh
+    version=2.13.2-bin-SNAPSHOT ./run.sh -r resolvers.conf
 
 This works because `resolvers.conf` includes `local`.
 
