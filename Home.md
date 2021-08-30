@@ -4,17 +4,11 @@ See the [README](https://github.com/scala/community-build/blob/2.13.x/README.md)
 
 ## Who maintains this?
 
-Primarily the Scala team at Lightbend, with help from:
-
-* the maintainers of the included libraries (you?)
-* the dbuild maintainers
-* others at Lightbend and the Scala Center
-
-See the repo [commit log](https://github.com/scala/community-build/commits/2.13.x) to see who specifically has been most active recently.
+Primarily the Scala team at Lightbend, with help from the maintainers of the included libraries.
 
 ## What projects are included?
 
-as of January 2020, there are **208** repos in the [2.13 config file](https://github.com/scala/community-build/blob/2.13.x/community.conf)
+as of August 2021, there are **232** repos in the 2.13 build.
 
 ## Where does this run?
 
@@ -23,7 +17,7 @@ Jenkins-based CI, as documented in the
 [scala-jenkins-infra README](https://github.com/scala/scala-jenkins-infra/blob/master/README.md).
 
 Build results are viewable on [scala-ci.typesafe.com](https://scala-ci.typesafe.com).
-(For example, see the [2.13.x results](https://scala-ci.typesafe.com/job/scala-2.13.x-integrate-community-build/).)
+(For example, see the [2.13.x results](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk11-integrate-community-build/).
 
 ## Can I run it against a pull request in scala/scala?
 
@@ -47,24 +41,22 @@ It takes a long time. But there are ways to speed it up, or run just a subset. S
 
 ## What variations of the build exist?
 
-There are currently eight:
+There are currently six:
 
 | branch name   | JDK version | Jenkins job |
 |---------------|-------------|-------------|
-| 2.11.x        | AdoptOpenJDK 8   | [link](https://scala-ci.typesafe.com/job/scala-2.11.x-jdk8-integrate-community-build/) |
-| 2.11.x        | AdoptOpenJDK 11  | [link](https://scala-ci.typesafe.com/job/scala-2.11.x-jdk11-integrate-community-build/) |
 | 2.12.x        | AdoptOpenJDK 8   | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-jdk8-integrate-community-build/) |
 | 2.12.x        | AdoptOpenJDK 11  | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-jdk11-integrate-community-build/) |
-| 2.12.x        | AdoptOpenJDK 15  | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-jdk15-integrate-community-build/) |
+| 2.12.x        | AdoptOpenJDK 17  | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-jdk17-integrate-community-build/) |
 | 2.13.x        | AdoptOpenJDK 8   | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk8-integrate-community-build/) |
 | 2.13.x        | AdoptOpenJDK 11  | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk11-integrate-community-build/) |
-| 2.13.x        | AdoptOpenJDK 15  | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk15-integrate-community-build/) |
+| 2.13.x        | AdoptOpenJDK 17  | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk17-integrate-community-build/) |
 
-In general, the 2.11.x and 2.12.x builds are frozen. They use up-to-date Scala SHAs, but we are no longer adding new repos or doing any disruptive version upgrades. (We still advance some of the project SHAs, but not if doing so requires substantial effort.)
+The 2.12.x build is very nearly frozen. It uses up-to-date Scala SHAs, but we are no longer adding new repos or doing any disruptive version upgrades. (We still advance a few of the project SHAs, but not if doing so requires substantial effort.)
 
-The 2.13.x build is under somewhat more active development, but only somewhat. We will consider additions and disruptive version upgrades on a case-by-case basis, considering the likely cost/benefit.
+The 2.13.x build is under somewhat more active development, but only somewhat. We will consider additions and/or version bumps on a case-by-case basis, considering the likely cost/benefit.
 
-`report/Report.scala` has lists of projects that are known to fail on certain JDK versions only and thus don't prevent the Jenkins outcome from being green.
+`scripts/Report.scala` has lists of projects that are known to fail on certain JDK versions only and thus don't prevent the Jenkins outcome from being green.
 
 Further details on these variations is [here](https://github.com/scala/community-build/wiki/Maintenance#branches).
 
@@ -74,7 +66,7 @@ See [[Eligibility]].
 
 ## Is Scala.js or Scala Native supported?
 
-Sorry, not yet. We do build Scala.js itself and run its tests, but we cannot (yet?) build Scala.js or Scala Native projects.
+In short, no. It is considered out of scope for the Lightbend team to attempt this, or to maintain someone else's attempt.
 
 Of course, many included projects support multiple back ends. That's okay; we just disable the non-JVM portions.
 
@@ -94,7 +86,7 @@ See [[Maintenance]].
 
 Good starting places for new folks to ask general questions about this include:
 
-  * https://gitter.im/scala/contributors
+  * the #scala-contributors channel on the [Scala Discord](https://discord.gg/scala)
   * https://contributors.scala-lang.org
 
 And of course, we can also talk using issues and pull requests in this repo.
