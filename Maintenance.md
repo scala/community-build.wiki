@@ -24,7 +24,7 @@ You'll need at least a basic grounding in what dbuild is about; so at least skim
 
 Don't forget to login into Jenkins, or you won't see all of the options that are available. Jenkins is exceptionally eager to log you out again, so prepare to find yourself clicking that "login" link a lot. (Help wanted: find out why that is and fix it?)
 
-There are multiple jobs, entries in a matrix of Scala versions (2.11/2.12/2.13) and JDK versions (8/11/15).
+There are multiple jobs, entries in a matrix of Scala versions (2.12/2.13) and JDK versions (8/11/17).
 
 All the builds run nightly. When you're actively maintaining the builds, you'll be triggering a lot of runs manually. The "rebuild last" button is handy for this.
 
@@ -41,11 +41,9 @@ Manually aborting a community build through the Jenkins UI doesn't lose any comp
 
 As mentioned already, there are multiple builds by Scala version and JDK version.
 
-Changes are merged as follows: 2.11.x -> 2.12.x -> 2.13.x. Since the 2.11 and 2.12 builds are pretty much frozen these days, this will normally just be things like sbt version bumps and things like improvements to the various scripts.
+Changes are merged from 2.12.x -> 2.13.x. Since the 2.12 build is pretty much frozen these days, this will normally just be things like sbt version bumps and improvements to the various scripts. There isn't any schedule or automation for the merging, it's just something we do when we remember to.
 
-There isn't any schedule or automation for the merging, it's just something we do when we remember to.
-
-Particular builds are assigned to particular Jenkins workers ("behemoth" 1, 2, or 3) to get the greatest advantage of dbuild's build caching.
+Particular builds are assigned to particular Jenkins workers ("behemoth" 1, 2, or 3) to get the greatest advantage of dbuild's caching.
 
 ## Quality standard
 
@@ -62,7 +60,7 @@ In an ideal world:
 
 and so on. In practice, counterexamples are abundant.
 
-Regardless, as long as we include lots of projects, with lots of code, in reasonably recent versions, we're doing pretty well. We're not trying to provide the entire Scala community with CI.
+Regardless, as long as we include lots of projects, with lots of code, in reasonably recent versions, we're doing pretty well. We're not trying to provide the entire Scala community with CI, we're mainly just trying to QA the Scala compiler and standard library.
 
 ## Scala and sbt versions
 
@@ -76,7 +74,7 @@ For sbt, use `git grep` to find all the places that need to be updated. The main
 
 All projects are built from fixed SHAs.
 
-Every so often, we move them all to new SHAs, by using the latest commit on the branch or tag specified in the first line of each `proj/*.conf` file.
+Every so often, we move them all to new SHAs, by using the latest commit on the branch or tag specified in the first line of each `proj/*.conf` (and `core/*.conf`) file.
 
 How often? More often is good because we catch problems earlier. Less often is good because it avoids unnecessary effort and churn. What's a good compromise? Monthly or so, probably.
 
@@ -88,27 +86,21 @@ Note that the `./advance` script can also be a run for one or more more specific
 
 What typically goes wrong with the community build?
 
-### Build times out
-
-Over time, the builds get slower: as we add more projects, as the projects themselves grow, as we add more resolvers to the config file, etc.
-
-In PRs such as https://github.com/scala/scala-jenkins-infra/pull/129 we try to set the timeouts high enough so that the builds will normally pass, but low enough so that if builds start taking abnormally long, we are made aware of it, and are forced to make a conscious decision about whether to just increase the timeouts again, or try to figure out whether there's some performance problem we ought to tackle directly.
-
-If a build does time out, usually you can just run it again with the same parameters, and the new run will finish much faster thanks to dbuild's caching.
-
 ### Servers run out of disk space
 
 Keep an occasional (weekly?) eye on the free space numbers at https://scala-ci.typesafe.com/computer/. (You need to be logged in to Jenkins to see the numbers. Use "Launch slave agent" to fire up the behemoths if needed.)
 
-It is normal for disk usage to creep up slowly over time, and eventually a behemoth will need cache clearing, but if we're running out of disk space more than very occasionally, the root cause should be found and fixed.
+It is normal for disk usage to creep up slowly over time, and eventually a behemoth will need cache clearing, but if we're running out of disk space more than occasionally, the root cause should be found and fixed.
+
+Sometimes a behemoth will run out of inodes before it runs out of space. If you aren't expecting that. You can check that with `df -i`.
 
 ### Upstream changes cause regression
 
-As you'll see in the URLs referenced in `proj/*.conf`, we actively track current development branches of many projects, by running the `advance` script to move to newer SHAs.  Advancing the SHAs is very likely to cause failures, so we normally make a PR for the new SHAs and make sure it's green before merging the changes.  When advancing many SHAs at once, it may be difficult to determine the true source of a failure.  If a build fails, the cause isn't always that repo. It might be because some upstream project's code changed.
+As you'll see in the URLs referenced in `proj/*.conf`, we actively track current development branches of many projects, by running the `advance` script to move to newer SHAs.  Advancing the SHAs is very likely to cause failures, so we normally make a PR for the new SHAs and make sure it's green before merging the changes.
 
 In response, you can either:
 
-* advance the SHA but add something to `community.conf` to address the problem (e.g. by disabling a subproject, changing the build settings, etc.)
+* advance the SHA but add something to its configuration to address the problem (e.g. by disabling a subproject, changing the build settings, etc.)
 * freeze at an older rev (perhaps also forking to make a needed change)
     * when depending on an old rev it's better to depend on a version tag than a raw SHA
     * if you fork, include in your comment what the fork point was and why; be nice to future you and future maintainers
@@ -121,6 +113,8 @@ If you must disable tests, try to do it just for an offending subproject, if the
 
 `extra.run-tests: false` disables not only running tests, but also compiling them. If there are test failures, instead first try `extra.test-tasks: ["compile"]`, so we at least compile the tests.
 
+There are examples in the build of how to disable only individual test sources, or how to compile-but-not-run the tests in a certain subproject.
+
 ### Project includes an unnecessary or unstable subproject
 
 Some people's builds are a grab bag of stable vs unstable, official vs experimental stuff. If a failure can be isolated to a particular subproject, and if other people don't depend on it, you can just skip it (see examples in `common.conf`).
@@ -131,48 +125,36 @@ If a particular project regresses often, it may be worth contacting the project 
 
 ### Project's build is too picky
 
-e.g., they might be using `-Xfatal-warnings`. It's rarely worth the effort to maintain that high a standard in the context of the community build. There are examples in `proj/*.conf` of how to disable this.
+e.g., they might be using `-Xfatal-warnings`. It's rarely worth the effort to maintain that high a standard in the context of the community build. There are examples in `proj/*.conf` of how to disable unwanted compiler flags.
 
 or the build might be picky about Scala version numbers and get confused by the unusual/unexpected `scalaVersion` and `scalaBinaryVersion` values that are used in the community build.
 
-or the build might be sensitive to sbt version. normally we use the latest sbt version to build everything, but that might fail for certain projects. `common.conf` has examples of how to force a lower sbt version for a certain project
+or the build might be sensitive to sbt version. normally we use the latest sbt version to build everything, but that might fail for certain projects. `proj/*.conf` has examples of how to force a lower sbt version for a certain project
 
 ### Missing resolver
 
-If a dependency of a project's build definition (typically an sbt plugin, or a library that plugin depends on) can't be found, you'll need to add a resolver to the Artifactory config on scala-ci.
-
-You might also need to add a resolver if a project has a binary Java dependency that isn't on Maven Central.
+If a dependency in a project can't be found, perhaps it's coming from a custom resolvers and you'll need to add a resolver to the Artifactory config on scala-ci. (If you do this, add an include rule for the resolver that only even checks the resolver for artifacts matching a certain pattern, rather than checking it for `**/*`; otherwise you'll slow the build down.)
 
 ### "both visible" error
 
-if you see an error message like "org.scalacheck#scalacheck from scalacheck and scalacheck, both visible in space “default”” a typical cause is that you have an upgraded to a version of a library that has added Scala.js support, and dbuild is seeing both JVM and JS artifacts. usual fix: override `extra.projects` and/or `extra.exclude`
+if you see an error message like "org.scalacheck#scalacheck from scalacheck and scalacheck, both visible in space “default”” a typical cause is that you have an upgraded to a version of a library that has added Scala.js support, and dbuild is seeing both JVM and/or JS and/or Native artifacts. usual fix: override `extra.projects` and/or `extra.exclude`, e.g. `extra.exclude ["*JS", "*Native"]`.
 
 ### Version conflicts
 
 It's often possible to resolve a version incompatibility by forking a project and patching its source a little bit. If that happens, try to contribute the change upstream, so your fork won't be needed anymore.
 
-It's difficult to know in advance whether upgrading library A will trigger a cascade of upgrades and regressions. Sometimes upgrades multiply, problems multiply, and you end up stuck. If you fail, tell the story of your failed attempt in a ticket, in case someone wants to try again eventually.
-
-If an intractable version conflict occurs, the build may need to split into multiple spaces. See next section.
-
 ### Spaces
 
-We try to use dbuild's "spaces" feature as little as possible, since it makes the build configuration a lot harder to understand and troubleshoot, and it increases build times.
+A `core` space (`core/*.conf`) contains projects that are fully-versioned, usually compiler plugins.
 
-Sometimes, though, it may be necessary to support two different versions of the same project, if the versions are source-incompatible and both used by important projects. In that case, putting the different versions in separate spaces is the only way forward.
-
-Currently (January 2020) the 2.13.x build doesn't use spaces. In the 2.12.x build, the only such split we have is a jawn 0.10 versus 0.11 split, which you'll see in the config file.
-
-### Binary dependencies
-
-If some project is needed as a dependency but building it from source is too difficult or annoying, consider adding it as a binary dependency.  dbuild supports this with `system: "ivy"`; there are a few examples in the history. (This only works for Scala versions where binary compatibility is frozen; during the milestone and release candidate phases, everything must be built from source.)
+Then the rest of the projects are in `proj/*.conf` and each one gets its own space, to prevent any crosstalk between them.
 
 ## General advice
 
 ### Advance the SHAs reasonably often
 
 Run the `advance` script and PR the changes it makes, and test them before merging.  It's hard to
-know how often makes sense, but monthly seems like a bare minimum.
+know how often makes sense, but before a Scala release seems like one time it really ought to be done.
 
 ### Use the `narrow` script for local runs
 
@@ -181,9 +163,8 @@ This can really save you a lot of time. See [[Local runs]].
 ### Put forks in the scalacommunitybuild organization
 
 https://github.com/scalacommunitybuild was created so we don't end up
-using forks scattered around various personal accounts.  (You'll see
-such personal forks in the 2.11 builds, where we haven't bothered to
-clean up.)  We don't want to use forks that might be lost, and we
+using forks scattered around various personal accounts. We don't want
+to use forks that might be lost, and we
 don't want to depend on commits that might disappear, either.
 
 (In the future we might use the organization for freezing, too, not just
@@ -191,7 +172,8 @@ forking.  Anytime we freeze either an individual project, or freeze
 all of the projects at release time, there is a danger of the commit
 we froze at disppearing from GitHub later.  If we only froze to
 commits stored in the scalacommunitybuild organization, that danger
-would go away.)
+would go away. But in practice, we've hardly ever had trouble with
+this.)
 
 ### Don't trust old forks
 
@@ -203,7 +185,7 @@ It's not your job to troubleshoot every failure yourself. Open a ticket, paste i
 
 ### Talk to other maintainers
 
-Toni (dbuild author), Eugene and Dale (sbt wizards), etc. They know more about dbuild, sbt, resolvers, Artifactory, etc than you ever will.  Everyone on the Scala team has a history with these things, too.
+Dale and Eugene (sbt wizards), Toni (dbuild author), etc. They know more about dbuild, sbt, resolvers, Artifactory, etc than you ever will.
 
 ### Be patient
 
