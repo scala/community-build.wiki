@@ -1,4 +1,4 @@
-Extracting dependencies from lots of projects, and resolving and retrieving build-time dependencies such as sbt plugins from lots of projects, is inherently slow. If you do a lot of community build work, you'll want to run a local Artifactory to speed it up substantially, especially if your internet connection is slow.
+Extracting dependencies from lots of projects, and resolving and retrieving dependencies (including build-time dependencies such as sbt plugins) from lots of projects, is inherently slow. If you do a lot of community build work, you may want to run a local Artifactory to speed it up substantially, especially if your internet connection is slow.
 
 ## Tutorial for macOS / Homebrew
 
