@@ -8,7 +8,7 @@ If you're maintaining the community build as a whole, go the Jenkins route first
 
 You might want to set `JAVA_HOME` first.
 
-Use Java 8. (Unless, of course, you are specifically interested in troubleshooting issues that are specific to JDK 11+.)
+Use Java 11. (Unless, of course, you are specifically interested in troubleshooting an issue that is specific to JDK 8 or 17, the other two versions we support.)
 
 You need to install [cloc](https://github.com/AlDanial/cloc) (`brew install cloc`).
 
@@ -45,8 +45,6 @@ Extracting dependencies for all projects can take over an hour. After that, and 
 The `narrow` script lets you save on extraction time by removing unneeded projects temporarily from `projs.conf`. This can be a huge time-saver, not only on the first run, but also during subsequent runs even when extractions are cached.
 
 Example usage: `./narrow akka`. Or, you can specify multiple targets separated by spaces, e.g. `./narrow specs2 scalatest utest`.
-
-The script works by reading dependency information from `dependencies.txt` and then altering `projs.conf`. (Don't check the `projs.conf` changes in to version control.)
 
 ## Can I use a locally built Scala?
 
@@ -99,7 +97,7 @@ See <https://get-coursier.io/docs/cache.html#default-location> for the official 
 
 4. Clones, extractions and build cache of dbuild
 ```
-~/.dbuild/cache-0.9.16/
-clones-0.9.16/
-target-0.9.16/extraction/
+~/.dbuild/cache-0.9.17/
+clones-0.9.17/
+target-0.9.17/extraction/
 ```
