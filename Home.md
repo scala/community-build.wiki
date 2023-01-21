@@ -85,6 +85,7 @@ See [[Maintenance]].
 
 Good starting places for new folks to ask general questions about this include:
 
+  * the [Discussions tab](https://github.com/scala/community-build/discussions) in this repo
   * the #scala-contributors channel on the [Scala Discord](https://discord.com/invite/scala)
   * https://contributors.scala-lang.org
 
