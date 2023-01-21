@@ -6,7 +6,7 @@ The [[Troubleshooting a failure]] page is more specifically targeted at project 
 
 ## Background
 
-You'll want to be familiar with the basics of our CI infrastructure, as documented at https://github.com/scala/scala-jenkins-infra/blob/master/doc/overview.md. Most community build maintenance tasks only involve making commits in the `scala/community-build` repo, but some types of improvements may require `scala/scala-jenkins-infra` changes.
+You'll want to be familiar with the basics of our CI infrastructure, as documented at https://github.com/scala/scala-jenkins-infra/blob/main/doc/overview.md. Most community build maintenance tasks only involve making commits in the `scala/community-build` repo, but some types of improvements may require `scala/scala-jenkins-infra` changes.
 
 ## Credentials
 
@@ -16,9 +16,9 @@ Getting set up to make scala-jenkins-infra is harder; you might wait and see if 
 
 ## dbuild
 
-dbuild is the meta-build-tool that is the foundation of the community build. (It was also used to build version 1 of Lightbend's [Reactive Platform](https://www.lightbend.com/platform).)
+dbuild is the meta-build-tool that is the foundation of the community build.
 
-You'll need at least a basic grounding in what dbuild is about; so at least skim through the dbuild manual at https://lightbend.github.io/dbuild/ . If it isn't clear 1) why something like dbuild is needed for this, and 2) basically how dbuild does its job, talk to someone on the Scala team about it.
+You'll need at least a basic grounding in what dbuild is about; so at least skim through the dbuild manual at https://lightbend-labs.github.io/dbuild/ . If it isn't clear 1) why something like dbuild is needed for this, and 2) basically how dbuild does its job, talk to someone on the Scala team about it.
 
 ## Jenkins
 
@@ -78,9 +78,9 @@ Every so often, we move them all to new SHAs, by using the latest commit on the 
 
 How often? More often is good because we catch problems earlier. Less often is good because it avoids unnecessary effort and churn. What's a good compromise? Monthly or so, probably.
 
-To advance all the SHAs, run `./advance`. There is a high likelihood something will break, so you want to do this on a branch (and probably a pull request), run Jenkins on the branch, and make sure everything is green before merging the changes.
+To advance all the SHAs, run `./advance.sc`. There is a high likelihood something will break, so you want to do this on a branch (and probably a pull request), run Jenkins on the branch, and make sure everything is green before merging the changes.
 
-Note that the `./advance` script can also be a run for one or more more specific target names, e.g. `./advance akka playframework lagom`, that kind of thing. This is useful in various circumstances, but it's especially common if you want to use a different branch or tag. Editing the URL in the comment at the top of a project's config file doesn't affect dbuild directly; you have to `./advance myproject` to make the change take effect.
+Note that the `./advance.sc` script can also be a run for one or more more specific target names, e.g. `./advance.sc akka playframework lagom`, that kind of thing. This is useful in various circumstances, but it's especially common if you want to use a different branch or tag. Editing the URL in the comment at the top of a project's config file doesn't affect dbuild directly; you have to `./advance.sc myproject` to make the change take effect.
 
 ## Troubleshooting
 
@@ -92,11 +92,11 @@ Keep an occasional (weekly?) eye on the free space numbers at https://scala-ci.t
 
 It is normal for disk usage to creep up slowly over time, and eventually a behemoth will need cache clearing, but if we're running out of disk space more than occasionally, the root cause should be found and fixed.
 
-Sometimes a behemoth will run out of inodes before it runs out of space. If you aren't expecting that. You can check that with `df -i`.
+Sometimes a behemoth will run out of inodes before it runs out of space. (If you weren't expecting that, it can be very puzzling indeed!) You can check inode usage with `df -i`.
 
 ### Upstream changes cause regression
 
-As you'll see in the URLs referenced in `proj/*.conf`, we actively track current development branches of many projects, by running the `advance` script to move to newer SHAs.  Advancing the SHAs is very likely to cause failures, so we normally make a PR for the new SHAs and make sure it's green before merging the changes.
+As you'll see in the URLs referenced in `proj/*.conf`, we actively track current development branches of many projects, by running the `advance.sc` script to move to newer SHAs.  Advancing the SHAs is very likely to cause failures, so we normally make a PR for the new SHAs and make sure it's green before merging the changes.
 
 In response, you can either:
 
@@ -153,10 +153,10 @@ Then the rest of the projects are in `proj/*.conf` and each one gets its own spa
 
 ### Advance the SHAs reasonably often
 
-Run the `advance` script and PR the changes it makes, and test them before merging.  It's hard to
+Run the `advance.sc` script and PR the changes it makes, and test them before merging.  It's hard to
 know how often makes sense, but before a Scala release seems like one time it really ought to be done.
 
-### Use the `narrow` script for local runs
+### Use the `narrow.sc` script for local runs
 
 This can really save you a lot of time. See [[Local runs]].
 
@@ -177,7 +177,7 @@ this.)
 
 ### Don't trust old forks
 
-They gradually become out of date, since `advance` doesn't advance them.
+They gradually become out of date, since `advance.sc` doesn't advance them.
 
 ### Get help from project maintainers
 
@@ -216,9 +216,3 @@ Experts only! This is definitely bad advice at least some of the time.
 Just because a project was in at one time doesn't mean we need to keep it forever. Keep cost/benefit in mind.
 
 The same goes for questions of whether to run tests, what subprojects to include, and so forth.
-
-## Local Artifactory
-
-Extracting dependencies from lots of projects, and resolving and retrieving build-time dependencies such as sbt plugins from lots of projects, is inherently slow. If you do a lot of community build work, you'll want to run a local Artifactory to speed it up substantially, especially if your internet connection is slow.
-
-See [[Local Artifactory]] for instructions.

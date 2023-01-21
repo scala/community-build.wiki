@@ -39,15 +39,15 @@ If you're unable to reproduce the problem the community build sees, or if local 
 
 Choose this option if you're already comfortable with dbuild, or if option 1 doesn't work out.
 
-[[Local runs]] explains how to run the community build locally. Read that first. In short, you just `./run.sh` or e.g. `version=2.13.2-bin-abcd123 ./run.sh` if the Scala version hardcoded near the top of `run.sh` isn't the one you want.
+[[Local runs]] explains how to run the community build locally. Read that first. In short, you just `./run.sc` or e.g. `version=2.13.2-bin-abcd123 ./run.sc` if the Scala version in `nightly.properties` isn't the one you want.
 
-Note the advice on that page about using the `narrow` script to work on only a subset of the full build. This can be a huge time-saver.
+Note the advice on that page about using the `narrow.sc` script to work on only a subset of the full build. This can be a huge time-saver.
 
 ### Actually doing the troubleshooting
 
-If you need to make changes to a project’s code, then fork the project and push your changes to a branch in your fork, and change the projects `proj/foo.conf` file to point to your fork, and `./run.sh myproject`.
+If you need to make changes to a project’s code, then fork the project and push your changes to a branch in your fork, and change the projects `proj/foo.conf` file to point to your fork, and `./run.sc myproject`.
 
-Another possibility is to use dbuild’s feature where you can ask dbuild to run, then pause and open sbt for you in the project you care about, using all of the actual settings and dependencies in the actual context of the build. This feature is documented at http://lightbend.github.io/dbuild/0.9.16/introduction.html#what-if-the-build-fails . There isn't much to know, you just issue the magic `dbuild checkout` command with the right arguments.
+Another possibility is to use dbuild’s feature where you can ask dbuild to run, then pause and open sbt for you in the project you care about, using all of the actual settings and dependencies in the actual context of the build. This feature is documented at https://lightbend-labs.github.io/dbuild/0.9.20/introduction.html#what-if-the-build-fails . There isn't much to know, you just issue the magic `dbuild checkout` command with the right arguments.
 
 I don’t generally use `dbuild checkout` for “normal” work, but for difficult debugging/troubleshooting, it can be a lifesaver, it cuts your turnaround time on code changes (as opposed to build config changes) down to almost nothing.
 
@@ -59,8 +59,8 @@ let's take Akka for example, a sample session looks like:
 hub clone scala/community-build
 cd community-build
 git checkout 2.13.x
-./narrow akka
-./run.sh akka
+./narrow.sc akka
+./run.sc akka
 ```
 
 suppose there are test failures, at the end you would see something like:
@@ -75,7 +75,7 @@ The repeatable UUID of this build was: e30be73033236284f66b4b246b2b9ab802ed13b2
 so then to troubleshoot, you follow with:
 
 ```
-./dbuild-0.9.16/bin/dbuild checkout e30be73033236284f66b4b246b2b9ab802ed13b2 akka akka-wip
+./dbuild-0.9.20/bin/dbuild checkout e30be73033236284f66b4b246b2b9ab802ed13b2 akka akka-wip
 ./akka-wip/.dbuild/start
 ```
 
@@ -88,7 +88,3 @@ akka-actor-tests/test
 or whatever other sbt commands you want to issue, at this point you're in normal sbt. `dbuild-build` will run all the exact same stuff the community build would. normal commands like `akka-actor-tests/test` are fine to issue as well
 
 you can also make source code changes in the akka-wip directory and test them like normal.
-
-## (OPTIONAL) Saving time with a local Artifactory
-
-See https://github.com/scala/community-build/wiki/Local-Artifactory.

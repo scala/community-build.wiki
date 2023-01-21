@@ -18,13 +18,13 @@ Several gigabytes of network data are retrieved with git.
 
 Then do:
 
-    ./run.sh
+    ./run.sc
 
 That's it. It will take hours, so while you wait, make yourself a sandwich. (Even better, make yourself a sandwich-making machine.)
 
 You're also free to specify the nightly Scala you want, e.g.:
 
-    version=2.13.2-bin-933bab2 ./run.sh
+    version=2.13.2-bin-933bab2 ./run.sc
 
 but you don't have to.  If you don't, the version specified in `nightly.properties` will be used; this is usually a recent-ish nightly build.
 
@@ -32,7 +32,7 @@ but you don't have to.  If you don't, the version specified in `nightly.properti
 
 You can build just a subset if you want:
 
-    ./run.sh scalatest,scalacheck,specs2,utest
+    ./run.sc scalatest,scalacheck,specs2,utest
 
 This will build only the listed projects and their dependencies.  (In the Jenkins GUI, use the `projects` setting for this.)
 
@@ -42,9 +42,9 @@ Note that dbuild will still extract dependencies for all projects before buildin
 
 Extracting dependencies for all projects can take over an hour. After that, and assuming you didn't e.g. change Scala versions, then the results are cached and it will only take about 4 minutes. But even 4 minutes is annoying when you're actively troubleshooting something
 
-The `narrow` script lets you save on extraction time by removing unneeded projects temporarily from `projs.conf`. This can be a huge time-saver, not only on the first run, but also during subsequent runs even when extractions are cached.
+The `narrow.sc` script lets you save on extraction time by removing unneeded projects temporarily from `projs.conf`. This can be a huge time-saver, not only on the first run, but also during subsequent runs even when extractions are cached.
 
-Example usage: `./narrow akka`. Or, you can specify multiple targets separated by spaces, e.g. `./narrow specs2 scalatest utest`.
+Example usage: `./narrow.sc akka`. Or, you can specify multiple targets separated by spaces, e.g. `./narrow.sc specs2 scalatest utest`.
 
 ## Can I use a locally built Scala?
 
@@ -54,21 +54,11 @@ After `publishLocal` in scala/scala you'll see e.g.
 
     published ivy to /Users/tisue/.ivy2/local/org.scala-lang/scala-compiler/2.13.2-bin-SNAPSHOT/ivys/ivy.xml
 
-So then you can:
-
-    version=2.13.2-bin-SNAPSHOT ./run.sh -r resolvers.conf
-
-This works because `resolvers.conf` includes `local`.
-
 ## The build is painfully slow, what helps?
 
 ### Work on a subset
 
 See "Extracting only certain projects", above.
-
-### Running Artifactory locally
-
-See [[Local Artifactory]] for guidance.
 
 ### Local caches
 
@@ -97,7 +87,7 @@ See <https://get-coursier.io/docs/cache.html#default-location> for the official 
 
 4. Clones, extractions and build cache of dbuild
 ```
-~/.dbuild/cache-0.9.17/
-clones-0.9.17/
-target-0.9.17/extraction/
+~/.dbuild/cache-0.9.20/
+clones-0.9.20/
+target-0.9.20/extraction/
 ```
