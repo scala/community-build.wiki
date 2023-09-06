@@ -78,9 +78,9 @@ Every so often, we move them all to new SHAs, by using the latest commit on the 
 
 How often? More often is good because we catch problems earlier. Less often is good because it avoids unnecessary effort and churn. What's a good compromise? Monthly or so, probably.
 
-To advance all the SHAs, run `./advance.sc`. There is a high likelihood something will break, so you want to do this on a branch (and probably a pull request), run Jenkins on the branch, and make sure everything is green before merging the changes.
+To advance all the SHAs, run `./advance`. There is a high likelihood something will break, so you want to do this on a branch (and probably a pull request), run Jenkins on the branch, and make sure everything is green before merging the changes.
 
-Note that the `./advance.sc` script can also be a run for one or more more specific target names, e.g. `./advance.sc akka playframework lagom`, that kind of thing. This is useful in various circumstances, but it's especially common if you want to use a different branch or tag. Editing the URL in the comment at the top of a project's config file doesn't affect dbuild directly; you have to `./advance.sc myproject` to make the change take effect.
+Note that the `./advance` script can also be a run for one or more more specific target names, e.g. `./advance akka playframework lagom`, that kind of thing. This is useful in various circumstances, but it's especially common if you want to use a different branch or tag. Editing the URL in the comment at the top of a project's config file doesn't affect dbuild directly; you have to `./advance myproject` to make the change take effect.
 
 ## Troubleshooting
 
@@ -96,7 +96,7 @@ Sometimes a behemoth will run out of inodes before it runs out of space. (If you
 
 ### Upstream changes cause regression
 
-As you'll see in the URLs referenced in `proj/*.conf`, we actively track current development branches of many projects, by running the `advance.sc` script to move to newer SHAs.  Advancing the SHAs is very likely to cause failures, so we normally make a PR for the new SHAs and make sure it's green before merging the changes.
+As you'll see in the URLs referenced in `proj/*.conf`, we actively track current development branches of many projects, by running the `advance` script to move to newer SHAs.  Advancing the SHAs is very likely to cause failures, so we normally make a PR for the new SHAs and make sure it's green before merging the changes.
 
 In response, you can either:
 
@@ -153,10 +153,10 @@ Then the rest of the projects are in `proj/*.conf` and each one gets its own spa
 
 ### Advance the SHAs reasonably often
 
-Run the `advance.sc` script and PR the changes it makes, and test them before merging.  It's hard to
+Run the `advance` script and PR the changes it makes, and test them before merging.  It's hard to
 know how often makes sense, but before a Scala release seems like one time it really ought to be done.
 
-### Use the `narrow.sc` script for local runs
+### Use the `narrow` script for local runs
 
 This can really save you a lot of time. See [[Local runs]].
 
@@ -177,7 +177,7 @@ this.)
 
 ### Don't trust old forks
 
-They gradually become out of date, since `advance.sc` doesn't advance them.
+They gradually become out of date, since `advance` doesn't advance them.
 
 ### Get help from project maintainers
 
