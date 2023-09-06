@@ -39,13 +39,13 @@ If you're unable to reproduce the problem the community build sees, or if local 
 
 Choose this option if you're already comfortable with dbuild, or if option 1 doesn't work out.
 
-[[Local runs]] explains how to run the community build locally. Read that first. In short, you just `./run.sc` or e.g. `version=2.13.2-bin-abcd123 ./run.sc` if the Scala version in `nightly.properties` isn't the one you want.
+[[Local runs]] explains how to run the community build locally. Read that first. In short, you just `./run` or e.g. `version=2.13.2-bin-abcd123 ./run` if the Scala version in `nightly.properties` isn't the one you want.
 
-Note the advice on that page about using the `narrow.sc` script to work on only a subset of the full build. This can be a huge time-saver.
+Note the advice on that page about using the `narrow` script to work on only a subset of the full build. This can be a huge time-saver.
 
 ### Actually doing the troubleshooting
 
-If you need to make changes to a project’s code, then fork the project and push your changes to a branch in your fork, and change the projects `proj/foo.conf` file to point to your fork, and `./run.sc myproject`.
+If you need to make changes to a project’s code, then fork the project and push your changes to a branch in your fork, and change the projects `proj/foo.conf` file to point to your fork, and `./run myproject`.
 
 Another possibility is to use dbuild’s feature where you can ask dbuild to run, then pause and open sbt for you in the project you care about, using all of the actual settings and dependencies in the actual context of the build. This feature is documented at https://lightbend-labs.github.io/dbuild/0.9.20/introduction.html#what-if-the-build-fails . There isn't much to know, you just issue the magic `dbuild checkout` command with the right arguments.
 
@@ -59,8 +59,8 @@ let's take Akka for example, a sample session looks like:
 hub clone scala/community-build
 cd community-build
 git checkout 2.13.x
-./narrow.sc akka
-./run.sc akka
+./narrow akka
+./run akka
 ```
 
 suppose there are test failures, at the end you would see something like:
