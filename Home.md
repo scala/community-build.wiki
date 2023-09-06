@@ -34,7 +34,7 @@ Jenkins job parameters.)
 
 ## Can I run it locally?
 
-Sure, just clone the repo and `./run.sc`.
+Sure, just clone the repo and `./run`.
 
 It takes a long time. But there are ways to speed it up, or run just a subset. See [[Local runs]].
 
@@ -58,7 +58,7 @@ The 2.12.x build is very nearly frozen. It uses up-to-date Scala SHAs, but we ar
 
 The 2.13.x build is under somewhat more active development, but only somewhat. We will consider additions and/or version bumps on a case-by-case basis, considering the likely cost/benefit.
 
-`report.sc` has lists of projects that are known to fail on certain JDK versions only and thus don't prevent the Jenkins outcome from being green.
+The `report` script has lists of projects that are known to fail on certain JDK versions only and thus don't prevent the Jenkins outcome from being green.
 
 Further details on these variations is [here](https://github.com/scala/community-build/wiki/Maintenance#branches).
 
