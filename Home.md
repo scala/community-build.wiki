@@ -8,7 +8,7 @@ Primarily the Scala team at Lightbend, with help from the maintainers of the inc
 
 ## What projects are included?
 
-as of January 2023, there are **246** repos in the 2.13 build.
+as of September 2023, there are **250** repos in the 2.13 build.
 
 ## Where does this run?
 
