@@ -50,7 +50,7 @@ There are currently seven:
 | 2.13.x        | Temurin 8   | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk8-integrate-community-build/) |
 | 2.13.x        | Temurin 11  | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk11-integrate-community-build/) |
 | 2.13.x        | Temurin 17  | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk17-integrate-community-build/) |
-| 2.13.x        | OpenJDK 21  | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk21-integrate-community-build/) |
+| 2.13.x        | Temurin 21  | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk21-integrate-community-build/) |
 
 The 2.12.x build is very nearly frozen. It uses up-to-date Scala SHAs, but we are no longer adding new repos or doing any disruptive version upgrades. (We still advance a few of the project SHAs, but not if doing so requires substantial effort.)
 
