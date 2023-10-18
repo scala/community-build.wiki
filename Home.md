@@ -8,7 +8,7 @@ Primarily the Scala team at Lightbend, with help from the maintainers of the inc
 
 ## What projects are included?
 
-as of September 2023, there are **250** repos in the 2.13 build.
+as of October 2023, there are **250** repos in the 2.13 build.
 
 ## Where does this run?
 
@@ -40,18 +40,16 @@ It takes a long time. But there are ways to speed it up, or run just a subset. S
 
 ## What variations of the build exist?
 
-There are currently nine:
+There are currently seven:
 
 | branch name   | JDK version | Jenkins job |
 |---------------|-------------|-------------|
 | 2.12.x        | Temurin 8   | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-jdk8-integrate-community-build/) |
 | 2.12.x        | Temurin 11  | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-jdk11-integrate-community-build/) |
 | 2.12.x        | Temurin 17  | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-jdk17-integrate-community-build/) |
-| 2.12.x        | Temurin 20  | [link](https://scala-ci.typesafe.com/job/scala-2.12.x-jdk20-integrate-community-build/) |
 | 2.13.x        | Temurin 8   | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk8-integrate-community-build/) |
 | 2.13.x        | Temurin 11  | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk11-integrate-community-build/) |
 | 2.13.x        | Temurin 17  | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk17-integrate-community-build/) |
-| 2.13.x        | Temurin 20  | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk20-integrate-community-build/) |
 | 2.13.x        | OpenJDK 21  | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk21-integrate-community-build/) |
 
 The 2.12.x build is very nearly frozen. It uses up-to-date Scala SHAs, but we are no longer adding new repos or doing any disruptive version upgrades. (We still advance a few of the project SHAs, but not if doing so requires substantial effort.)
