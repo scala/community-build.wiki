@@ -88,11 +88,42 @@ What typically goes wrong with the community build?
 
 ### Servers run out of disk space
 
-Keep an occasional (weekly?) eye on the free space numbers at https://scala-ci.typesafe.com/computer/. (You need to be logged in to Jenkins to see the numbers. Use "Launch slave agent" to fire up the behemoths if needed.)
+Keep an occasional (every two weeks?) eye on the free space numbers at https://scala-ci.typesafe.com/computer/. (You need to be logged in to Jenkins to see the numbers. Use "Launch agent" to fire up the behemoths if needed.)
 
-It is normal for disk usage to creep up slowly over time, and eventually a behemoth will need cache clearing, but if we're running out of disk space more than occasionally, the root cause should be found and fixed.
+It is normal for disk usage to creep up slowly over time, and eventually a behemoth will need space freed, but if we're running out of disk space more than occasionally, the root cause should be found and fixed.
 
-Sometimes a behemoth will run out of inodes before it runs out of space. (If you weren't expecting that, it can be very puzzling indeed!) You can check inode usage with `df -i`.
+Recall that the same behemoths are also used for Scala 2 PR validation. So when we run out of space, the problem might be noticed there first.
+
+#### Freeing up space
+
+Stop any running jobs first.
+
+With no jobs running, the following directories can be deleted from the jenkins user account:
+
+* `~/workspace/*community*`
+* `~/.dbuild`
+* `~/workspace/*tmp` (minor, but we might as well)
+
+The number of files in these directories often grows so large that `rm -rf`ing them can take a long time — a few hours, not just a minute or two like you might expect! Thus, you need to be careful that the behemoth doesn't shut down before all the files are gone.
+
+The usual procedure I follow is:
+
+* `ssh jenkins@jenkins-worker-behemoth-<n>`
+* `bash` 
+* `mkdir trashme`
+  * if there is truly zero disk space available, even this might fail! if so, directly `rm -rf` one of the directories you are deleting, but ctrl-C the job after a few seconds. now you can `mkdir trashme`.
+* `mv` the directories you want to delete into the `trashme` directory
+* trigger at least one community build job in Jenkins (on the correct behemoth) — this will stop the behemoth from going down for a long time
+* `rm -rf trashme &` (remove the files in the background)
+* `disown %` (so I can exit the shell without the `rm` job dying)
+* make sure the job you triggered earlier is still running and didn't just die in the first couple minutes
+* set a personal reminder in your to-do app or calendar to `ssh` in again the following day and make sure that the `trashme` directory is in fact gone.
+
+#### Inodes?
+
+We used to have problems with the behemoths running out of inodes before they ran out of actual space. If you weren't expecting that, it could be very puzzling indeed!
+
+You can check inode usage with `df -i`. But as of 2024, the behemoths now have more inodes, so perhaps this isn't a concern anymore.
 
 ### Upstream changes cause regression
 
