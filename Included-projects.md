@@ -1,6 +1,6 @@
 (as of August 2025)
 
-lines-of-code are counted by `cloc` and do not include blank lines and comments
+lines-of-code are counted by `cloc` (using [`cloc-plugin`](https://github.com/lightbend-labs/cloc-plugin) and do not include blank lines and comments
 
 260 repos, 2.43 million lines of code
 
