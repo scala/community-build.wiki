@@ -102,6 +102,7 @@ With no jobs running, the following directories can be deleted from the jenkins 
 
 * `~/workspace/*community*`
 * `~/.dbuild`
+* `~/.cache/coursier`
 * `~/workspace/*tmp` (minor, but we might as well)
 
 The number of files in these directories often grows so large that `rm -rf`ing them can take a long time — a few hours, not just a minute or two like you might expect! Thus, you need to be careful that the behemoth doesn't shut down before all the files are gone.
