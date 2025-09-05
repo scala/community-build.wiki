@@ -102,10 +102,20 @@ With no jobs running, the following directories can be deleted from the jenkins 
 
 * `~/workspace/*community*`
 * `~/.dbuild`
-* `~/.cache/coursier`
 * `~/workspace/*tmp` (minor, but we might as well)
 
 The number of files in these directories often grows so large that `rm -rf`ing them can take a long time — a few hours, not just a minute or two like you might expect! Thus, you need to be careful that the behemoth doesn't shut down before all the files are gone.
+
+Other caches (cleared in Sept 2025, maybe some of them will no longer populate):
+* `~/.ivy2/local`
+* `~/.ivy2/cache`
+* `~/.sbt/1.0/zinc`
+* `~/.sbt/boot`
+* `~/.m2/repository`
+* `~/.coursier/cache`
+* `~/.cache/coursier`
+* `~/remoting/jarCache`
+* `~/.jenkins/cache`
 
 The usual procedure I follow is:
 
