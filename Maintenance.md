@@ -111,6 +111,7 @@ Other caches (cleared in Sept 2025, maybe some of them will no longer populate):
 * `~/.ivy2/cache`
 * `~/.sbt/1.0/zinc`
 * `~/.sbt/boot`
+* `~/.sbt/launchers`
 * `~/.m2/repository`
 * `~/.coursier/cache`
 * `~/.cache/coursier`
