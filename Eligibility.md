@@ -6,7 +6,7 @@ But should you submit a pull request to be added to the official build?
 
 ### Technical requirements
 
-* Your project must target Scala 2.13.
+* Your project must target Scala 2.13. (It may also target other Scala versions).
     * We are no longer accepting new projects for the 2.12 build.
 * Your project must have an sbt 1 build.
     * It is unclear if we will ever support sbt 2.
