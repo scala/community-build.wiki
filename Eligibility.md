@@ -58,6 +58,6 @@ It would be marvelous, and we would be grateful, if you used your own preferred 
 
 If you really want to help Scala by helping QA new Scala versions, Scala 3 is now the area of greatest need, not Scala 2.
 
-Perhaps your project could be added to the [Scala 3 community build](https://github.com/lampepfl/dotty/tree/main/community-build).
+Perhaps your project could be added to the [Scala 3 Open Community Build](https://github.com/VirtusLab/community-build3).
 
-Please also consider adding Scala 3 nightlies to your own cross-build in your own CI.
+Please also consider adding [Scala 3 nightlies](https://docs.scala-lang.org/overviews/core/nightlies.html) to your own cross-build in your own CI.
