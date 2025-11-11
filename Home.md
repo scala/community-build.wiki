@@ -8,10 +8,7 @@ Primarily the Scala team at Lightbend, with help from the maintainers of the inc
 
 ## What projects are included?
 
-as of November 2025, there are **260** repos in the 2.13 build:
-
-* https://github.com/scala/community-build/tree/2.13.x/core (8)
-* https://github.com/scala/community-build/tree/2.13.x/proj (252)
+as of November 2025, there are **260** repos in the 2.13 build; see [[Included projects]]
 
 ## Where does this run?
 
