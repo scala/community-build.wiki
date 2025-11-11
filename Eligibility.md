@@ -56,7 +56,7 @@ It would be marvelous, and we would be grateful, if you used your own preferred 
 
 ## What about Scala 3?
 
-If you really want to help Scala by helping QA new Scala versions, Scala 3 is now the area of greatest need, not Scala 2.
+If you really want to help Scala by helping QA new Scala versions, Scala 3 is now where the greatest need is.
 
 Perhaps your project could be added to the [Scala 3 Open Community Build](https://github.com/VirtusLab/community-build3).
 
