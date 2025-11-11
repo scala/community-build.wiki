@@ -13,7 +13,7 @@ But should you submit a pull request to be added to the official build?
     * If you use a different build tool such as Mill, it's still possible to include your project if you can _also_ provide an sbt 1 build for the community build's use, perhaps on a branch or in a fork.
         * Often a quite short `build.sbt` is sufficient.
         * For example, for many projects in the com-lihaoyi ecosystem we maintain minimal sbt 1 builds in our forks under the `scalacommunitybuild` organization on GitHub.
-        * A common sticking point is source generation. It's possible to work around it by committing the generated sources to version control in the branch or fork.
+        * A common sticking point is source generation. One way to work around it is by committing the generated sources to version control in the branch or fork. That's what we do for several com-lihaoyi projects.
 * Your project must be an open-source project hosted in a public Git repository.
     * At the moment, everything in the community build is hosted on GitHub. We assume other hosting services would work, though.
     * If you use a different version control system such as Subversion or Mercurial, consider establishing a Git mirror.
