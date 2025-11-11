@@ -8,7 +8,12 @@ But should you submit a pull request to be added to the official build?
 
 * Your project must target Scala 2.13.
     * We are no longer accepting new projects for the 2.12 build.
-* Your project must have an sbt build. (It doesn't need to be the main build that you use yourself, but it must exist and work.)
+* Your project must have an sbt 1 build.
+    * It is unclear if we will ever support sbt 2.
+    * If you use a different build tool such as Mill, it's still possible to include your project if you can _also_ provide an sbt 1 build for the community build's use, perhaps on a branch or in a fork.
+        * Often a quite short `build.sbt` is sufficient.
+        * For example, for many projects in the com-lihaoyi ecosystem we maintain minimal sbt 1 builds in our forks under the `scalacommunitybuild` organization on GitHub.
+        * A common sticking point is source generation. It's possible to work around it by committing the generated sources to version control in the branch or fork.
 * Your project must be an open-source project hosted in a public Git repository.
     * At the moment, everything in the community build is hosted on GitHub. We assume other hosting services would work, though.
     * If you use a different version control system such as Subversion or Mercurial, consider establishing a Git mirror.
