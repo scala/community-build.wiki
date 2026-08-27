@@ -4,11 +4,11 @@ See the [README](https://github.com/scala/community-build/blob/2.13.x/README.md)
 
 ## Who maintains this?
 
-Primarily the Scala team at Akka, with help from the maintainers of the included libraries.
+Primarily the Scala 2 team at VirtusLab, with help from the maintainers of the included libraries.
 
 ## What projects are included?
 
-as of November 2025, there are **260** repos in the 2.13 build; see [[Included projects]]
+as of August 2026, there are **260** repos in the 2.13 build; see [[Included projects]]
 
 ## Where does this run?
 
@@ -51,12 +51,13 @@ There are currently **seven**:
 | 2.13.x        | Temurin 17    | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk17-integrate-community-build/) |
 | 2.13.x        | Temurin 21    | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk21-integrate-community-build/) |
 | 2.13.x        | Oracle 25     | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk25-integrate-community-build/) |
+| 2.13.x        | Oracle 26     | [link](https://scala-ci.typesafe.com/job/scala-2.13.x-jdk26-integrate-community-build/) |
 
 The 2.12.x build is very nearly frozen. It uses up-to-date Scala SHAs, but we are no longer adding new repos or doing any disruptive version upgrades. We still advance a few of the project SHAs, but not if doing so requires substantial effort. And we aren't doing any testing beyond JDK 21.
 
 The 2.13.x build is under somewhat more active development, but only somewhat. We will consider additions and/or version bumps on a case-by-case basis, considering the likely cost/benefit.
 
-The `report` script has lists of projects that are known to fail on certain JDK versions only and thus don't prevent the Jenkins outcome from being green.
+The `report` script has lists of projects that are known to fail on certain JDK versions only and thus don't prevent Jenkins outcomes from being green.
 
 Further details on these variations is [here](https://github.com/scala/community-build/wiki/Maintenance#branches).
 
